@@ -30,18 +30,18 @@
    "litres": 12,
    "price": 6160,
    "ship": 1000,
-   "status": "in",
+   "status": "out",
    "tags": [],
    "url": "https://www.hirosaki-redapple.com/products/ringojuice-3",
    "checks": [],
-   "note": "Straight, ingredients: apples only. Pressed under contract by イカリ食品工業 from the farm's apples. Free shipping from ¥8,500.",
+   "note": "On 2026-12-01 the page shows this item as sold out (both 12-bottle and 6-bottle options). Straight, ingredients: apples only. Pressed under contract by イカリ食品工業 from the farm's apples. Free shipping from ¥8,500.",
    "varieties": [
     "Tsugaru",
     "Jonagold",
     "Fuji"
    ],
    "product_ja": "ラベルなし・1L×12本",
-   "note_ja": "ストレート、原材料はりんごのみ。農園のりんごをイカリ食品工業が委託搾汁。8,500円以上で送料無料。"
+   "note_ja": "2026-12-01時点で売り切れ(12本・6本とも)。ストレート、原材料はりんごのみ。農園のりんごをイカリ食品工業が委託搾汁。8,500円以上で送料無料。"
   },
   {
    "farm": "カネシゲ農園",

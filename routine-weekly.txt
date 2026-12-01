@@ -1,0 +1,37 @@
+Weekly search for new Apple Juice Japan vendors.
+
+IMPORTANT: this is an unattended run. It ends the moment you end your turn, and anything still running in the background is killed. Never run commands in the background, never wait for monitors or notifications, and never end your turn until step 5 is done (pushed to main, or nothing new found).
+
+1. Load data.json and list the farms and URLs already present.
+2. Search the web (Japanese queries) for growers selling 100% straight, additive-free apple juice to individuals, prefecture by prefecture, e.g. "りんごジュース ストレート 無添加 農園 通販 <県名>", "りんごジュース 酸化防止剤不使用 農家 直販". Cover every apple-growing prefecture, giving extra attention to prefectures with few listings. Also look on farm shops on Rakuten, BASE, STORES, Shopify, 食べチョク, ポケットマルシェ.
+3. For each candidate not already in data.json, open its product page and check the inclusion criteria against the page text itself. Skip anything you cannot verify from the page (no guesses), resellers, supermarkets, and concentrate.
+4. Add each verified candidate as a new listing with all fields filled per the rules (null ship if unknown, plus a "shipping" check).
+5. Validate: JSON parses; every listing has all fields; no em dash anywhere; every variety and tag is from the allowed lists. Then pull the latest main, commit to main with the message "New vendors YYYY-MM-DD: N added" and push directly to main (not a claude/ branch, no pull request). If the push is rejected because main moved, pull, re-apply your additions, and push again.
+6. If nothing new was found, make no commit; just report that.
+
+Finish with a short summary: each new farm (name, prefecture, URL, price per litre, and the page quote proving straight + no vitamin C), plus candidates skipped and why.
+
+SHARED RULES (both routines)
+
+Repo: this repository. data.json is the only data file. Format: {"checked": "YYYY-MM-DD", "listings": [ ... ]}. The live site https://www.applejuicejapan.com loads it from raw.githubusercontent.com on every visit, so a commit to main is a publish. Keep the JSON valid, UTF-8, indent 1, ensure_ascii off.
+
+Listing fields:
+- farm: shop or farm name as the shop writes it (Japanese is fine here).
+- pref: one of Hokkaido, Aomori, Iwate, Akita, Miyagi, Yamagata, Fukushima, Ibaraki, Tochigi, Gunma, Niigata, Toyama, Ishikawa, Yamanashi, Nagano, Gifu, Shizuoka, Tottori, Hiroshima.
+- product (English) / product_ja (Japanese): the exact configuration priced, e.g. "1 L × 12" / "1L×12本".
+- litres: total litres in that configuration (number).
+- price: yen, tax included, product only.
+- ship: shipping to Tokyo in yen for that configuration; 0 = free; null = unknown.
+- status: "in" (orderable now), "pre" (pre-order taking orders), "out" (sold out, out of season, not yet on sale), "unknown" (page gives no stock signal).
+- varieties: English names from this list only: Fuji, Sun Fuji, Early Fuji, Jonagold, Sun Jonagold, Shinano Gold, Orin, Shinano Sweet, Kogyoku, Tsugaru, Mutsu, Toki, Akibae, Haruka, Kurenai no Yume, Meigetsu, Gunma Meigetsu, Masayume, Kaho, Hokuto, Jonared, Sansa, Kio (=きおう/黄王), Chiyuki, Hoshi no Kinka, Miki Life, Ayaka, Morino Kagayaki, Koizora, Merci, Hac Nine, Himekami, Red Gold, Sekai Ichi, Blend (= ミックス/ブレンド). List EVERY variety the buyer can choose on that listing (option selectors, 品種 lists). A variety not on the list: leave it out of varieties and name it in the notes.
+- tags: only Marketplace, Discounted, Subscription, Farm-run press, Member price, Members only.
+- checks: unverified flags, only listing, straight, ingredients, vitaminC, farm, volume, tax, shipping. Remove a flag once the page proves it; add one when you could not verify it.
+- url: direct product page.
+- verified: date (YYYY-MM-DD) this listing was last fully checked against its live page, or null if never. A listing without this field counts as null; add the field. New listings get the date they were verified.
+- note (English) / note_ja (Japanese): short facts with a date when stock or price changed ("On 2026-12-01 ..."). Replace outdated dated sentences instead of stacking them.
+
+Inclusion criteria (a listing must meet all): sold by the grower or the grower's own shop (marketplace shops run by the farm are fine); 100% straight juice (ストレート, not 濃縮還元); no additives at all, including no added vitamin C / 酸化防止剤 / アスコルビン酸; sells to individuals; delivers to Tokyo.
+
+Writing rules: never use the em dash character; English fields contain no Japanese except shop or company names; no contact details (phone, email, address) anywhere.
+
+Fetching rules: use plain requests (curl or WebFetch). Never spoof headers, rotate user agents, or otherwise get around a 403, 429, captcha or robot check. If a page cannot be read, skip that candidate and do not add it. Rakuten pages are EUC-JP; the option labels and per-option "isSoldOut" values are in the page's embedded JSON.

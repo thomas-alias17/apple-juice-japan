@@ -1,0 +1,33 @@
+# Apple Juice Japan
+
+Personal comparison site for farm-direct, 100% straight (ストレート), additive-free (no added vitamin C / 酸化防止剤) Japanese apple juice, with Tokyo shipping costs. Live at https://www.applejuicejapan.com.
+
+## Core values (apply to every change)
+
+- **Secure:** public repo, so no secrets, tokens, personal data or contact details in any file. Never bypass bot protection.
+- **No user latency:** the page makes one request (data.json) and renders; no extra libraries, fonts, trackers or API calls at view time.
+- **Low cost:** free hosting only (Google Sites, GitHub, Cloudflare free plan) and one Claude Pro plan. Routines stay small (fixed 12 listings per daily run); never propose a paid service or a bigger plan.
+- **No overengineering:** smallest change that works. No build step, framework, backend, database or new config unless it is the only way. Do not add features, flags or fallbacks nobody asked for.
+
+## How it fits together
+
+- `data.json`: all listings. The only file that changes day to day. Format and field rules are in the SHARED RULES section of `routine-daily.txt`.
+- `site.html`: the page source. It is pasted into a Google Sites "Embed code" block (site owned by the thomas.alias17 Google account). The page fetches `data.json` from `https://raw.githubusercontent.com/thomas-alias17/apple-juice-japan/main/data.json` on every visit, so a commit to `main` updates the site within about 5 minutes (GitHub raw cache). Google Sites only needs republishing when `site.html` changes.
+- Domain: Cloudflare DNS. `www` is a CNAME to ghs.googlehosted.com (DNS only); the bare domain is a proxied A record to 192.0.2.1 with a Redirect Rule to `https://www.applejuicejapan.com/${1}` and Always Use HTTPS on.
+
+## Routines (claude.ai, thomas.alias17 account, Sonnet, environment with Full network access)
+
+- Daily 08:33 JST, prompt in `routine-daily.txt`: fully re-checks the 12 listings with the oldest `verified` date (null first), fixes fields, deletes dead listings, pushes to `main`.
+- Weekly, prompt in `routine-weekly.txt`: searches for new growers by prefecture, verifies each against its own page, pushes to `main`.
+- The routine prompts are pasted into the routine settings; these files are the reference copy. Keep them in sync when changing either.
+
+## Rules
+
+- Never use the em dash character anywhere.
+- English fields contain no Japanese except shop or company names. No contact details anywhere.
+- Never bypass bot protection (403, 429, captcha). STORES shops (*.stores.jp, kaneshige.shop) block all automated access; their listings keep `verified: null`.
+- Variety names must exist in the `vars` map in `site.html` (English to Japanese). Adding a new variety needs that map updated and the site republished.
+
+## Changing the page
+
+Edit `site.html`, test it locally against `data.json`, commit, then paste the full file into the Google Sites embed block (click the embed, pencil icon, replace the code, Next, Save, Publish, then Publish again on the review screen).

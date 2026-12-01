@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apple Juice Japan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7ecda;--paper-2:#f1e2c8;--card:#fffbf3;--line:#ead9bd;--line-2:#d9c3a0;
+  --ink:#2b211c;--muted:#7a6a5c;--faint:#a69582;
+  --red:#bf3326;--red-soft:#f6d6cb;
+  --leaf:#4f6f35;
+  --juice:#e39a26;--juice-soft:#f8deaa;--amber-ink:#8a5a12;
+  --shadow:0 1px 2px rgba(60,35,20,.05),0 6px 20px -8px rgba(60,35,20,.12);
+  color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --paper:#18120f;--paper-2:#201814;--card:#221a16;--line:#33281f;--line-2:#45372b;
+  --ink:#f3e9dc;--muted:#b4a391;--faint:#806f5f;
+  --red:#e2685a;--red-soft:#3b211b;
+  --leaf:#9cc47b;
+  --juice:#e9b45a;--juice-soft:#3a2c17;--amber-ink:#e9b45a;
+  --shadow:0 1px 2px rgba(0,0,0,.3);color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#18120f;--paper-2:#201814;--card:#221a16;--line:#33281f;--line-2:#45372b;
+    --ink:#f3e9dc;--muted:#b4a391;--faint:#806f5f;
+    --red:#e2685a;--red-soft:#3b211b;
+    --leaf:#9cc47b;
+    --juice:#e9b45a;--juice-soft:#3a2c17;--amber-ink:#e9b45a;
+    --shadow:0 1px 2px rgba(0,0,0,.3);color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:var(--paper);
+  font:15px/1.6 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;font-feature-settings:"palt" 1}
+.num{font-variant-numeric:tabular-nums}
+.mincho{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",Georgia,serif}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:8px 28px 56px}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px;border-radius:4px}
+
+.top{display:flex;justify-content:flex-end;gap:8px;align-items:center}
+.sign{position:relative;text-align:center;padding:36px 28px 26px;border-bottom:1px solid var(--line)}
+.sign .top{position:absolute;right:28px;top:16px}
+.sign svg{width:96px;height:96px}
+.sign h1{margin:8px 0 6px;font:700 clamp(30px,4.5vw,44px)/1.15 "Zen Kaku Gothic New",sans-serif;letter-spacing:.02em}
+.sign p{margin:0 auto;max-width:560px;color:var(--muted)}
+.deal{display:inline-block;margin-top:18px;padding:8px 16px;border:1px solid var(--line-2);border-radius:999px;font-size:14px;text-decoration:none;background:var(--card)}
+.deal:hover{border-color:var(--ink)}
+.deal b{color:var(--red)}
+.seg.lang button{height:30px;padding:0 10px;font-size:12px}
+.theme{border:1px solid var(--line-2);background:transparent;border-radius:999px;height:32px;padding:0 12px;cursor:pointer;color:var(--muted);font-size:12.5px;white-space:nowrap}
+.theme:hover{color:var(--ink);border-color:var(--ink)}
+
+.sec{display:flex;align-items:baseline;gap:12px;margin:34px 0 14px}
+.sec h2{margin:0;font-size:22px;font-weight:700}
+.sec span{font-size:13px;color:var(--muted)}
+
+
+.prefs{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 8px;margin:0 -2px 6px;scrollbar-width:thin}
+.chip{flex:none;border:1px solid var(--line-2);background:var(--card);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;white-space:nowrap;color:var(--ink)}
+.tastes .lbl{flex:none;align-self:center;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-right:4px}
+.chip .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:0}
+.vars{display:block;font-size:12px;color:var(--leaf)}
+.chip i{font-style:normal;color:var(--faint);margin-left:5px;font-size:12px}
+.chip:hover{border-color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--red);color:#fff;border-color:var(--red)}
+.chip[aria-pressed="true"] i{color:inherit;opacity:.7}
+
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.search{flex:1 1 260px;position:relative}
+.search input{width:100%;height:40px;border:1px solid var(--line-2);background:var(--card);border-radius:10px;padding:0 12px 0 36px;outline:none}
+.search input:focus{border-color:var(--ink)}
+.search svg{position:absolute;left:12px;top:12px;width:16px;height:16px;color:var(--faint)}
+select{height:40px;border:1px solid var(--line-2);background:var(--card);border-radius:10px;padding:0 32px 0 12px;appearance:none;cursor:pointer;
+  background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);
+  background-position:calc(100% - 16px) 17px,calc(100% - 11px) 17px;background-size:5px 5px;background-repeat:no-repeat}
+.seg{display:inline-flex;border:1px solid var(--line-2);border-radius:10px;overflow:hidden;background:var(--card)}
+.seg button{border:0;background:none;height:38px;padding:0 14px;cursor:pointer;color:var(--muted);font-size:13.5px}
+.seg button[aria-pressed="true"]{background:var(--paper-2);color:var(--ink);font-weight:700}
+.count{font-size:12.5px;color:var(--muted);margin:2px 0 10px}
+.link-btn{border:0;background:none;color:var(--red);cursor:pointer;font-size:12.5px;padding:0 4px;text-decoration:underline}
+
+.table-wrap{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:auto;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:860px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:middle}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover td{background:color-mix(in srgb,var(--juice-soft) 45%,transparent)}
+th{position:sticky;top:0;background:color-mix(in srgb,var(--paper-2) 55%,var(--card));font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--muted);z-index:1}
+th button{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
+th button:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:3px}
+th[aria-sort="ascending"],th[aria-sort="descending"]{color:var(--ink)}
+th .arrow{font-size:9px;opacity:.3}
+th[aria-sort="ascending"] .arrow,th[aria-sort="descending"] .arrow{opacity:1;color:var(--red)}
+.r{text-align:right}
+th.r button{flex-direction:row-reverse}
+td.farm{white-space:normal;min-width:220px}
+td.farm a{font-weight:700;font-size:15.5px;text-decoration:none}
+td.farm a:hover{color:var(--red)}
+.prod{display:block;font-size:12.5px;color:var(--muted)}
+.pref{display:inline-flex;align-items:center;gap:6px}
+.pref::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--pc,var(--faint))}
+.tag{display:inline-block;font-size:10.5px;padding:1px 7px;border-radius:999px;background:var(--paper-2);color:var(--muted);font-weight:700;margin-left:6px;vertical-align:2px}
+.cav{display:block;font-size:12px;color:var(--amber-ink);margin-top:1px}
+.cav::before{content:"? ";font-weight:700}
+details.more{display:inline;font-size:12.5px;color:var(--muted);white-space:normal}
+details.more[open]{display:block;max-width:380px;margin-top:2px}
+details.more summary{cursor:pointer;color:var(--faint);list-style:none;display:inline}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::after{content:" ▾";font-size:10px}
+details.more[open] summary::after{content:" ▴"}
+details.more[open] summary{display:block}
+.unv{color:var(--faint);border-bottom:1px dotted var(--faint);cursor:help}
+.del{display:inline-flex;flex-direction:column;align-items:flex-end;gap:4px}
+.del b{font-size:16px}
+.gauge{width:84px;height:6px;border-radius:6px;background:var(--paper-2);overflow:hidden}
+.gauge i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,var(--juice),var(--red))}
+.st{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500}
+.st::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;box-sizing:border-box}
+.st.in{color:var(--leaf)}.st.out{color:var(--faint)}.st.pre{color:var(--amber-ink)}.st.unknown{color:var(--faint)}
+.st.unknown::before{background:none;border:1.5px dashed currentColor}
+tr.is-out td{color:var(--muted)}
+
+.cards{display:none;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px}
+:root[data-view="cards"] .cards{display:grid}
+:root[data-view="cards"] .table-wrap{display:none}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr auto;gap:2px 12px}
+.card .name a{font-weight:700;font-size:16px;text-decoration:none}
+.card .price{text-align:right;font-size:22px;font-weight:700;line-height:1.2}
+.card .price small{font-size:11.5px;color:var(--muted);font-weight:500;font-family:"Zen Kaku Gothic New",sans-serif}
+.card .line{font-size:12.5px;color:var(--muted)}
+.card .right{text-align:right;font-size:11.5px;color:var(--muted)}
+.card .full{grid-column:1/-1}
+.empty{padding:40px 16px;text-align:center;color:var(--muted)}
+
+footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+footer .sprig{width:16px;height:16px;color:var(--leaf)}
+
+.sort-m{display:none;flex:1 1 100%;gap:8px}
+.sort-m select{flex:1}
+@media (min-width:1000px){.table-wrap{overflow:visible}th:first-child{border-top-left-radius:14px}th:last-child{border-top-right-radius:14px}}
+@media (max-width:760px){
+  .wrap{padding:16px 16px 40px}
+  .sign{padding:16px 16px 22px}
+  .sign .top{position:static;margin-bottom:8px}
+  .sign svg{width:72px;height:72px}
+      .prefs{scrollbar-width:none}.prefs::-webkit-scrollbar{display:none}
+  .sec{margin:26px 0 10px}.sec h2{font-size:19px}
+      .search{flex-basis:100%}
+  .bar .seg.view{display:none}
+  .sort-m{display:flex}
+  .cards{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="sign">
+  <div class="top"><div class="seg lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="ja">JA</button></div><button class="theme" id="theme" type="button" aria-label="Switch color theme"></button></div>
+  <svg class="apple-art" viewBox="0 0 160 160" aria-hidden="true">
+      <path d="M80 44c-9-9-27-14-41-5-19 12-21 40-10 63 9 20 26 38 40 34 4-1 7-3 11-3s7 2 11 3c14 4 31-14 40-34 11-23 9-51-10-63-14-9-32-4-41 5Z" fill="var(--red)"/>
+      <path d="M80 54c-7-6-20-9-30-3-14 8-15 29-7 46 7 15 19 28 29 25 3-1 5-2 8-2s5 1 8 2c10 3 22-10 29-25 8-17 7-38-7-46-10-6-23-3-30 3Z" fill="var(--card)"/>
+      <path d="M80 70v38" stroke="var(--juice)" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+      <g fill="var(--ink)">
+        <ellipse cx="74" cy="84" rx="2.6" ry="5" transform="rotate(-18 74 84)"/>
+        <ellipse cx="86" cy="84" rx="2.6" ry="5" transform="rotate(18 86 84)"/>
+        <ellipse cx="73" cy="97" rx="2.6" ry="5" transform="rotate(18 73 97)"/>
+        <ellipse cx="87" cy="97" rx="2.6" ry="5" transform="rotate(-18 87 97)"/>
+      </g>
+      <path d="M80 46c0-12 3-22 9-30" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+      <path d="M88 26c8-12 22-15 32-11-4 12-18 19-32 11Z" fill="var(--leaf)"/>
+    </svg>
+  <h1>Apple Juice Japan</h1>
+  <p data-t="tagline"></p>
+  <a class="deal" id="deal" target="_blank" rel="noopener"></a>
+</header>
+<div class="wrap">
+
+
+  <div class="sec"><h2 class="mincho" data-t="allTitle"></h2><span data-t="allSub"></span></div>
+  <nav class="prefs" id="prefs"></nav>
+  <nav class="prefs tastes" id="tastes"></nav>
+  <div class="bar">
+    <label class="search"><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <input id="q" type="search" autocomplete="off"></label>
+    <select id="stock"></select>
+    <div class="sort-m">
+      <select id="sortM"></select>
+      <div class="seg"><button type="button" id="dirM"></button></div>
+    </div>
+    <div class="seg view" role="group">
+      <button type="button" data-view="table" aria-pressed="true" data-t="table"></button>
+      <button type="button" data-view="cards" aria-pressed="false" data-t="cards"></button>
+    </div>
+  </div>
+  <p class="count"><span id="count"></span> <button class="link-btn" id="reset" type="button" hidden data-t="clear"></button></p>
+
+  <div class="table-wrap">
+    <table>
+      <thead><tr id="head"></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <div class="cards" id="cards"></div>
+
+  <footer>
+    <svg class="sprig" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13c3-1 6-4 7-9" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/><path d="M10 4c1.5-2.5 4-3 5-2.5-.5 2-2.8 3.5-5 2.5Z" fill="currentColor"/></svg>
+    <span data-t="foot1"></span>
+    <span id="foot2"></span>
+    <span id="checked"></span>
+    <span data-t="disclaimer" style="flex-basis:100%"></span>
+  </footer>
+</div>
+
+<script>
+
+fetch("https://raw.githubusercontent.com/thomas-alias17/apple-juice-japan/main/data.json", {cache: "no-store"}).then(r => r.json()).then(({checked: CHECKED, listings: DATA}) => {
+  const $ = id => document.getElementById(id);
+  const root = document.documentElement;
+  const store = {get: k => { try { return localStorage.getItem(k); } catch { return null; } },
+                 set: (k, v) => { try { localStorage.setItem(k, v); } catch {} }};
+  const T = {
+    en: {
+      tagline: "Buy from the growers themselves, so your money goes to them.", deal: (f, y) => `Cheapest in stock: ${f} <b>${y}/L</b> delivered →`,
+      listings: "listings", farms: "farms", prefectures: "prefectures",
+      allTitle: "All farms", allSub: "pick one or more prefectures",
+      all: "All", taste: "Taste", search: "Search farm, apple variety, note…",
+      anyStock: "Any availability", table: "Table", cards: "Cards", clear: "Clear filters",
+      sort: "Sort", low: "↑ Low first", high: "↓ High first",
+      count: (a, b) => a === b ? `${b} listings` : `${a} of ${b} listings`,
+      verified: d => d ? `Checked ${d}.` : "",
+      none: "No farms match.", details: "Details", free: "Free", freeShip: "free shipping",
+      shipQ: "shipping ?", plusShip: y => ` + ${y} shipping`, delivered: "delivered", exShip: "excl. shipping",
+      tipShip: "Shipping to Tokyo not verified", tipDel: "Needs verified shipping", tipEst: "Estimated from the shop's rate table",
+      foot1: "Prices include tax. Delivered ¥/L adds shipping to Tokyo.",
+      foot2: `<span class="unv">Dotted</span> or <span style="color:var(--amber-ink)">?</span> = not verified. ≈ = volume estimated.`,
+      checked: (v, n, d) => `${v} of ${n} fully verified · last checked ${d} · prices and stock are not live.`,
+      disclaimer: "Independent personal list, not affiliated with any farm or shop. Compiled from sellers' public pages; details may be outdated or wrong. Always check the seller's own page before buying. Provided as-is, without warranty.",
+      themeDark: "☾ Dark", themeLight: "☀ Light",
+      cols: {farm:"Farm", pref:"Prefecture", litres:"Litres", price:"Price", perL:"¥/L", ship:"Shipping", delivered:"Delivered ¥/L", status:"Availability"},
+      status: {in:"In stock", out:"Sold out", pre:"Pre-order", unknown:"Unknown"},
+      tastes: {Sweet:"Sweet", Balanced:"Balanced", Tart:"Tart"},
+      check: {listing:"listing not re-checked", straight:"straight not stated", ingredients:"ingredients not stated", vitaminC:"vitamin C not stated", farm:"own orchard not confirmed", volume:"litres not confirmed", tax:"tax may be extra"},
+      tags: {}, prefs: {}, vars: {},
+    },
+    ja: {
+      tagline: "生産者から直接購入。代金がそのまま農家に届きます。", deal: (f, y) => `在庫ありで最安: ${f} <b>${y}/L</b> 送料込み →`,
+      listings: "件", farms: "農園", prefectures: "道県",
+      allTitle: "すべての農園", allSub: "都道府県は複数選択できます",
+      all: "すべて", taste: "味", search: "農園名・品種・メモで検索…",
+      anyStock: "在庫状況すべて", table: "表", cards: "カード", clear: "絞り込みを解除",
+      sort: "並び替え", low: "↑ 安い順", high: "↓ 高い順",
+      count: (a, b) => a === b ? `${b}件` : `${b}件中 ${a}件`,
+      verified: d => d ? `確認日 ${d}` : "",
+      none: "該当する農園はありません。", details: "詳細", free: "無料", freeShip: "送料無料",
+      shipQ: "送料 ?", plusShip: y => ` + 送料${y}`, delivered: "送料込み", exShip: "送料別",
+      tipShip: "東京への送料は未確認", tipDel: "送料未確認", tipEst: "送料表からの推定",
+      foot1: "価格は税込。送料込み ¥/L は東京への送料を含みます。",
+      foot2: `<span class="unv">点線</span>または<span style="color:var(--amber-ink)">?</span>は未確認。≈ は容量の推定値。`,
+      checked: (v, n, d) => `${n}件中 ${v}件を完全に検証済み・最終確認 ${d}・価格と在庫はリアルタイムではありません。`,
+      disclaimer: "個人が作成した非公式の一覧で、農園・店舗とは関係ありません。各販売者の公開ページから集めた情報のため、古い・誤っている場合があります。購入前に必ず販売者のページをご確認ください。内容は無保証です。",
+      themeDark: "☾ ダーク", themeLight: "☀ ライト",
+      cols: {farm:"農園", pref:"都道府県", litres:"容量", price:"価格", perL:"¥/L", ship:"送料", delivered:"送料込み ¥/L", status:"在庫"},
+      status: {in:"在庫あり", out:"売り切れ", pre:"予約受付中", unknown:"不明"},
+      tastes: {Sweet:"甘口", Balanced:"バランス", Tart:"酸味"},
+      check: {listing:"掲載内容は未確認", straight:"ストレートの記載なし", ingredients:"原材料の記載なし", vitaminC:"ビタミンCの記載なし", farm:"自家農園か未確認", volume:"容量は未確認", tax:"税別の可能性あり"},
+      tags: {"Discounted":"訳あり", "Subscription":"定期便", "Member price":"会員価格", "Members only":"会員限定", "Farm-run press":"農園直営の搾汁所", "Marketplace":"モール出店"},
+      prefs: {Hokkaido:"北海道", Aomori:"青森", Iwate:"岩手", Akita:"秋田", Miyagi:"宮城", Yamagata:"山形", Fukushima:"福島", Ibaraki:"茨城", Tochigi:"栃木", Gunma:"群馬", Niigata:"新潟", Toyama:"富山", Ishikawa:"石川", Yamanashi:"山梨", Nagano:"長野", Gifu:"岐阜", Shizuoka:"静岡", Tottori:"鳥取", Hiroshima:"広島"},
+      vars: {"Fuji":"ふじ", "Sun Fuji":"サンふじ", "Jonagold":"ジョナゴールド", "Shinano Gold":"シナノゴールド", "Orin":"王林", "Shinano Sweet":"シナノスイート", "Kogyoku":"紅玉", "Tsugaru":"つがる", "Mutsu":"陸奥", "Toki":"トキ", "Akibae":"秋映", "Haruka":"はるか", "Kurenai no Yume":"紅の夢", "Meigetsu":"名月", "Gunma Meigetsu":"ぐんま名月", "Masayume":"まさゆめ", "Kaho":"華宝", "Hokuto":"北斗", "Jonared":"ジョナレッド", "Sansa":"さんさ", "Kio":"黄王", "Chiyuki":"千雪", "Hoshi no Kinka":"星の金貨", "Miki Life":"未希ライフ", "Ayaka":"彩香", "Morino Kagayaki":"もりのかがやき", "Koizora":"恋空", "Merci":"メルシー", "Early Fuji":"早生ふじ", "Hac Nine":"ハックナイン", "Himekami":"姫神", "Red Gold":"レッドゴールド", "Sekai Ichi":"世界一", "Sun Jonagold":"サンジョナゴールド"},
+    },
+  };
+  let lang = store.get("ajj-lang") || ((navigator.language || "").toLowerCase().startsWith("ja") ? "ja" : "en");
+  const L = () => T[lang];
+  const tr = (map, v) => (L()[map] && L()[map][v]) || v;
+
+  const yen = n => "¥" + Math.round(n).toLocaleString("en-US");
+  const est = r => r.checks.includes("volume") ? "≈" : "";
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const STATUS_ORDER = {in:0, pre:1, unknown:2, out:3};
+  const NORTH_TO_SOUTH = ["Hokkaido","Aomori","Iwate","Akita","Miyagi","Yamagata","Fukushima","Ibaraki","Tochigi","Gunma","Niigata","Toyama","Ishikawa","Yamanashi","Nagano","Gifu","Shizuoka","Tottori","Hiroshima"];
+  const prefRank = p => { const i = NORTH_TO_SOUTH.indexOf(p); return i < 0 ? 99 : i; };
+
+  const rows = DATA.map(d => ({...d, checks:d.checks || [], tags:d.tags || [],
+    perL: d.price / d.litres,
+    delivered: d.ship == null ? null : (d.price + d.ship) / d.litres}));
+  const delivered = rows.map(r => r.delivered).filter(v => v != null);
+  const dMin = Math.min(...delivered), dMax = Math.max(...delivered);
+  const COLS = [["farm"],["pref"],["litres",1],["price",1],["perL",1],["ship",1],["delivered",1],["status"]];
+  let sortKey = "delivered", dir = 1;
+  const picked = new Set(), tastes = new Set();
+  const TASTE = {
+    Sweet: ["Fuji","Sun Fuji","Orin","Shinano Sweet","Toki","Mutsu","Tsugaru","Haruka","Meigetsu","Gunma Meigetsu","Hokuto","Kio"],
+    Balanced: ["Jonagold","Shinano Gold","Akibae","Sansa","Jonared"],
+    Tart: ["Kogyoku","Kurenai no Yume","Granny Smith","Bramley"],
+  };
+  const TASTE_COLOR = {Sweet:"var(--red)", Balanced:"var(--juice)", Tart:"var(--leaf)"};
+  const tasteOf = r => Object.keys(TASTE).filter(t => (r.varieties || []).some(v => TASTE[t].includes(v)));
+  const prefs = [...new Set(rows.map(r => r.pref))].sort((a, b) => prefRank(a) - prefRank(b));
+  const hue = p => `hsl(${(prefRank(p) * 37) % 360} 45% 48%)`;
+  const verified = rows.filter(r => !r.checks.length).length;
+
+  const product = r => lang === "ja" && r.product_ja ? r.product_ja : r.product;
+  const note = r => lang === "ja" && r.note_ja ? r.note_ja : r.note;
+  const unv = (text, why) => `<span class="unv" title="${esc(why)}">${text}</span>`;
+  const shipCell = r => r.ship == null ? unv("?", L().tipShip) : r.checks.includes("shipping") ? unv(r.ship === 0 ? L().free : yen(r.ship), L().tipEst) : r.ship === 0 ? L().free : yen(r.ship);
+  const gauge = v => `<span class="gauge" aria-hidden="true"><i style="width:${dMax > dMin ? 12 + 88 * (v - dMin) / (dMax - dMin) : 50}%"></i></span>`;
+  const delCell = r => r.delivered == null ? unv("?", L().tipDel) : `<span class="del"><b>${est(r)}${yen(r.delivered)}</b>${gauge(r.delivered)}</span>`;
+  const stCell = r => `<span class="st ${r.status}">${L().status[r.status]}</span>`;
+  const tags = r => r.tags.map(t => `<span class="tag">${esc(tr("tags", t))}</span>`).join("");
+  const caveat = r => { const c = r.checks.filter(k => k !== "shipping"); return c.length ? `<span class="cav">${c.map(k => L().check[k] || k).join(" · ")}</span>` : ""; };
+  const more = r => { const t = [note(r), L().verified(r.verified)].filter(Boolean).join(" "); return t ? `<details class="more"><summary>${L().details}</summary>${esc(t)}</details>` : ""; };
+  const vars = r => { const v = (r.varieties || []).filter(x => x !== "Blend"); return v.length ? `<span class="vars">${esc(v.map(x => tr("vars", x)).join(" · "))}</span>` : ""; };
+  const prefName = p => tr("prefs", p);
+  const prefCell = r => `<span class="pref" style="--pc:${hue(r.pref)}">${esc(prefName(r.pref))}</span>`;
+
+  function cmp(a, b) {
+    let x = a[sortKey], y = b[sortKey];
+    if (sortKey === "status") { x = STATUS_ORDER[x]; y = STATUS_ORDER[y]; }
+    if (sortKey === "pref") { x = prefRank(x); y = prefRank(y); }
+    if (x == null && y == null) return a.perL - b.perL;
+    if (x == null) return 1;
+    if (y == null) return -1;
+    const c = typeof x === "number" ? x - y : String(x).localeCompare(String(y), "ja");
+    return c * dir || a.perL - b.perL;
+  }
+
+  function filtered() {
+    const words = $("q").value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    const s = $("stock").value;
+    return rows.filter(r => {
+      if (picked.size && !picked.has(r.pref)) return false;
+      if (tastes.size && !tasteOf(r).some(t => tastes.has(t))) return false;
+      if (s && r.status !== s) return false;
+      const v = r.varieties || [];
+      const hay = [r.farm, r.pref, T.ja.prefs[r.pref], r.product, r.product_ja, r.note, r.note_ja, T.en.status[r.status], T.ja.status[r.status], ...r.tags, ...r.tags.map(t => T.ja.tags[t]), ...v, ...v.map(x => T.ja.vars[x]), ...tasteOf(r), ...tasteOf(r).map(t => T.ja.tastes[t])].filter(Boolean).join(" ").toLowerCase();
+      return words.every(w => hay.includes(w));
+    }).sort(cmp);
+  }
+
+  function renderStatic() {
+    root.lang = lang;
+    document.querySelectorAll("[data-t]").forEach(el => { el.textContent = L()[el.dataset.t]; });
+    document.querySelectorAll(".seg.lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+    $("q").placeholder = L().search;
+    $("q").setAttribute("aria-label", L().search);
+    const s = $("stock").value;
+    $("stock").innerHTML = `<option value="">${L().anyStock}</option>` + ["in","pre","out","unknown"].map(k => `<option value="${k}">${L().status[k]}</option>`).join("");
+    $("stock").value = s;
+    $("sortM").innerHTML = COLS.map(([k]) => `<option value="${k}">${L().sort}: ${L().cols[k]}</option>`).join("");
+    $("foot2").innerHTML = L().foot2;
+    $("checked").textContent = L().checked(verified, rows.length, CHECKED);
+    paintTheme();
+  }
+
+  function renderChips() {
+    const n = p => rows.filter(r => r.pref === p).length;
+    $("prefs").setAttribute("aria-label", L().cols.pref);
+    $("prefs").innerHTML = `<button class="chip" type="button" data-p="" aria-pressed="${!picked.size}">${L().all}<i>${rows.length}</i></button>` +
+      prefs.map(p => `<button class="chip" type="button" data-p="${esc(p)}" aria-pressed="${picked.has(p)}">${esc(prefName(p))}<i>${n(p)}</i></button>`).join("");
+    const nt = t => rows.filter(r => tasteOf(r).includes(t)).length;
+    $("tastes").setAttribute("aria-label", L().taste);
+    $("tastes").innerHTML = `<span class="lbl">${L().taste}</span>` + Object.keys(TASTE).map(t =>
+      `<button class="chip" type="button" data-t2="${t}" aria-pressed="${tastes.has(t)}" title="${esc(TASTE[t].map(x => tr("vars", x)).join(", "))}"><span class="dot" style="background:${TASTE_COLOR[t]}"></span>${L().tastes[t]}<i>${nt(t)}</i></button>`).join("");
+  }
+
+  function renderHead() {
+    $("head").innerHTML = COLS.map(([k, r]) => {
+      const on = k === sortKey;
+      const aria = on ? (dir === 1 ? "ascending" : "descending") : "none";
+      return `<th class="${r ? "r" : ""}" aria-sort="${aria}"><button type="button" data-key="${k}">${L().cols[k]}<span class="arrow" aria-hidden="true">${on && dir === -1 ? "▼" : "▲"}</span></button></th>`;
+    }).join("");
+    $("sortM").value = sortKey;
+    $("dirM").textContent = dir === 1 ? L().low : L().high;
+  }
+
+  function render() {
+    const list = filtered();
+    renderHead();
+    renderChips();
+    $("rows").innerHTML = list.length ? list.map(r => `<tr class="${r.status === "out" ? "is-out" : ""}">
+      <td class="farm"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.farm)}</a>${tags(r)}<span class="prod">${esc(product(r))} ${more(r)}</span>${vars(r)}${caveat(r)}</td>
+      <td>${prefCell(r)}</td>
+      <td class="r num">${est(r)}${r.litres} L</td>
+      <td class="r num">${yen(r.price)}</td>
+      <td class="r num">${est(r)}${yen(r.perL)}</td>
+      <td class="r num">${shipCell(r)}</td>
+      <td class="r num">${delCell(r)}</td>
+      <td>${stCell(r)}</td></tr>`).join("")
+      : `<tr><td colspan="8" class="empty">${L().none}</td></tr>`;
+    $("cards").innerHTML = list.length ? list.map(r => `<article class="card">
+      <div class="name"><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.farm)} ↗</a>${tags(r)}</div>
+      <div class="price mincho num">${est(r)}${r.delivered == null ? yen(r.perL) : yen(r.delivered)}<small> /L</small></div>
+      <div class="line">${prefCell(r)} · ${r.litres} L · ${yen(r.price)} + ${r.ship == null ? unv(L().shipQ, L().tipShip) : r.ship === 0 ? L().freeShip : yen(r.ship)}</div>
+      <div class="right">${r.delivered == null ? L().exShip : L().delivered}</div>
+      <div class="full">${stCell(r)} <span class="line">· ${esc(product(r))}</span> <span class="line">${more(r)}</span>${vars(r)}</div>
+      ${caveat(r) ? `<div class="full">${caveat(r)}</div>` : ""}</article>`).join("")
+      : `<div class="empty">${L().none}</div>`;
+    const any = $("q").value || picked.size || tastes.size || $("stock").value;
+    $("count").textContent = L().count(list.length, rows.length);
+    $("reset").hidden = !any;
+  }
+
+  function picks() {
+    const r = rows.filter(r => !r.checks.length && r.status === "in" && r.delivered != null).sort((a, b) => a.delivered - b.delivered)[0];
+    $("deal").hidden = !r;
+    if (r) { $("deal").href = r.url; $("deal").innerHTML = L().deal(esc(r.farm), yen(r.delivered)); }
+  }
+
+  $("head").addEventListener("click", e => { const b = e.target.closest("button[data-key]"); if (!b) return; if (b.dataset.key === sortKey) dir = -dir; else { sortKey = b.dataset.key; dir = 1; } render(); });
+  $("tastes").addEventListener("click", e => { const b = e.target.closest("button[data-t2]"); if (!b) return; const t = b.dataset.t2; if (tastes.has(t)) tastes.delete(t); else tastes.add(t); render(); });
+  $("prefs").addEventListener("click", e => { const b = e.target.closest("button[data-p]"); if (!b) return; const p = b.dataset.p; if (!p) picked.clear(); else if (picked.has(p)) picked.delete(p); else picked.add(p); render(); });
+  $("sortM").onchange = e => { sortKey = e.target.value; dir = 1; render(); };
+  $("dirM").onclick = () => { dir = -dir; render(); };
+  $("q").oninput = $("stock").onchange = render;
+  $("reset").onclick = () => { $("q").value = $("stock").value = ""; picked.clear(); tastes.clear(); render(); };
+  document.querySelectorAll(".seg.lang button").forEach(b => b.onclick = () => { lang = b.dataset.lang; store.set("ajj-lang", lang); renderStatic(); picks(); render(); });
+
+  function setView(v) {
+    root.dataset.view = v;
+    document.querySelectorAll(".seg.view button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.view === v)));
+  }
+  document.querySelectorAll(".seg.view button").forEach(b => b.onclick = () => { setView(b.dataset.view); store.set("ajj-view", b.dataset.view); });
+  const mq = matchMedia("(max-width:760px)");
+  const applyView = () => setView(mq.matches ? "cards" : (store.get("ajj-view") || "table"));
+  mq.addEventListener("change", applyView);
+  applyView();
+
+  const dark = () => root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme:dark)").matches;
+  function paintTheme() { $("theme").textContent = dark() ? L().themeLight : L().themeDark; }
+  const saved = store.get("ajj-theme");
+  if (saved) root.dataset.theme = saved;
+  $("theme").onclick = () => { root.dataset.theme = dark() ? "light" : "dark"; store.set("ajj-theme", root.dataset.theme); paintTheme(); };
+
+  renderStatic();
+  picks();
+  render();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,1680 @@
+[
+ {
+  "farm": "赤石農園",
+  "pref": "Aomori",
+  "product": "Labelless, short best-before · 1 L × 12",
+  "litres": 12,
+  "price": 4280,
+  "ship": 1000,
+  "status": "out",
+  "tags": [
+   "Discounted"
+  ],
+  "url": "https://www.hirosaki-redapple.com/products/wakeari-ringojuice-3",
+  "checks": [],
+  "note": "Straight, ingredients: apples only. Pressed under contract by イカリ食品工業 from the farm's apples.",
+  "varieties": [
+   "Tsugaru",
+   "Jonagold",
+   "Fuji"
+  ],
+  "product_ja": "ラベルなし・賞味期限短め・1L×12本",
+  "note_ja": "ストレート、原材料はりんごのみ。農園のりんごをイカリ食品工業が委託搾汁。"
+ },
+ {
+  "farm": "赤石農園",
+  "pref": "Aomori",
+  "product": "Labelless · 1 L × 12",
+  "litres": 12,
+  "price": 6160,
+  "ship": 1000,
+  "status": "in",
+  "tags": [],
+  "url": "https://www.hirosaki-redapple.com/products/ringojuice-3",
+  "checks": [],
+  "note": "Straight, ingredients: apples only. Pressed under contract by イカリ食品工業 from the farm's apples. Free shipping from ¥8,500.",
+  "varieties": [
+   "Tsugaru",
+   "Jonagold",
+   "Fuji"
+  ],
+  "product_ja": "ラベルなし・1L×12本",
+  "note_ja": "ストレート、原材料はりんごのみ。農園のりんごをイカリ食品工業が委託搾汁。8,500円以上で送料無料。"
+ },
+ {
+  "farm": "カネシゲ農園",
+  "pref": "Nagano",
+  "product": "Monthly delivery",
+  "litres": 15,
+  "price": 7500,
+  "ship": null,
+  "status": "unknown",
+  "tags": [
+   "Subscription"
+  ],
+  "url": "https://kaneshige.shop/items/60b812641c69924107e474c3",
+  "checks": [
+   "listing"
+  ],
+  "note": "Shop blocks automated checks. Price, contents and stock not re-verified.",
+  "varieties": [],
+  "product_ja": "定期便",
+  "note_ja": "ショップが自動確認をブロック。価格・内容・在庫は再確認していない。"
+ },
+ {
+  "farm": "カネシゲ農園",
+  "pref": "Nagano",
+  "product": "Monthly delivery",
+  "litres": 6,
+  "price": 3300,
+  "ship": null,
+  "status": "unknown",
+  "tags": [
+   "Subscription"
+  ],
+  "url": "https://kaneshige.shop/items/65bacfd57e95400b4efbdefa",
+  "checks": [
+   "listing"
+  ],
+  "note": "Shop blocks automated checks. Price, contents and stock not re-verified.",
+  "varieties": [],
+  "product_ja": "定期便",
+  "note_ja": "ショップが自動確認をブロック。価格・内容・在庫は再確認していない。"
+ },
+ {
+  "farm": "カネシゲ農園",
+  "pref": "Nagano",
+  "product": "",
+  "litres": 6,
+  "price": 3888,
+  "ship": null,
+  "status": "unknown",
+  "tags": [],
+  "url": "https://kaneshige.shop/items/5eb203e95157622c215f44a7",
+  "checks": [
+   "listing"
+  ],
+  "note": "Shop blocks automated checks. Price, contents and stock not re-verified.",
+  "varieties": [],
+  "product_ja": "",
+  "note_ja": "ショップが自動確認をブロック。価格・内容・在庫は再確認していない。"
+ },
+ {
+  "farm": "斎藤りんご園",
+  "pref": "Fukushima",
+  "product": "Fuji · 1 L × 10",
+  "litres": 10,
+  "price": 6000,
+  "ship": 1000,
+  "status": "out",
+  "tags": [],
+  "url": "https://ringoyasaito.thebase.in/items/24598965",
+  "checks": [
+   "straight"
+  ],
+  "note": "Labeled additive-free 100% juice, no preservatives. Straight vs. concentrate not stated.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "ふじ・1L×10本",
+  "note_ja": "無添加果汁100%と表示、保存料不使用。ストレートか濃縮還元かは記載なし。"
+ },
+ {
+  "farm": "斎藤りんご園",
+  "pref": "Fukushima",
+  "product": "Fuji · 1 L × 6",
+  "litres": 6,
+  "price": 3600,
+  "ship": 1000,
+  "status": "in",
+  "tags": [],
+  "url": "https://ringoyasaito.thebase.in/items/24598881",
+  "checks": [
+   "straight"
+  ],
+  "note": "Last unit, limit 1 per order. Labeled additive-free 100% juice. Straight vs. concentrate not stated.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "ふじ・1L×6本",
+  "note_ja": "残り1点、1注文につき1点まで。無添加果汁100%と表示。ストレートか濃縮還元かは記載なし。"
+ },
+ {
+  "farm": "高角園",
+  "pref": "Akita",
+  "product": "1 L × 12",
+  "litres": 12,
+  "price": 7400,
+  "ship": 1100,
+  "status": "unknown",
+  "tags": [
+   "Member price"
+  ],
+  "url": "https://koukakuen.com/item-detail/1158736",
+  "checks": [],
+  "note": "¥7,400 needs free member sign-up; ¥8,400 otherwise. Straight, no additives. Stock not shown.",
+  "varieties": [],
+  "product_ja": "1L×12本",
+  "note_ja": "7,400円は無料会員登録が必要、未登録の場合は8,400円。ストレート、無添加。在庫表示なし。"
+ },
+ {
+  "farm": "油屋農園",
+  "pref": "Nagano",
+  "product": "1 L × 6",
+  "litres": 6,
+  "price": 4100,
+  "ship": null,
+  "status": "in",
+  "tags": [],
+  "url": "https://aburayanouen.raku-uru.jp/item-detail/972368",
+  "checks": [
+   "straight",
+   "ingredients",
+   "shipping"
+  ],
+  "note": "Labeled additive-free only. Straight and ingredients not stated. Shipping per Yamato rates.",
+  "varieties": [],
+  "product_ja": "1L×6本",
+  "note_ja": "無添加との表示のみ。ストレートかどうか、原材料は記載なし。送料はヤマト運輸の料金表による。"
+ },
+ {
+  "farm": "田中林檎園",
+  "pref": "Aomori",
+  "product": "Sun Fuji & Orin tasting set · 1 L × 6",
+  "litres": 6,
+  "price": 4320,
+  "ship": 990,
+  "status": "out",
+  "tags": [],
+  "url": "https://tanaka-ringoen.com/?pid=178535179",
+  "checks": [],
+  "note": "Straight, apples only, no vitamin C. Juice-only orders ship anywhere for ¥900 + tax. Fixed set of 3 Sun Fuji and 3 Orin bottles.",
+  "varieties": [
+   "Sun Fuji",
+   "Orin"
+  ],
+  "product_ja": "サンふじ・王林 飲み比べセット・1L×6本",
+  "note_ja": "ストレート、りんごのみ、ビタミンC無添加。ジュースのみの注文は全国一律900円＋税で発送。サンふじ3本・王林3本の固定セット。"
+ },
+ {
+  "farm": "北田りんご園",
+  "pref": "Iwate",
+  "product": "Mixed varieties · 1 L × 6",
+  "litres": 6,
+  "price": 4500,
+  "ship": 970,
+  "status": "pre",
+  "tags": [],
+  "url": "https://kitada-ringoen.com/itemlist.html",
+  "checks": [],
+  "note": "Straight, no sugar or water. Pre-order, ships mid-December. Order by form or email. Another page lists ¥4,100.",
+  "varieties": [
+   "Fuji",
+   "Shinano Gold",
+   "Shinano Sweet",
+   "Haruka",
+   "Kogyoku",
+   "Kurenai no Yume"
+  ],
+  "product_ja": "品種ミックス・1L×6本",
+  "note_ja": "ストレート、砂糖・加水なし。予約販売、12月中旬発送。注文はフォームまたはメールで。別ページでは4,100円と記載。"
+ },
+ {
+  "farm": "神りんご園",
+  "pref": "Aomori",
+  "product": "1 L × 12",
+  "litres": 12,
+  "price": 9360,
+  "ship": 0,
+  "status": "out",
+  "tags": [],
+  "url": "https://jinringo.theshop.jp/items/73916645",
+  "checks": [],
+  "note": "Straight, no additives or sugar. Blend of Fuji with Orin, Gunma Meigetsu and Hoshi no Kinka.",
+  "varieties": [
+   "Blend"
+  ],
+  "product_ja": "1L×12本",
+  "note_ja": "ストレート、添加物・砂糖不使用。ふじを主に王林・ぐんま名月・星の金貨をブレンド。"
+ },
+ {
+  "farm": "津軽りんご加工センター",
+  "pref": "Aomori",
+  "product": "1 L × 12",
+  "litres": 12,
+  "price": 9600,
+  "ship": null,
+  "status": "in",
+  "tags": [
+   "Farm-run press"
+  ],
+  "url": "https://www.tsugaru-ringo.jp/shop",
+  "checks": [
+   "shipping"
+  ],
+  "note": "Presses apples from its own 2 ha orchard (also presses for others). No sugar, water or antioxidant. Tax and Sagawa shipping shown at checkout.",
+  "varieties": [],
+  "product_ja": "1L×12本",
+  "note_ja": "自社の2haの園地のりんごを搾汁（他者からの受託搾汁も行う）。砂糖・加水・酸化防止剤なし。税と佐川急便の送料は購入手続き時に表示。"
+ },
+ {
+  "farm": "せいの農園",
+  "pref": "Aomori",
+  "product": "1 L × 12",
+  "litres": 12,
+  "price": 10000,
+  "ship": 1200,
+  "status": "in",
+  "tags": [],
+  "url": "https://www.pureapple-seino.jp/?pid=77277142",
+  "checks": [],
+  "note": "Straight, ingredients: apples only. Stock not shown. Orderable today; varieties are the farm's choice.",
+  "varieties": [],
+  "product_ja": "1L×12本",
+  "note_ja": "ストレート、原材料はりんごのみ。在庫表示なし。現在注文可能。品種は農園おまかせ。"
+ },
+ {
+  "farm": "クダモノラクエン",
+  "pref": "Yamagata",
+  "product": "1 L × 6",
+  "litres": 6,
+  "price": 5400,
+  "ship": null,
+  "status": "in",
+  "tags": [],
+  "url": "https://kudamonorakuen.com/item-detail/1045121",
+  "checks": [
+   "shipping"
+  ],
+  "note": "Straight, no water or additives. Shipping per Yamato rates. Company that grows its own apples.",
+  "varieties": [],
+  "product_ja": "1L×6本",
+  "note_ja": "ストレート、加水・添加物なし。送料はヤマト運輸の料金表による。りんごを自社栽培する会社。"
+ },
+ {
+  "farm": "ユートリーファーム",
+  "pref": "Aomori",
+  "product": "3-variety blend · 1 L × 6",
+  "litres": 6,
+  "price": 5454,
+  "ship": 0,
+  "status": "in",
+  "tags": [],
+  "url": "https://you-tree-farm.shop-pro.jp/?pid=162703652",
+  "checks": [],
+  "note": "Ingredients: apples only, no vitamin C. Shop run by a Nagoya e-commerce partner for the farm.",
+  "varieties": [
+   "Sun Fuji",
+   "Meigetsu",
+   "Jonagold"
+  ],
+  "product_ja": "3品種ブレンド・1L×6本",
+  "note_ja": "原材料はりんごのみ、ビタミンC無添加。ショップは名古屋のEC事業者が農園に代わって運営。"
+ },
+ {
+  "farm": "まつじるし農園",
+  "pref": "Nagano",
+  "product": "1 L × 6",
+  "litres": 6,
+  "price": 6000,
+  "ship": 0,
+  "status": "unknown",
+  "tags": [],
+  "url": "https://matsujirushi-farm.jimdofree.com/加工品/",
+  "checks": [],
+  "note": "Price includes shipping. Order by email or phone. Stock not shown.",
+  "varieties": [],
+  "product_ja": "1L×6本",
+  "note_ja": "価格は送料込み。注文はメールまたは電話で。在庫表示なし。"
+ },
+ {
+  "farm": "工藤農園",
+  "pref": "Aomori",
+  "product": "1 L × 3",
+  "litres": 3,
+  "price": 3240,
+  "ship": null,
+  "status": "in",
+  "tags": [],
+  "url": "https://kudofarmshop.com/item-detail/1818283",
+  "checks": [
+   "vitaminC",
+   "straight",
+   "shipping"
+  ],
+  "note": "No flavoring, coloring or preservatives; vitamin C and straight not stated. Tokyo shipping ¥960–1,550 by box size. Each bottle can be Shinano Gold, Masayume or Tsugaru.",
+  "varieties": [
+   "Shinano Gold",
+   "Masayume",
+   "Tsugaru"
+  ],
+  "product_ja": "1L×3本",
+  "note_ja": "香料・着色料・保存料不使用。ビタミンCとストレートかどうかは記載なし。東京への送料は箱サイズにより960～1,550円。1本ごとにシナノゴールド・まさゆめ・つがるから選択。"
+ },
+ {
+  "farm": "深瀬農園",
+  "pref": "Yamagata",
+  "product": "720 ml × 6",
+  "litres": 4.32,
+  "price": 5400,
+  "ship": null,
+  "status": "out",
+  "tags": [],
+  "url": "https://fukasenouen.com/item-detail/1045732",
+  "checks": [
+   "shipping"
+  ],
+  "note": "No vitamin C or flavoring. Shipping per Yamato rates. Sold by 株式会社ベジフルA. Title says Sun Jonagold although the description mentions Sun Fuji.",
+  "varieties": [
+   "Sun Jonagold"
+  ],
+  "product_ja": "720ml×6本",
+  "note_ja": "ビタミンC・香料無添加。送料はヤマト運輸の料金表による。販売は株式会社ベジフルA。商品名はサンジョナゴールドだが説明文にはサンふじと記載。"
+ },
+ {
+  "farm": "中島農園",
+  "pref": "Gunma",
+  "product": "1 L × 6",
+  "litres": 6,
+  "price": 7800,
+  "ship": 1123,
+  "status": "in",
+  "tags": [],
+  "url": "http://puramunosato.jp/SHOP/ju01.html",
+  "checks": [
+   "straight"
+  ],
+  "note": "Order by email. Stock not shown. Straight not stated. Page shows a quantity field and is marked in stock.",
+  "varieties": [],
+  "product_ja": "1L×6本",
+  "note_ja": "注文はメールで。在庫表示なし。ストレートかどうかは記載なし。購入数欄があり在庫ありと表示。"
+ },
+ {
+  "farm": "中島果樹園",
+  "pref": "Toyama",
+  "product": "1 L bottles, 6 ordered",
+  "litres": 6,
+  "price": 8880,
+  "ship": 0,
+  "status": "in",
+  "tags": [],
+  "url": "https://nakashima15.base.shop/items/91657602",
+  "checks": [],
+  "note": "¥1,480 per bottle. Ingredients: apples only. Free shipping from ¥8,000.",
+  "varieties": [],
+  "product_ja": "1L瓶、6本注文",
+  "note_ja": "1本1,480円。原材料はりんごのみ。8,000円以上で送料無料。"
+ },
+ {
+  "farm": "桜庭りんご農園",
+  "pref": "Aomori",
+  "product": "1 L × 12 (unlabeled, home use)",
+  "litres": 12,
+  "price": 8200,
+  "ship": 0,
+  "status": "in",
+  "tags": [
+   "Marketplace"
+  ],
+  "url": "https://item.rakuten.co.jp/sakuraba-apple/201002/",
+  "checks": [],
+  "note": "Itayanagi farm's Rakuten shop; ingredients Aomori apples only, straight, no antioxidant used; 9 varieties to choose from, the mix is Sun Fuji based; free shipping. On 2026-12-01 Orin, Tsugaru, Early Fuji, Jonagold and several mixed sets were in stock; plain Sun Fuji was sold out.",
+  "varieties": [
+   "Sun Fuji",
+   "Orin",
+   "Kio",
+   "Tsugaru",
+   "Early Fuji",
+   "Jonagold",
+   "Kogyoku",
+   "Toki",
+   "Blend"
+  ],
+  "product_ja": "1L×12本（ラベルなし・家庭用）",
+  "note_ja": "板柳の農園の楽天ショップ。原材料は青森県産りんごのみ、ストレート、酸化防止剤不使用。9品種から選択可、ミックスはサンふじが主体。送料無料。2026-12-01時点で王林・つがる・早生ふじ・ジョナゴールドと一部の詰め合わせは在庫あり、サンふじ単品は売り切れ。"
+ },
+ {
+  "farm": "唐牛苹果園",
+  "pref": "Aomori",
+  "product": "Carton · 1 L × 6",
+  "litres": 6,
+  "price": 5480,
+  "ship": 0,
+  "status": "in",
+  "tags": [],
+  "url": "https://www.karo-farm.com/product-page/%E3%82%8A%E3%82%93%E3%81%94%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%B9-%E7%B4%99%E3%83%91%E3%83%83%E3%82%AF-1l-6%E6%9C%AC%E3%82%BB%E3%83%83%E3%83%88-%E9%80%81%E6%96%99%E8%BE%BC%E3%81%BF",
+  "checks": [],
+  "note": "Fujisaki farm; ingredients Aomori apples only, 100% straight with no additives; product page says shipping included except Kyushu/Okinawa but the site footer lists 1,300 yen for Kanto.",
+  "varieties": [],
+  "product_ja": "紙パック・1L×6本",
+  "note_ja": "藤崎の農園。原材料は青森県産りんごのみ、無添加のストレート100%。商品ページでは九州・沖縄を除き送料込みとあるが、サイトのフッターには関東1,300円と記載。"
+ },
+ {
+  "farm": "フジタ林檎園",
+  "pref": "Aomori",
+  "product": "1 L × 12",
+  "litres": 12,
+  "price": 10000,
+  "ship": 0,
+  "status": "in",
+  "tags": [],
+  "url": "http://fujita-ringoen.com/juice1l.html",
+  "checks": [
+   "straight",
+   "ingredients",
+   "vitaminC"
+  ],
+  "note": "Hirosaki (Onizawa) farm; sold as additive-free 100% apple juice with price including shipping and tax; no ingredient line or straight wording; fc2 cart.",
+  "varieties": [],
+  "product_ja": "1L×12本",
+  "note_ja": "弘前（鬼沢）の農園。無添加りんごジュース100%として送料・税込価格で販売。原材料表示やストレートの記載なし。fc2カート。"
+ },
+ {
+  "farm": "津軽ゆめりんごファーム",
+  "pref": "Aomori",
+  "product": "Choice of varieties · 1 L × 12",
+  "litres": 12,
+  "price": 10800,
+  "ship": 0,
+  "status": "in",
+  "tags": [],
+  "url": "https://yumeringo.net/item-detail/284029",
+  "checks": [
+   "straight"
+  ],
+  "note": "Hirosaki farm using only its own apples; ingredients apples only, fully additive-free; varieties selectable per bottle (Hokuto sold out); free shipping except Okinawa/islands; member price 10,500 yen. ¥10,800 is the regular price; members pay ¥10,500. Choose per bottle from 6 varieties or a blend; Hokuto is sold out.",
+  "varieties": [
+   "Miki Life",
+   "Tsugaru",
+   "Jonagold",
+   "Shinano Sweet",
+   "Sekai Ichi",
+   "Shinano Gold",
+   "Blend"
+  ],
+  "product_ja": "品種選択可・1L×12本",
+  "note_ja": "自園のりんごのみを使う弘前の農園。原材料はりんごのみ、完全無添加。1本ごとに品種を選択可（北斗は売り切れ）。沖縄・離島を除き送料無料。会員価格10,500円。通常価格は10,800円、会員は10,500円。1本ごとに6品種またはブレンドから選択。北斗は売切れ。"
+ },
+ {
+  "farm": "杉山自然栽培研究農園",
+  "pref": "Aomori",
+  "product": "Natural-farmed Fuji · 1 L × 2",
+  "litres": 2,
+  "price": 2500,
+  "ship": 970,
+  "status": "out",
+  "tags": [
+   "Marketplace"
+  ],
+  "url": "https://taberutokurasuto.com/shop/sugiyamashizen/item/201201135728470",
+  "checks": [],
+  "note": "Hirosaki pesticide- and fertilizer-free farm; 100% straight Fuji juice, no additives stated; only a 2-bottle set, listed as in preparation on taberutokurasuto.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "自然栽培ふじ・1L×2本",
+  "note_ja": "弘前の無農薬・無肥料栽培の農園。ふじのストレート100%ジュース、無添加と記載。2本セットのみ、taberutokurasutoでは準備中と表示。"
+ },
+ {
+  "farm": "風丸農場",
+  "pref": "Aomori",
+  "product": "Choice of 4 varieties · 720 ml × 6",
+  "litres": 4.32,
+  "price": 7700,
+  "ship": 0,
+  "status": "pre",
+  "tags": [
+   "Marketplace"
+  ],
+  "url": "https://item.rakuten.co.jp/kazemaru/1006616/",
+  "checks": [],
+  "note": "Farm at the foot of Mt. Iwaki; labeled 100% straight, ingredients apples only, no additives used; free shipping listed; buy button shows sales period not yet started.",
+  "varieties": [
+   "Kogyoku",
+   "Akai Ringo",
+   "Chiyuki",
+   "Hoshi no Kinka"
+  ],
+  "product_ja": "4品種から選択・720ml×6本",
+  "note_ja": "岩木山麓の農園。ストレート100%と表示、原材料はりんごのみ、添加物不使用。送料無料と記載。購入ボタンは販売期間前と表示。"
+ },
+ {
+  "farm": "サンタりんご園",
+  "pref": "Aomori",
+  "product": "Blend · 1 L × 12",
+  "litres": 12,
+  "price": 7500,
+  "ship": null,
+  "status": "in",
+  "tags": [],
+  "url": "https://shop.santapple.com/?pid=16644910",
+  "checks": [
+   "shipping"
+  ],
+  "note": "Kuroishi farm; ingredients 100% apple, no additives or sugar, described as natural juice unlike from-concentrate; wording on shipping being included is ambiguous. Single original blend, no variety choice.",
+  "varieties": [
+   "Blend"
+  ],
+  "product_ja": "ブレンド・1L×12本",
+  "note_ja": "黒石の農園。原材料はりんご100%、添加物・砂糖不使用、濃縮還元とは異なる天然果汁と説明。送料込みかどうかの記載はあいまい。オリジナルブレンドのみで品種選択なし。"
+ },
+ {
+  "farm": "きたやま農園",
+  "pref": "Aomori",
+  "product": "Fuji · 1 L × 2",
+  "litres": 2,
+  "price": 3500,
+  "ship": 800,
+  "status": "in",
+  "tags": [],
+  "url": "https://kitayamafarm.base.shop/items/101003794",
+  "checks": [
+   "ingredients",
+   "vitaminC"
+  ],
+  "note": "Kuroishi farm BASE shop; 100% straight, no preservatives; sold only in 2-bottle sets per variety; Kanto shipping 800 yen, free from 8,000 yen. One bottle is Fuji; the second is chosen from Fuji, Tsugaru, Jonagold, Kogyoku, Mixed or Meigetsu (+200 yen).",
+  "varieties": [
+   "Fuji",
+   "Tsugaru",
+   "Jonagold",
+   "Kogyoku",
+   "Blend",
+   "Gunma Meigetsu"
+  ],
+  "product_ja": "ふじ・1L×2本",
+  "note_ja": "黒石の農園のBASEショップ。ストレート100%、保存料不使用。品種ごとに2本セットのみの販売。関東への送料800円、8,000円以上で無料。1本はふじ、2本目はふじ・つがる・ジョナゴールド・紅玉・ミックス・名月（+200円）から選択。"
+ },
+ {
+  "farm": "鎌田りんご園",
+  "pref": "Aomori",
+  "product": "1 L × 12",
+  "litres": 12,
+  "price": 7776,
+  "ship": 1100,
+  "status": "unknown",
+  "tags": [],
+  "url": "https://kamada-ringoen.com/category/syukka_juice/",
+  "checks": [
+   "ingredients",
+   "vitaminC",
+   "tax"
+  ],
+  "note": "Page says all prices exclude tax (8%), but ¥7,776 equals ¥7,200 + 8%; confirm at checkout. Kanto shipping ¥1,100.",
+  "varieties": [
+   "Fuji",
+   "Orin",
+   "Mutsu"
+  ],
+  "product_ja": "1L×12本",
+  "note_ja": "ページには全価格税抜（8%）とあるが、7,776円は7,200円＋8%に等しい。購入手続き時に要確認。関東への送料1,100円。"
+ },
+ {
+  "farm": "藤原農園",
+  "pref": "Aomori",
+  "product": "720 ml × 6",
+  "litres": 4.32,
+  "price": 4536,
+  "ship": 778,
+  "status": "in",
+  "tags": [
+   "Marketplace"
+  ],
+  "url": "https://poke-m.com/products/164010",
+  "checks": [
+   "ingredients",
+   "vitaminC"
+  ],
+  "note": "Sannohe farm on Pocket Marche; product name says straight apple juice; no ingredient line shown; Tokyo shipping 778 yen. 50 units available on 2026-11-30; product text mentions a 2022 best-before date, so confirm batch.",
+  "varieties": [],
+  "product_ja": "720ml×6本",
+  "note_ja": "ポケットマルシェ出品の三戸の農園。商品名はストレートりんごジュース。原材料表示なし。東京への送料778円。2026-11-30時点で50点あり。商品説明に2022年の賞味期限の記載があるため、ロットを要確認。"
+ },
+ {
+  "farm": "福士農園",
+  "pref": "Aomori",
+  "product": "5-variety blend · 1 L × 6",
+  "litres": 6,
+  "price": 6500,
+  "ship": 0,
+  "status": "in",
+  "tags": [],
+  "url": "https://fukushi-nouen.com/product/%e3%82%8a%e3%82%93%e3%81%94%e3%82%b8%e3%83%a5%e3%83%bc%e3%82%b9/",
+  "checks": [],
+  "varieties": [
+   "Fuji",
+   "Orin",
+   "Shinano Gold",
+   "Jonagold",
+   "Toki"
+  ],
+  "note": "Namioka (Aomori City) farm; label says straight, 100% juice, ingredients Aomori apples, additive-free; shipping included.",
+  "product_ja": "5品種ブレンド・1L×6本",
+  "note_ja": "浪岡（青森市）の農園。ラベルにストレート、果汁100%、原材料は青森県産りんご、無添加と表示。送料込み。"
+ },
+ {
+  "farm": "さとうりんご園",
+  "pref": "Aomori",
+  "product": "1 L × 6",
+  "litres": 6,
+  "price": 5800,
+  "ship": 1550,
+  "status": "unknown",
+  "tags": [],
+  "url": "https://satoringoen.base.shop/items/49666209",
+  "checks": [
+   "straight"
+  ],
+  "varieties": [
+   "Fuji",
+   "Orin",
+   "Jonagold",
+   "Kogyoku",
+   "Blend"
+  ],
+  "note": "Goshogawara farm BASE shop; 100% Tsugaru apples, no sweetener, water or antioxidant added; variety choice; one per order; Kanto shipping 1,550 yen; restock-alert option shown. Two blends are offered: Sweet Blend and Special Blend (more tart).",
+  "product_ja": "1L×6本",
+  "note_ja": "五所川原の農園のBASEショップ。津軽産りんご100%、甘味料・加水・酸化防止剤なし。品種選択可。1注文につき1点。関東への送料1,550円。再入荷通知オプションあり。ブレンドはスイートブレンドとスペシャルブレンド（酸味強め）の2種。"
+ },
+ {
+  "farm": "まさひろ林檎園",
+  "pref": "Aomori",
+  "product": "Fuji · 1 L × 12",
+  "litres": 12,
+  "price": 12000,
+  "ship": 0,
+  "status": "in",
+  "tags": [],
+  "url": "https://www.masahiro-ringoen.com/product/448",
+  "checks": [],
+  "varieties": [
+   "Fuji"
+  ],
+  "note": "Hirosaki farm; labeled straight 100%, ingredients apples, mainly Fuji with other varieties in some batches; shipping included for mainland Japan; no stock status shown.",
+  "product_ja": "ふじ・1L×12本",
+  "note_ja": "弘前の農園。ストレート100%と表示、原材料はりんご、主にふじで一部ロットは他品種を含む。本土は送料込み。在庫状況の表示なし。"
+ },
+ {
+  "farm": "もりやま園",
+  "pref": "Aomori",
+  "product": "3 varieties · 1 L × 6",
+  "litres": 6,
+  "price": 8420,
+  "ship": 0,
+  "status": "in",
+  "tags": [
+   "Farm-run press"
+  ],
+  "url": "https://www.moriyamaen.com/SHOP/J-mutenka3shu_6set.html",
+  "checks": [],
+  "varieties": [
+   "Miki Life",
+   "Ayaka"
+  ],
+  "note": "Hirosaki farm; labeled straight, ingredients Hirosaki apples, no sugar or preservatives; title says free shipping, extra only for Kyushu and Okinawa.",
+  "product_ja": "3品種・1L×6本",
+  "note_ja": "弘前の農園。ストレートと表示、原材料は弘前産りんご、砂糖・保存料不使用。タイトルに送料無料とあり、九州・沖縄のみ追加料金。"
+ },
+ {
+  "farm": "西村りんご園",
+  "pref": "Aomori",
+  "product": "Choice of varieties · 1 L × 12",
+  "litres": 12,
+  "price": 9860,
+  "ship": 950,
+  "status": "in",
+  "tags": [],
+  "url": "http://www.nishimura-ringo.com/item/MT-12/",
+  "checks": [
+   "ingredients",
+   "vitaminC"
+  ],
+  "varieties": [
+   "Jonagold",
+   "Shinano Gold",
+   "Mutsu",
+   "Fuji",
+   "Shinano Sweet",
+   "Gunma Meigetsu",
+   "Toki",
+   "Morino Kagayaki",
+   "Hokuto",
+   "Orin"
+  ],
+  "note": "Hirosaki farm; 100% straight apple juice from ripe apples only, switched to an additive-free type in 2026; shipping extra (site table shows 950 yen to Kanto for 1 L bottled juice, box size unclear).",
+  "product_ja": "品種選択可・1L×12本",
+  "note_ja": "弘前の農園。完熟りんごのみを使ったストレート100%りんごジュース、2026年に無添加タイプへ切り替え。送料別（サイトの表では1L瓶ジュースの関東宛て950円、箱サイズは不明）。"
+ },
+ {
+  "farm": "紅玉の森（小田喜園）",
+  "pref": "Aomori",
+  "product": "Kogyoku · 1 L × 12",
+  "litres": 12,
+  "price": 5500,
+  "ship": null,
+  "status": "in",
+  "tags": [],
+  "url": "http://kougyoku-mori.net/?pid=8312584",
+  "checks": [
+   "straight",
+   "ingredients",
+   "vitaminC",
+   "shipping"
+  ],
+  "varieties": [
+   "Kogyoku"
+  ],
+  "note": "Gonohe (Kuraishi) Kogyoku grower; shop says 100% apple juice sold year-round, accepting orders; product page has no ingredient line; shipping charged separately with no rate table.",
+  "product_ja": "紅玉・1L×12本",
+  "note_ja": "五戸（倉石）の紅玉生産者。ショップではりんごジュース100%を通年販売、注文受付中とある。商品ページに原材料表示なし。送料は別途、料金表なし。"
+ },
+ {
+  "farm": "原田農園",
+  "pref": "Aomori",
+  "product": "Leaf-on Fuji · 1 L × 6",
+  "litres": 6,
+  "price": 4000,
+  "ship": null,
+  "status": "unknown",
+  "tags": [],
+  "url": "https://ringotokibakoto.com/apple_juice/apple_juice-28/",
+  "checks": [
+   "straight",
+   "ingredients",
+   "vitaminC",
+   "shipping"
+  ],
+  "varieties": [
+   "Fuji"
+  ],
+  "note": "Tsuruta farm; page sells 100% apple juice from unthinned-leaf Fuji in 1 L x 3 or x 6; no ingredient line, shipping or stock shown on the product page.",
+  "product_ja": "葉とらずふじ・1L×6本",
+  "note_ja": "鶴田の農園。葉とらずふじのりんごジュース100%を1L×3本または×6本で販売。商品ページに原材料・送料・在庫の表示なし。"
+ },
+ {
+  "farm": "山内ファーム",
+  "pref": "Aomori",
+  "product": "Fuji · 1 L × 12",
+  "litres": 12,
+  "price": 9500,
+  "ship": 1300,
+  "status": "out",
+  "tags": [],
+  "url": "https://yyfarm.theshop.jp/items/73988347",
+  "checks": [
+   "straight",
+   "ingredients",
+   "vitaminC"
+  ],
+  "varieties": [
+   "Fuji"
+  ],
+  "note": "Aomori farm BASE shop; 100% juice from tree-ripened Sun Fuji; no ingredient line; Kanto shipping 1,300 yen by Sagawa; sold out with restock alert.",
+  "product_ja": "ふじ・1L×12本",
+  "note_ja": "青森の農園のBASEショップ。樹上完熟サンふじの果汁100%。原材料表示なし。佐川急便で関東への送料1,300円。売り切れ、再入荷通知あり。"
+ },
+ {
+  "farm": "農ノ丸",
+  "pref": "Yamagata",
+  "product": "1 L × 6",
+  "litres": 6,
+  "price": 5450,
+  "ship": 970,
+  "status": "in",
+  "tags": [],
+  "url": "https://nounomaru.theshop.jp/items/79636020",
+  "checks": [],
+  "note": "Asahi-machi apples; page says 100% straight, ingredients apples only, no additives such as oxidizers; cart shown alongside restock-notice buttons; Yu-Pack to Kanto 970 yen.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "1L×6本",
+  "note_ja": "朝日町のりんご。ページにはストレート100%、原材料はりんごのみ、酸化防止剤などの添加物不使用とある。カートと再入荷通知ボタンを併記。ゆうパックで関東へ970円。"
+ },
+ {
+  "farm": "及川りんご園 (ミズサキノート)",
+  "pref": "Iwate",
+  "product": "1 L × 6",
+  "litres": 6,
+  "price": 8100,
+  "ship": null,
+  "status": "in",
+  "tags": [],
+  "url": "https://mizusakinote.com/?pid=122171898",
+  "checks": [
+   "shipping"
+  ],
+  "note": "Esashi farm's own juice: straight 100%, no water or sugar, additive-free, no preservatives; some varieties out at times; shipping 750-1,950 yen by weight and distance. Choose varieties in the order notes or take the farm's 6-variety assortment.",
+  "varieties": [
+   "Fuji",
+   "Jonagold",
+   "Toki",
+   "Orin",
+   "Shinano Gold",
+   "Kio",
+   "Blend"
+  ],
+  "product_ja": "1L×6本",
+  "note_ja": "江刺の農園の自家製ジュース。ストレート100%、加水・砂糖なし、無添加、保存料不使用。品種により欠品の時期あり。送料は重量と地域により750～1,950円。品種は備考欄で指定、またはおまかせ6品種。"
+ },
+ {
+  "farm": "鈴木農園",
+  "pref": "Fukushima",
+  "product": "Sun Fuji · 200 ml × 40",
+  "litres": 8,
+  "price": 11934,
+  "ship": 1386,
+  "status": "in",
+  "tags": [
+   "Discounted"
+  ],
+  "url": "https://www.suzuki-fruits.com/product/125",
+  "checks": [],
+  "note": "Iizaka farm; ingredients Sun Fuji only, 'no antioxidants, completely additive-free'; 15% bulk discount; page lists Tohoku/Kanto/Shinetsu shipping 1,386 yen.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "サンふじ・200ml×40本",
+  "note_ja": "飯坂の農園。原材料はサンふじのみ、「酸化防止剤不使用、完全無添加」。まとめ買いで15%割引。ページには東北・関東・信越への送料1,386円と記載。"
+ },
+ {
+  "farm": "ドリームファーム",
+  "pref": "Iwate",
+  "product": "Sun Fuji crush juice · 1 L × 2",
+  "litres": 2,
+  "price": 3240,
+  "ship": 1760,
+  "status": "unknown",
+  "tags": [],
+  "url": "https://moriokaringo.jp/item-detail/1681213",
+  "checks": [
+   "volume"
+  ],
+  "note": "Morioka farm; 100% straight, no additives or added sugar, ingredients Iwate apples only; options 2/3/6 bottles but only one price (3,240) shown, so the 2-bottle price is assumed; 'individual shipping' 1,760 yen. One price (¥3,240) is shown for the 2, 3 and 6 bottle options; 2 bottles assumed.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "サンふじクラッシュジュース・1L×2本",
+  "note_ja": "盛岡の農園。ストレート100%、添加物・砂糖不使用、原材料は岩手県産りんごのみ。2本・3本・6本の選択肢があるが価格は1つ（3,240）のみ表示のため、2本の価格と仮定。「個別配送」1,760円。2本・3本・6本の選択肢に対し価格は1つ（3,240円）のみ表示。2本と仮定。"
+ },
+ {
+  "farm": "みやご果樹園",
+  "pref": "Hokkaido",
+  "product": "1 L × 6 (per-bottle price)",
+  "litres": 6,
+  "price": 6600,
+  "ship": null,
+  "status": "unknown",
+  "tags": [],
+  "url": "https://efarm385.com/1739/",
+  "checks": [
+   "straight",
+   "shipping"
+  ],
+  "note": "Nanae farm; apples only, no additives, 'no vitamin C added'; 1,100 yen per 1 L bottle, order by phone, fax or contact form, shipping quoted on request; page dated 2020. Variety list is from a 2020 page and may not match this season.",
+  "varieties": [
+   "Red Gold",
+   "Early Fuji",
+   "Shinano Sweet",
+   "Orin",
+   "Hac Nine",
+   "Himekami",
+   "Gunma Meigetsu",
+   "Fuji",
+   "Blend"
+  ],
+  "product_ja": "1L×6本（1本単価）",
+  "note_ja": "七飯の農園。りんごのみ、無添加、「ビタミンC無添加」。1L瓶1本1,100円、注文は電話・FAX・問い合わせフォームで、送料は問い合わせにより見積もり。ページは2020年付。品種一覧は2020年のページのもので、今季と異なる可能性あり。"
+ },
+ {
+  "farm": "王将果樹園 (やまがたさくらんぼファーム)",
+  "pref": "Yamagata",
+  "product": "1 L × 5",
+  "litres": 5,
+  "price": 3300,
+  "ship": 1606,
+  "status": "in",
+  "tags": [],
+  "url": "https://www.ohsyo-shop.jp/item-detail/564136",
+  "checks": [
+   "ingredients",
+   "vitaminC"
+  ],
+  "note": "Tendo farm company; page says 100% straight, not from concentrate, but gives no ingredients or additive statement; Kanto shipping 1,606 yen per item.",
+  "varieties": [],
+  "product_ja": "1L×5本",
+  "note_ja": "天童の農業法人。ページには濃縮還元ではないストレート100%とあるが、原材料・添加物の記載なし。関東への送料は1点につき1,606円。"
+ },
+ {
+  "farm": "滝口観光果樹園",
+  "pref": "Yamagata",
+  "product": "500 ml × 1",
+  "litres": 0.5,
+  "price": 440,
+  "ship": 813,
+  "status": "out",
+  "tags": [],
+  "url": "https://kajyuen2881.raku-uru.jp/item-detail/1095571",
+  "checks": [
+   "ingredients",
+   "vitaminC"
+  ],
+  "note": "Says straight juice with no added water or sugar; no ingredients line; out of stock, limit one per order; Kanto 80-size 813 yen.",
+  "varieties": [],
+  "product_ja": "500ml×1本",
+  "note_ja": "加水・砂糖なしのストレートジュースと記載。原材料表示なし。在庫切れ、1注文につき1点まで。関東80サイズ813円。"
+ },
+ {
+  "farm": "相良果樹園",
+  "pref": "Yamagata",
+  "product": "1 L × 2",
+  "litres": 2,
+  "price": 2700,
+  "ship": 0,
+  "status": "out",
+  "tags": [
+   "Discounted"
+  ],
+  "url": "https://sagarakajuen.base.shop/items/71449792",
+  "checks": [],
+  "note": "Takahata farm; ingredients Takahata Sun Fuji only, additive-free straight, no preservatives; sold out; free shipping nationwide; 10% off 3,000 yen.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "1L×2本",
+  "note_ja": "高畠の農園。原材料は高畠産サンふじのみ、無添加ストレート、保存料不使用。売り切れ。全国送料無料。3,000円から10%引き。"
+ },
+ {
+  "farm": "としま農園",
+  "pref": "Akita",
+  "product": "1 L × 12",
+  "litres": 12,
+  "price": 10500,
+  "ship": 0,
+  "status": "in",
+  "tags": [],
+  "url": "https://toshimasmile.thebase.in/items/31360822",
+  "checks": [
+   "straight",
+   "ingredients"
+  ],
+  "note": "Kazuno farm; own apples pressed whole, 'no antioxidant, synthetic preservative, sweetener or other additives'; free shipping; 1 L x 6 also 5,500 yen.",
+  "varieties": [],
+  "product_ja": "1L×12本",
+  "note_ja": "鹿角の農園。自園のりんごを丸ごと搾汁、「酸化防止剤・合成保存料・甘味料などの添加物不使用」。送料無料。1L×6本（5,500円）もあり。"
+ },
+ {
+  "farm": "五十嵐果樹園",
+  "pref": "Akita",
+  "product": "Sun Fuji · 185 g × 120 packs",
+  "litres": 21.24,
+  "price": 17496,
+  "ship": null,
+  "status": "in",
+  "tags": [
+   "Discounted"
+  ],
+  "url": "https://igarashikajuen.stores.jp/items/60e2be31a00a4a121f2824cd",
+  "checks": [
+   "straight",
+   "ingredients",
+   "vitaminC",
+   "shipping",
+   "volume"
+  ],
+  "note": "Yokote-Masuda farm; whole Sun Fuji pressed with skin; this STORES page gives no ingredients or additive statement (third-party listings call it additive-free); 10% off 19,440 yen. Sold by weight (185 g × 120); litres estimated at 1.045 g/ml.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "サンふじ・185g×120パック",
+  "note_ja": "横手市増田の農園。サンふじを皮ごと丸ごと搾汁。このSTORESページには原材料・添加物の記載なし（他社の掲載では無添加とされる）。19,440円から10%引き。重量（185g×120）で販売。リットル数は1.045g/mlで換算した推定値。"
+ },
+ {
+  "farm": "フルーツランド たかはし果樹園",
+  "pref": "Fukushima",
+  "product": "Fuji · 1 L × 2",
+  "litres": 2,
+  "price": 1700,
+  "ship": 1100,
+  "status": "in",
+  "tags": [],
+  "url": "https://t-momo.jp/SHOP/JUAP0001.html",
+  "checks": [],
+  "note": "Fukushima-city orchard; 100% straight, ingredients Fuji apples only; no additive statement; stock shown only as an image; ship fee from the guide's 5 kg Kanto tier (900/1,100/1,300 by weight). Shop data marks the item in stock.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "ふじ・1L×2本",
+  "note_ja": "福島市の果樹園。ストレート100%、原材料はふじのみ。添加物の記載なし。在庫は画像でのみ表示。送料は案内の5kg関東区分による（重量により900/1,100/1,300円）。ショップのデータ上は在庫あり。"
+ },
+ {
+  "farm": "大内果樹園",
+  "pref": "Fukushima",
+  "product": "1 L × 2 (per-bottle price)",
+  "litres": 2,
+  "price": 1900,
+  "ship": null,
+  "status": "unknown",
+  "tags": [],
+  "url": "https://ouchikajuen.jp/gift/",
+  "checks": [
+   "straight",
+   "ingredients",
+   "shipping"
+  ],
+  "note": "Fukushima-city orchard; own apples, 'additive-free, 100% juice'; 950 yen per 1 L, minimum 2 bottles, order via contact form, phone or fax; tax inclusion not stated.",
+  "varieties": [],
+  "product_ja": "1L×2本（1本単価）",
+  "note_ja": "福島市の果樹園。自園のりんご、「無添加、果汁100%」。1L 950円、2本から、注文は問い合わせフォーム・電話・FAXで。税込かどうかは記載なし。"
+ },
+ {
+  "farm": "上杉りんご園",
+  "pref": "Miyagi",
+  "product": "1 L × 6",
+  "litres": 6,
+  "price": 4800,
+  "ship": null,
+  "status": "unknown",
+  "tags": [],
+  "url": "https://uesugi-ringo.jimdofree.com/%E3%82%8A%E3%82%93%E3%81%94%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%B9/",
+  "checks": [
+   "straight",
+   "ingredients",
+   "vitaminC",
+   "shipping"
+  ],
+  "note": "Osato-town orchard; apples pressed with peel, blend of varieties; no additive statement; order via online form or phone; one box billed at the 10 kg shipping rate. Single multi-variety blend, no variety choice.",
+  "varieties": [
+   "Blend"
+  ],
+  "product_ja": "1L×6本",
+  "note_ja": "おおさと町の果樹園。りんごを皮ごと搾汁、品種ブレンド。添加物の記載なし。注文はオンラインフォームまたは電話で。1箱で10kgの送料区分が適用。複数品種のブレンドのみで品種選択なし。"
+ },
+ {
+  "farm": "清久果樹園",
+  "pref": "Hokkaido",
+  "product": "180 ml × 30",
+  "litres": 5.4,
+  "price": 16800,
+  "ship": 0,
+  "status": "out",
+  "tags": [],
+  "url": "https://kiyoku.thebase.in/items/12863766",
+  "checks": [
+   "straight",
+   "ingredients",
+   "vitaminC",
+   "volume"
+  ],
+  "note": "Yoichi orchard; 100% juice from own apples only (no windfalls); bottle size 180 ml per the farm's own site, not the BASE page; sold out; 'free shipping' (any charged fee refunded). Bottle size not stated on the shop page; 180 ml taken from the farm's own website.",
+  "varieties": [],
+  "product_ja": "180ml×30本",
+  "note_ja": "余市の果樹園。自園のりんごのみ（落果は不使用）の果汁100%。瓶の容量180mlはBASEページではなく農園自身のサイトによる。売り切れ。「送料無料」（請求された送料は返金）。ショップページに瓶の容量記載なし。180mlは農園自身のサイトから。"
+ },
+ {
+  "farm": "よいち・土井体験農園",
+  "pref": "Hokkaido",
+  "product": "1 L × 10",
+  "litres": 10,
+  "price": 7000,
+  "ship": 1650,
+  "status": "out",
+  "tags": [],
+  "url": "https://doinouen.base.shop/items/70408277",
+  "checks": [
+   "straight",
+   "ingredients",
+   "vitaminC"
+  ],
+  "note": "Yoichi farm; 100% juice from Korin apples; no ingredients or additive statement; sold out; Yu-Pack 100-size Kanto 1,650 yen; 1 L x 5 also 3,500 yen.",
+  "varieties": [
+   "Korin"
+  ],
+  "product_ja": "1L×10本",
+  "note_ja": "余市の農園。こうりんの果汁100%。原材料・添加物の記載なし。売り切れ。ゆうパック100サイズで関東1,650円。1L×5本（3,500円）もあり。"
+ },
+ {
+  "farm": "おざ正りんご園",
+  "pref": "Iwate",
+  "product": "6 bottles (720 ml assumed)",
+  "litres": 4.32,
+  "price": 9900,
+  "ship": 0,
+  "status": "in",
+  "tags": [],
+  "url": "https://ozamasa.thebase.in/items/40288678",
+  "checks": [
+   "straight",
+   "ingredients",
+   "vitaminC",
+   "volume"
+  ],
+  "note": "Esashi orchard; grower-selected Sun Fuji, Jonagold and Shinano Gold; only 'no added sugar' stated (farm site adds no preservatives or coloring); bottle size not on the item page, 720 ml per a third-party listing; free shipping; cart plus restock-notice buttons. Bottle size not stated on the shop page; 720 ml taken from another listing.",
+  "varieties": [
+   "Fuji",
+   "Jonagold",
+   "Shinano Gold"
+  ],
+  "product_ja": "6本（720ml想定）",
+  "note_ja": "江刺の果樹園。生産者が選んだサンふじ、ジョナゴールド、シナノゴールド。記載は「砂糖不使用」のみ（農園サイトでは保存料・着色料も不使用とある）。商品ページに瓶の容量記載なし、他社の掲載では720ml。送料無料。カートと再入荷通知ボタンあり。ショップページに瓶の容量記載なし。720mlは別の掲載から。"
+ },
+ {
+  "farm": "愛情りんご園",
+  "pref": "Iwate",
+  "product": "1 L × 3",
+  "litres": 3,
+  "price": 1900,
+  "ship": null,
+  "status": "unknown",
+  "tags": [],
+  "url": "https://www.aijoringo.com/contents/order/order.html",
+  "checks": [
+   "straight",
+   "ingredients",
+   "vitaminC",
+   "shipping"
+  ],
+  "note": "Ichinoseki-Fujisawa orchard; juice from its own ripe apples, no additive statement; order by fax form or phone, tax included, Yu-Pack shipping extra and not listed.",
+  "varieties": [],
+  "product_ja": "1L×3本",
+  "note_ja": "一関市藤沢の果樹園。自園の完熟りんごのジュース、添加物の記載なし。注文はFAX用紙または電話で、税込、ゆうパックの送料は別途で記載なし。"
+ },
+ {
+  "farm": "いわてひろファーム ススム農園",
+  "pref": "Iwate",
+  "product": "1 L × 6 (3 kinds)",
+  "litres": 6,
+  "price": 4600,
+  "ship": 0,
+  "status": "out",
+  "tags": [
+   "Marketplace"
+  ],
+  "url": "https://item.rakuten.co.jp/iwate-hirofarm/005-100/",
+  "checks": [
+   "ingredients"
+  ],
+  "note": "Rakuten store of the farm; straight, 'no antioxidant added', mixed varieties; no ingredients line; sold out; free shipping except Okinawa. Variety blend recorded as Mixed; still sold out (quantity 0).",
+  "varieties": [
+   "Blend"
+  ],
+  "product_ja": "1L×6本（3種）",
+  "note_ja": "農園の楽天ショップ。ストレート、「酸化防止剤無添加」、品種ミックス。原材料表示なし。売り切れ。沖縄を除き送料無料。品種混合のためMixedに統一。在庫0で売り切れのまま。"
+ },
+ {
+  "farm": "果樹園木楽",
+  "pref": "Yamagata",
+  "product": "1 L × 6",
+  "litres": 6,
+  "price": 5200,
+  "ship": 1200,
+  "status": "in",
+  "tags": [],
+  "url": "https://kiraku.theshop.jp/items/4333770",
+  "checks": [],
+  "note": "Asahi-machi orchard; 100% straight from whole low-pesticide apples, 'no additives such as antioxidants'; Kogyoku on request; limit 2 per customer; cart plus restock-notice buttons; Yu-Pack Kanto 1,200 yen. Buyers can request Kogyoku juice via the order comment.",
+  "varieties": [
+   "Shinano Sweet",
+   "Orin",
+   "Fuji",
+   "Kogyoku"
+  ],
+  "product_ja": "1L×6本",
+  "note_ja": "朝日町の果樹園。減農薬りんごを丸ごと使ったストレート100%、「酸化防止剤などの添加物不使用」。紅玉は要望に応じて対応。1人2点まで。カートと再入荷通知ボタンあり。ゆうパックで関東1,200円。注文時のコメントで紅玉ジュースも指定可能。"
+ },
+ {
+  "farm": "野田りんご園",
+  "pref": "Akita",
+  "product": "Fuji · 180 g × 40 (2 boxes)",
+  "litres": 6.89,
+  "price": 5700,
+  "ship": 1350,
+  "status": "in",
+  "tags": [
+   "Marketplace"
+  ],
+  "url": "https://gohiiki.com/farmers/425/",
+  "checks": [
+   "ingredients",
+   "vitaminC",
+   "volume"
+  ],
+  "note": "Yokote apple farm on the Gohiiki producer marketplace; Fuji straight 100%, pressed whole; no ingredients or additive statement; ordered via a request button, 2,850 yen per 20-pack box; Kanto 1,350 yen for 2 boxes. Sold by weight (180 g × 40); litres estimated at 1.045 g/ml.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "ふじ・180g×40本（2箱）",
+  "note_ja": "生産者マーケットプレイス「Gohiiki」出品の横手のりんご農園。ふじのストレート100%、丸ごと搾汁。原材料・添加物の記載なし。リクエストボタンから注文、20本入り1箱2,850円。関東への送料は2箱で1,350円。重量（180g×40）で販売。リットル数は1.045g/mlで換算した推定値。"
+ },
+ {
+  "farm": "わたなべ果樹園",
+  "pref": "Fukushima",
+  "product": "Fuji · 1 L × 3",
+  "litres": 3,
+  "price": 2800,
+  "ship": null,
+  "status": "out",
+  "tags": [],
+  "url": "https://watanabekajuen.com/item-detail/1589573",
+  "checks": [
+   "shipping"
+  ],
+  "note": "Fukushima-city orchard; 100% straight, ingredients apples from its own orchard only; no additive statement; out of stock; shipping category for juice not stated (standard items ship free, others 770 yen to Kanto).",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "ふじ・1L×3本",
+  "note_ja": "福島市の果樹園。ストレート100%、原材料は自園のりんごのみ。添加物の記載なし。在庫切れ。ジュースの送料区分は記載なし（通常商品は送料無料、それ以外は関東へ770円）。"
+ },
+ {
+  "farm": "北城農園",
+  "pref": "Nagano",
+  "product": "Sun Fuji straight · 1 L × 12",
+  "litres": 12,
+  "price": 8400,
+  "ship": null,
+  "status": "in",
+  "tags": [],
+  "url": "https://hojofarm.shop-pro.jp/?pid=146069570",
+  "checks": [
+   "ingredients",
+   "vitaminC",
+   "shipping"
+  ],
+  "note": "Takamori town farm; page calls the juice 100% straight, no ingredients line or additive statement; shipping by box size is confirmed by email after ordering. Same listing also offers grated Shinano Sweet and Sun Fuji and a straight/grated mix; Sun Fuji straight has 3 boxes in stock.",
+  "varieties": [
+   "Fuji",
+   "Shinano Sweet",
+   "Blend"
+  ],
+  "product_ja": "サンふじストレート・1L×12本",
+  "note_ja": "高森町の農園。ページではストレート100%とあるが、原材料表示・添加物の記載なし。箱サイズによる送料は注文後にメールで確定。同じ商品ページでシナノスイート・サンふじのすりおろし、ストレートとすりおろしのミックスも選択可。サンふじストレートは在庫3。"
+ },
+ {
+  "farm": "山下フルーツ農園",
+  "pref": "Nagano",
+  "product": "Shiboripappanashi · 1 L × 12",
+  "litres": 12,
+  "price": 8040,
+  "ship": null,
+  "status": "in",
+  "tags": [],
+  "url": "https://yamashita-fruit.stores.jp/items/5ce346760b9211232394e0b3",
+  "checks": [
+   "ingredients",
+   "shipping"
+  ],
+  "note": "Iizuna (Samizu) farm; page says additive-free 100% juice, squeezed and bottled as is; 6-bottle set 4,080 yen.",
+  "varieties": [],
+  "product_ja": "しぼりっぱなし・1L×12本",
+  "note_ja": "飯綱町（三水）の農園。ページには無添加果汁100%、搾ってそのまま瓶詰めとある。6本セット4,080円。"
+ },
+ {
+  "farm": "与古美農園",
+  "pref": "Nagano",
+  "product": "1 L × 6",
+  "litres": 6,
+  "price": 7400,
+  "ship": 0,
+  "status": "in",
+  "tags": [
+   "Marketplace"
+  ],
+  "url": "https://item.rakuten.co.jp/yokomi-farm/sonomanma-juice/",
+  "checks": [],
+  "note": "Kamiina farm's own Rakuten shop; straight, ingredients apples (Nagano) only, no antioxidant used, free shipping; 6 bottles ¥7,400, orderable on 2026-11-30.",
+  "varieties": [],
+  "product_ja": "1L×6本",
+  "note_ja": "上伊那の農園自身の楽天ショップ。ストレート、原材料はりんご（長野県産）のみ、酸化防止剤不使用、送料無料。6本7,400円、2026-11-30時点で注文可。"
+ },
+ {
+  "farm": "カエルフルーツカンパニー",
+  "pref": "Nagano",
+  "product": "Hatorazu Sun Fuji · 1 L × 6",
+  "litres": 6,
+  "price": 5680,
+  "ship": 1200,
+  "status": "in",
+  "tags": [],
+  "url": "https://kaerufruits.official.ec/items/60751169",
+  "checks": [
+   "ingredients"
+  ],
+  "note": "Obuse online-only farm; straight juice with no preservatives or additives; 1 left at time of check; Kanto shipping 1,200 yen.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "葉とらずサンふじ・1L×6本",
+  "note_ja": "オンライン専業の小布施の農園。保存料・添加物不使用のストレートジュース。確認時点で残り1点。関東への送料1,200円。"
+ },
+ {
+  "farm": "関谷果樹園",
+  "pref": "Nagano",
+  "product": "Mix · 1 L × 12",
+  "litres": 12,
+  "price": 7000,
+  "ship": 0,
+  "status": "in",
+  "tags": [],
+  "url": "https://www.sekiyakajuen.com/product/6",
+  "checks": [
+   "ingredients"
+  ],
+  "note": "Obuse farm; 100% straight, additive-free and no coloring, mostly Akibae; shipping included on Honshu; Sun Fuji 12-pack (7,400 yen) shown as under adjustment. Product is a mix centered on Akibae; in stock.",
+  "varieties": [
+   "Blend",
+   "Akibae"
+  ],
+  "product_ja": "ミックス・1L×12本",
+  "note_ja": "小布施の農園。ストレート100%、無添加・着色料不使用、主に秋映。本州は送料込み。サンふじ12本セット（7,400円）は調整中と表示。秋映中心のミックスジュース。在庫あり。"
+ },
+ {
+  "farm": "市川果樹園",
+  "pref": "Nagano",
+  "product": "Tanuki-bayashi · 1 L × 12",
+  "litres": 12,
+  "price": 10000,
+  "ship": 0,
+  "status": "in",
+  "tags": [],
+  "url": "https://ikajuen.theshop.jp/items/42189277",
+  "checks": [],
+  "note": "Nakano farm; straight, made only from the orchard's apples, no antioxidant or vitamin C added. Blend of seven of the orchard's varieties.",
+  "varieties": [
+   "Blend"
+  ],
+  "product_ja": "たぬき囃子・1L×12本",
+  "note_ja": "中野の農園。ストレート、自園のりんごのみで製造、酸化防止剤・ビタミンC無添加。自園の7品種のブレンド。"
+ },
+ {
+  "farm": "小林果樹園",
+  "pref": "Nagano",
+  "product": "Fuji straight · 195 g can × 30",
+  "litres": 5.6,
+  "price": 4560,
+  "ship": 0,
+  "status": "in",
+  "tags": [],
+  "url": "https://kobayashikajuen.co.jp/products/detail/5",
+  "checks": [
+   "ingredients",
+   "volume"
+  ],
+  "note": "Nakano farm; canned 100% straight Fuji juice, no L-ascorbic acid used; price includes shipping except Okinawa; volume given in grams. Sold by weight (195 g × 30); litres estimated at 1.045 g/ml. All can sizes show stock and can be added to the cart.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "ふじストレート・195g缶×30本",
+  "note_ja": "中野の農園。ふじのストレート100%缶ジュース、L-アスコルビン酸不使用。沖縄を除き送料込み。容量はグラム表記。重量（195g×30）で販売。リットル数は1.045g/mlで換算した推定値。全ての缶サイズが在庫ありでカートに入れられる。"
+ },
+ {
+  "farm": "戸田農園",
+  "pref": "Nagano",
+  "product": "Akibae & Fuji · 720 ml × 2",
+  "litres": 1.44,
+  "price": 2100,
+  "ship": null,
+  "status": "out",
+  "tags": [],
+  "url": "https://todafarm.com/products/apple-juice",
+  "checks": [
+   "ingredients",
+   "shipping"
+  ],
+  "note": "Takayama village farm; 100% straight, no additives (no vitamin C or flavoring); limited pre-order, sold out and pre-orders paused.",
+  "varieties": [
+   "Akibae",
+   "Fuji"
+  ],
+  "product_ja": "秋映＆ふじ・720ml×2本",
+  "note_ja": "高山村の農園。ストレート100%、無添加（ビタミンC・香料なし）。数量限定の予約販売、売り切れで予約受付停止中。"
+ },
+ {
+  "farm": "木下農園",
+  "pref": "Nagano",
+  "product": "Straight · 1 L × 6",
+  "litres": 6,
+  "price": 5620,
+  "ship": null,
+  "status": "out",
+  "tags": [],
+  "url": "https://kinosita012.stores.jp/items/613cc16b23055737918cba65",
+  "checks": [
+   "ingredients",
+   "vitaminC",
+   "shipping"
+  ],
+  "note": "Iida farm; 100% straight juice from own apples, no additive statement; sold out.",
+  "varieties": [],
+  "product_ja": "ストレート・1L×6本",
+  "note_ja": "飯田の農園。自園のりんごのストレート100%ジュース、添加物の記載なし。売り切れ。"
+ },
+ {
+  "farm": "ファームR",
+  "pref": "Nagano",
+  "product": "2 varieties · 1 L × 12",
+  "litres": 12,
+  "price": 8400,
+  "ship": 1265,
+  "status": "in",
+  "tags": [],
+  "url": "https://farmryn.thebase.in/items/9797965",
+  "checks": [
+   "ingredients",
+   "vitaminC",
+   "shipping"
+  ],
+  "note": "Obuse farm BASE shop; page says 100% straight, no additive statement; Yamato fees by weight (15 kg 1,265 yen) but box weight not given. Yamato 15 kg rate to Kanto is 1,265 yen (the only other option is a 2 kg rate too small for 12 L).",
+  "varieties": [],
+  "product_ja": "2品種・1L×12本",
+  "note_ja": "小布施の農園のBASEショップ。ページにはストレート100%とあるが、添加物の記載なし。ヤマト運輸の重量別料金（15kgで1,265円）だが箱の重量は記載なし。ヤマト宅急便15kgの関東送料は1,265円（他は2kg区分のみで12本は入らない）。"
+ },
+ {
+  "farm": "北條農園",
+  "pref": "Nagano",
+  "product": "1 L × 6",
+  "litres": 6,
+  "price": 3100,
+  "ship": 1000,
+  "status": "unknown",
+  "tags": [],
+  "url": "http://hojonouen.main.jp/ryoukinnhyou.html",
+  "checks": [
+   "straight",
+   "ingredients",
+   "vitaminC"
+  ],
+  "note": "Azumino direct-sale farm price list; tax and box included, Kanto shipping 1,000 yen; order via FC2 cart or email with postal transfer; no straight or additive statement.",
+  "varieties": [],
+  "product_ja": "1L×6本",
+  "note_ja": "安曇野の直売農園の価格表。税・箱代込み、関東への送料1,000円。注文はFC2カートまたはメールで、郵便振替。ストレート・添加物の記載なし。"
+ },
+ {
+  "farm": "原りんご園",
+  "pref": "Nagano",
+  "product": "Sun Fuji · 1 L × 12",
+  "litres": 12,
+  "price": 7200,
+  "ship": null,
+  "status": "in",
+  "tags": [],
+  "url": "https://www.hara-ringo.info/product/50",
+  "checks": [
+   "straight",
+   "ingredients",
+   "vitaminC",
+   "shipping"
+  ],
+  "note": "Matsukawa (Iida area) farm; product page says 100% fresh-pressed, an older shop page calls the juice additive-free; price from the shop listing, shipping quoted by email.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "サンふじ・1L×12本",
+  "note_ja": "松川（飯田地域）の農園。商品ページでは搾りたて100%、古いショップページでは無添加ジュースとある。価格はショップの掲載から、送料はメールで見積もり。"
+ },
+ {
+  "farm": "マルヨ関農園",
+  "pref": "Nagano",
+  "product": "1 L × 12",
+  "litres": 12,
+  "price": 8600,
+  "ship": null,
+  "status": "in",
+  "tags": [],
+  "url": "https://seki.ocnk.net/product/83",
+  "checks": [
+   "ingredients",
+   "shipping"
+  ],
+  "note": "Farm's own juice, 100% and straight; only the additive-free version is sold now (photo shows an older vitamin C label). Add-to-cart button shown with no sold-out notice.",
+  "varieties": [],
+  "product_ja": "1L×12本",
+  "note_ja": "農園の自家製ジュース、100%ストレート。現在は無添加版のみ販売（写真は旧ビタミンC表示のラベル）。カートに入れるボタンあり、売り切れ表示なし。"
+ },
+ {
+  "farm": "成増農園",
+  "pref": "Nagano",
+  "product": "1 L pack × 12",
+  "litres": 12,
+  "price": 10200,
+  "ship": 0,
+  "status": "in",
+  "tags": [],
+  "url": "https://www.narimasu-nouen.com/product/juice/",
+  "checks": [
+   "ingredients"
+  ],
+  "note": "Nagano City farm; 100% straight not from concentrate, no antioxidant used; tax and basic shipping included (Okinawa +1,000 yen); 6 packs 6,150 yen.",
+  "varieties": [],
+  "product_ja": "1Lパック×12本",
+  "note_ja": "長野市の農園。濃縮還元ではないストレート100%、酸化防止剤不使用。税・基本送料込み（沖縄は+1,000円）。6本6,150円。"
+ },
+ {
+  "farm": "林貴士 (りんご農家 芋井)",
+  "pref": "Nagano",
+  "product": "Snow-stored · 1 L × 6",
+  "litres": 6,
+  "price": 5700,
+  "ship": 1000,
+  "status": "out",
+  "tags": [],
+  "url": "https://apple-nagano.stores.jp/items/5f700373fbe5b52e36664669",
+  "checks": [
+   "ingredients"
+  ],
+  "note": "Nagano City (Imai) grower; 100% straight, no antioxidant or vitamin C; choice of Shinano Sweet or Jonared/Orin blend; sold out, next snow-stored batch expected early April; 1,000 yen shipping block incl. Tokyo.",
+  "varieties": [
+   "Shinano Sweet",
+   "Jonared",
+   "Orin"
+  ],
+  "product_ja": "雪中貯蔵・1L×6本",
+  "note_ja": "長野市（芋井）の生産者。ストレート100%、酸化防止剤・ビタミンC不使用。シナノスイート、またはジョナレッド・王林ブレンドから選択。売り切れ、次の雪中貯蔵ロットは4月上旬の見込み。東京を含む区分で送料1,000円。"
+ },
+ {
+  "farm": "片品林檎亭",
+  "pref": "Gunma",
+  "product": "Early varieties · 720 ml × 6",
+  "litres": 4.32,
+  "price": 4800,
+  "ship": 1500,
+  "status": "out",
+  "tags": [],
+  "url": "https://www.kannet.ne.jp/ringotei/bai-ju.html",
+  "checks": [
+   "straight",
+   "ingredients"
+  ],
+  "note": "Katashina farm; juices described as 100% additive-free; this 720 ml batch sold out, two other blends (6 bottles at 6,600 and 5,100 yen, volume not stated) still listed; order by email, Kanto shipping 1,500 yen for 6.",
+  "varieties": [
+   "Koizora",
+   "Merci",
+   "Sansa"
+  ],
+  "product_ja": "早生品種・720ml×6本",
+  "note_ja": "片品の農園。ジュースは無添加100%との説明。この720mlのロットは売り切れ、他の2種のブレンド（6本で6,600円と5,100円、容量記載なし）は掲載中。注文はメールで、関東への送料は6本で1,500円。"
+ },
+ {
+  "farm": "さかうえフルーツ農園",
+  "pref": "Gunma",
+  "product": "Sun Fuji · 1 L × 6",
+  "litres": 6,
+  "price": 3090,
+  "ship": null,
+  "status": "out",
+  "tags": [],
+  "url": "https://sakaue.shop-pro.jp/?pid=31411882",
+  "checks": [
+   "ingredients",
+   "vitaminC",
+   "shipping"
+  ],
+  "note": "Numata farm; page says 100% straight from own Sun Fuji, no additive statement; price tax-inclusive. Stock is 0 and the page shows no add-to-cart button.",
+  "varieties": [
+   "Fuji"
+  ],
+  "product_ja": "サンふじ・1L×6本",
+  "note_ja": "沼田の農園。ページでは自園のサンふじのストレート100%とあるが、添加物の記載なし。価格は税込。在庫数0でカートに入れるボタンが表示されない。"
+ },
+ {
+  "farm": "カネキューフルーツ園",
+  "pref": "Nagano",
+  "product": "Fuji & Shinano Gold · 1 L × 6",
+  "litres": 6,
+  "price": 5370,
+  "ship": 0,
+  "status": "out",
+  "tags": [],
+  "url": "https://www.kaneq-fruits.jp/product-page/j-62",
+  "checks": [],
+  "varieties": [
+   "Fuji",
+   "Shinano Gold"
+  ],
+  "note": "Yamanouchi farm; straight, apples only, no water, sugar, preservatives, coloring or flavoring; out of stock.",
+  "product_ja": "ふじ＆シナノゴールド・1L×6本",
+  "note_ja": "山ノ内の農園。ストレート、りんごのみ、加水・砂糖・保存料・着色料・香料なし。在庫切れ。"
+ },
+ {
+  "farm": "沼の上りんご園",
+  "pref": "Ibaraki",
+  "product": "Fuji · 1 L × 6",
+  "litres": 6,
+  "price": 5000,
+  "ship": null,
+  "status": "unknown",
+  "tags": [],
+  "url": "http://numanoue-ringoen.com/apple_juice/index.html",
+  "checks": [
+   "ingredients",
+   "vitaminC",
+   "shipping"
+  ],
+  "varieties": [
+   "Fuji"
+  ],
+  "note": "Okukuji-Daigo orchard; 100% straight from own Fuji, no additive statement; shipping extra; tax inclusion not stated and no order method on the juice page.",
+  "product_ja": "ふじ・1L×6本",
+  "note_ja": "奥久慈大子の果樹園。自園のふじのストレート100%、添加物の記載なし。送料別。税込かどうかは記載なし、ジュースのページに注文方法の記載なし。"
+ },
+ {
+  "farm": "黒田りんご園",
+  "pref": "Ibaraki",
+  "product": "1 L × 6 box",
+  "litres": 6,
+  "price": 8380,
+  "ship": null,
+  "status": "unknown",
+  "tags": [],
+  "url": "https://kurodaen.sakura.ne.jp/sub6.htm",
+  "checks": [
+   "straight",
+   "ingredients",
+   "vitaminC",
+   "shipping"
+  ],
+  "varieties": [],
+  "note": "Daigo orchard; juice price list with orders by phone, fax or email; no straight or additive statement; price may exclude tax.",
+  "product_ja": "1L×6本箱入り",
+  "note_ja": "大子の果樹園。ジュースの価格表、注文は電話・FAX・メールで。ストレート・添加物の記載なし。価格は税抜の可能性あり。"
+ }
+]

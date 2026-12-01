@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01",
+ "checked": "2026-12-02",
  "listings": [
   {
    "farm": "赤石農園",
@@ -22,7 +22,7 @@
    ],
    "product_ja": "ラベルなし・賞味期限短め・1L×12本",
    "note_ja": "ストレート、原材料はりんごのみ。農園のりんごをイカリ食品工業が委託搾汁。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "赤石農園",
@@ -43,7 +43,7 @@
    ],
    "product_ja": "ラベルなし・1L×12本",
    "note_ja": "2026-12-01時点で売り切れ(12本・6本とも)。ストレート、原材料はりんごのみ。農園のりんごをイカリ食品工業が委託搾汁。8,500円以上で送料無料。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "カネシゲ農園",
@@ -165,7 +165,7 @@
    "varieties": [],
    "product_ja": "1L×12本",
    "note_ja": "7,400円は無料会員登録が必要、未登録の場合は8,400円。ストレート、無添加。在庫表示なし。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "油屋農園",
@@ -186,7 +186,7 @@
    "varieties": [],
    "product_ja": "1L×6本",
    "note_ja": "無添加との表示のみ。ストレートかどうか、原材料は記載なし。送料はヤマト運輸の料金表による。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "田中林檎園",
@@ -206,7 +206,7 @@
    ],
    "product_ja": "サンふじ・王林 飲み比べセット・1L×6本",
    "note_ja": "ストレート、りんごのみ、ビタミンC無添加。ジュースのみの注文は全国一律900円＋税で発送。サンふじ3本・王林3本の固定セット。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "北田りんご園",
@@ -287,7 +287,7 @@
    "varieties": [],
    "product_ja": "1L×12本",
    "note_ja": "ストレート、原材料はりんごのみ。在庫表示なし。現在注文可能。品種は農園おまかせ。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "クダモノラクエン",
@@ -306,7 +306,7 @@
    "varieties": [],
    "product_ja": "1L×6本",
    "note_ja": "ストレート、加水・添加物なし。送料はヤマト運輸の料金表による。りんごを自社栽培する会社。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "ユートリーファーム",
@@ -327,7 +327,7 @@
    ],
    "product_ja": "3品種ブレンド・1L×6本",
    "note_ja": "原材料はりんごのみ、ビタミンC無添加。ショップは名古屋のEC事業者が農園に代わって運営。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "まつじるし農園",
@@ -344,7 +344,7 @@
    "varieties": [],
    "product_ja": "1L×6本",
    "note_ja": "価格は送料込み。注文はメールまたは電話で。在庫表示なし。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "工藤農園",
@@ -361,15 +361,17 @@
     "straight",
     "shipping"
    ],
-   "note": "No flavoring, coloring or preservatives; vitamin C and straight not stated. Tokyo shipping ¥960–1,550 by box size. Each bottle can be Shinano Gold, Masayume or Tsugaru.",
+   "note": "No flavoring, coloring or preservatives; vitamin C and straight not stated. Tokyo shipping ¥960–1,550 by box size. Each bottle can be Fuji, Shinano Gold, Masayume, Tsugaru or Kaho.",
    "varieties": [
     "Shinano Gold",
     "Masayume",
-    "Tsugaru"
+    "Tsugaru",
+    "Fuji",
+    "Kaho"
    ],
    "product_ja": "1L×3本",
-   "note_ja": "香料・着色料・保存料不使用。ビタミンCとストレートかどうかは記載なし。東京への送料は箱サイズにより960～1,550円。1本ごとにシナノゴールド・まさゆめ・つがるから選択。",
-   "verified": null
+   "note_ja": "香料・着色料・保存料不使用。ビタミンCとストレートかどうかは記載なし。東京への送料は箱サイズにより960～1,550円。1本ごとにふじ・シナノゴールド・まさゆめ・つがる・華宝から選択。",
+   "verified": "2026-12-02"
   },
   {
    "farm": "深瀬農園",
@@ -390,7 +392,7 @@
    ],
    "product_ja": "720ml×6本",
    "note_ja": "ビタミンC・香料無添加。送料はヤマト運輸の料金表による。販売は株式会社ベジフルA。商品名はサンジョナゴールドだが説明文にはサンふじと記載。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "中島農園",
@@ -493,7 +495,7 @@
    "varieties": [],
    "product_ja": "1L×12本",
    "note_ja": "弘前（鬼沢）の農園。無添加りんごジュース100%として送料・税込価格で販売。原材料表示やストレートの記載なし。fc2カート。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "津軽ゆめりんごファーム",

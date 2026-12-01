@@ -270,7 +270,7 @@
    "varieties": [],
    "product_ja": "1L×12本",
    "note_ja": "自社の2haの園地のりんごを搾汁（他者からの受託搾汁も行う）。砂糖・加水・酸化防止剤なし。税と佐川急便の送料は購入手続き時に表示。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "せいの農園",
@@ -443,21 +443,18 @@
    ],
    "url": "https://item.rakuten.co.jp/sakuraba-apple/201002/",
    "checks": [],
-   "note": "Itayanagi farm's Rakuten shop; ingredients Aomori apples only, straight, no antioxidant used; 9 varieties to choose from, the mix is Sun Fuji based; free shipping. On 2026-12-01 Orin, Tsugaru, Early Fuji, Jonagold and several mixed sets were in stock; plain Sun Fuji was sold out.",
+   "note": "Itayanagi farm's Rakuten shop; ingredients Aomori apples only, straight, no antioxidant used; free shipping. On 2026-12-02 the selectable sets were Orin, Tsugaru, Early Fuji or Jonagold alone, or two-variety sets of Sun Fuji, Orin, Jonagold, Tsugaru or Toki; Kio, Kogyoku, Blend and plain Sun Fuji were not offered.",
    "varieties": [
     "Sun Fuji",
     "Orin",
-    "Kio",
     "Tsugaru",
     "Early Fuji",
     "Jonagold",
-    "Kogyoku",
-    "Toki",
-    "Blend"
+    "Toki"
    ],
    "product_ja": "1L×12本（ラベルなし・家庭用）",
-   "note_ja": "板柳の農園の楽天ショップ。原材料は青森県産りんごのみ、ストレート、酸化防止剤不使用。9品種から選択可、ミックスはサンふじが主体。送料無料。2026-12-01時点で王林・つがる・早生ふじ・ジョナゴールドと一部の詰め合わせは在庫あり、サンふじ単品は売り切れ。",
-   "verified": null
+   "note_ja": "板柳の農園の楽天ショップ。原材料は青森県産りんごのみ、ストレート、酸化防止剤不使用。送料無料。2026-12-02時点で選択できるのは、王林・つがる・早生ふじ・ジョナゴールドの各単品と、サンふじ・王林・ジョナゴールド・つがる・トキの2品種セット。きおう・紅玉・ミックス・サンふじ単品は取り扱いなし。",
+   "verified": "2026-12-02"
   },
   {
    "farm": "唐牛苹果園",
@@ -474,7 +471,7 @@
    "varieties": [],
    "product_ja": "紙パック・1L×6本",
    "note_ja": "藤崎の農園。原材料は青森県産りんごのみ、無添加のストレート100%。商品ページでは九州・沖縄を除き送料込みとあるが、サイトのフッターには関東1,300円と記載。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "フジタ林檎園",
@@ -510,19 +507,24 @@
    "checks": [
     "straight"
    ],
-   "note": "Hirosaki farm using only its own apples; ingredients apples only, fully additive-free; varieties selectable per bottle (Hokuto sold out); free shipping except Okinawa/islands; member price 10,500 yen. ¥10,800 is the regular price; members pay ¥10,500. Choose per bottle from 6 varieties or a blend; Hokuto is sold out.",
+   "note": "Hirosaki farm using only its own apples; ingredients apples only, fully additive-free; free shipping except Okinawa/islands. ¥10,800 is the regular price; members pay ¥10,500. On 2026-12-02 you could choose per bottle from 12 listed varieties or a blend (Kinsei, not in our list, also offered); Hokuto was sold out.",
    "varieties": [
     "Miki Life",
     "Tsugaru",
+    "Kogyoku",
     "Jonagold",
     "Shinano Sweet",
+    "Toki",
     "Sekai Ichi",
+    "Fuji",
+    "Chiyuki",
+    "Orin",
     "Shinano Gold",
     "Blend"
    ],
    "product_ja": "品種選択可・1L×12本",
-   "note_ja": "自園のりんごのみを使う弘前の農園。原材料はりんごのみ、完全無添加。1本ごとに品種を選択可（北斗は売り切れ）。沖縄・離島を除き送料無料。会員価格10,500円。通常価格は10,800円、会員は10,500円。1本ごとに6品種またはブレンドから選択。北斗は売切れ。",
-   "verified": null
+   "note_ja": "自園のりんごのみを使う弘前の農園。原材料はりんごのみ、完全無添加。沖縄・離島を除き送料無料。通常価格は10,800円、会員は10,500円。2026-12-02時点で1本ごとに12品種またはブレンドから選択可（金星も選択可）。北斗は売切れ。",
+   "verified": "2026-12-02"
   },
   {
    "farm": "杉山自然栽培研究農園",
@@ -530,7 +532,7 @@
    "product": "Natural-farmed Fuji · 1 L × 2",
    "litres": 2,
    "price": 2500,
-   "ship": 970,
+   "ship": 1320,
    "status": "out",
    "tags": [
     "Marketplace"
@@ -543,7 +545,7 @@
    ],
    "product_ja": "自然栽培ふじ・1L×2本",
    "note_ja": "弘前の無農薬・無肥料栽培の農園。ふじのストレート100%ジュース、無添加と記載。2本セットのみ、taberutokurasutoでは準備中と表示。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "風丸農場",
@@ -575,20 +577,18 @@
    "product": "Blend · 1 L × 12",
    "litres": 12,
    "price": 7500,
-   "ship": null,
+   "ship": 0,
    "status": "in",
    "tags": [],
    "url": "https://shop.santapple.com/?pid=16644910",
-   "checks": [
-    "shipping"
-   ],
-   "note": "Kuroishi farm; ingredients 100% apple, no additives or sugar, described as natural juice unlike from-concentrate; wording on shipping being included is ambiguous. Single original blend, no variety choice.",
+   "checks": [],
+   "note": "Kuroishi farm; ingredients 100% apple, no additives or sugar, described as natural juice unlike from-concentrate; page states prices include shipping and tax. Single original blend, no variety choice.",
    "varieties": [
     "Blend"
    ],
    "product_ja": "ブレンド・1L×12本",
-   "note_ja": "黒石の農園。原材料はりんご100%、添加物・砂糖不使用、濃縮還元とは異なる天然果汁と説明。送料込みかどうかの記載はあいまい。オリジナルブレンドのみで品種選択なし。",
-   "verified": null
+   "note_ja": "黒石の農園。原材料はりんご100%、添加物・砂糖不使用、濃縮還元とは異なる天然果汁と説明。価格は送料・税込と記載。オリジナルブレンドのみで品種選択なし。",
+   "verified": "2026-12-02"
   },
   {
    "farm": "きたやま農園",
@@ -640,7 +640,7 @@
    ],
    "product_ja": "1L×12本",
    "note_ja": "ページには全価格税抜（8%）とあるが、7,776円は7,200円＋8%に等しい。購入手続き時に要確認。関東への送料1,100円。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "藤原農園",
@@ -658,11 +658,11 @@
     "ingredients",
     "vitaminC"
    ],
-   "note": "Sannohe farm on Pocket Marche; product name says straight apple juice; no ingredient line shown; Tokyo shipping 778 yen. 50 units available on 2026-11-30; product text mentions a 2022 best-before date, so confirm batch.",
+   "note": "Sannohe farm on Pocket Marche; product name says straight apple juice; no ingredient line shown; Tokyo shipping 778 yen. 50 units available on 2026-12-02; product text mentions a 2022 best-before date, so confirm batch.",
    "varieties": [],
    "product_ja": "720ml×6本",
    "note_ja": "ポケットマルシェ出品の三戸の農園。商品名はストレートりんごジュース。原材料表示なし。東京への送料778円。2026-11-30時点で50点あり。商品説明に2022年の賞味期限の記載があるため、ロットを要確認。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "福士農園",
@@ -676,16 +676,16 @@
    "url": "https://fukushi-nouen.com/product/%e3%82%8a%e3%82%93%e3%81%94%e3%82%b8%e3%83%a5%e3%83%bc%e3%82%b9/",
    "checks": [],
    "varieties": [
-    "Fuji",
+    "Sun Fuji",
     "Orin",
     "Shinano Gold",
-    "Jonagold",
+    "Sun Jonagold",
     "Toki"
    ],
    "note": "Namioka (Aomori City) farm; label says straight, 100% juice, ingredients Aomori apples, additive-free; shipping included.",
    "product_ja": "5品種ブレンド・1L×6本",
    "note_ja": "浪岡（青森市）の農園。ラベルにストレート、果汁100%、原材料は青森県産りんご、無添加と表示。送料込み。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "さとうりんご園",
@@ -729,7 +729,7 @@
    "note": "Hirosaki farm; labeled straight 100%, ingredients apples, mainly Fuji with other varieties in some batches; shipping included for mainland Japan; no stock status shown.",
    "product_ja": "ふじ・1L×12本",
    "note_ja": "弘前の農園。ストレート100%と表示、原材料はりんご、主にふじで一部ロットは他品種を含む。本土は送料込み。在庫状況の表示なし。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "もりやま園",
@@ -751,7 +751,7 @@
    "note": "Hirosaki farm; labeled straight, ingredients Hirosaki apples, no sugar or preservatives; title says free shipping, extra only for Kyushu and Okinawa.",
    "product_ja": "3品種・1L×6本",
    "note_ja": "弘前の農園。ストレートと表示、原材料は弘前産りんご、砂糖・保存料不使用。タイトルに送料無料とあり、九州・沖縄のみ追加料金。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "西村りんご園",
@@ -920,7 +920,7 @@
    ],
    "product_ja": "サンふじ・200ml×40本",
    "note_ja": "飯坂の農園。原材料はサンふじのみ、「酸化防止剤不使用、完全無添加」。まとめ買いで15%割引。ページには東北・関東・信越への送料1,386円と記載。",
-   "verified": null
+   "verified": "2026-12-02"
   },
   {
    "farm": "ドリームファーム",

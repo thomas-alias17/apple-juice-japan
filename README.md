@@ -2,6 +2,25 @@
 
 Data for [applejuicejapan.com](https://www.applejuicejapan.com): farm-direct, 100% straight, additive-free Japanese apple juice.
 
+## How it works
+
+When the page changes (on every push to `main`):
+
+1. Cloudflare Workers Builds, connected to this repo, runs `npx wrangler deploy`.
+2. `wrangler.jsonc` tells it to upload only the `site/` folder (`site/index.html`) to the `apple-juice-japan` Worker.
+3. Cloudflare keeps that copy and serves it at `www.applejuicejapan.com`. The bare domain redirects to `www`.
+
+When someone opens the site:
+
+1. The browser gets `index.html` from Cloudflare (the copy uploaded at the last deploy, not read from GitHub).
+2. A script in the page fetches `data.json` directly from GitHub (`raw.githubusercontent.com/.../main/data.json`).
+3. The script builds the table from that data in the browser.
+
+When the listings change:
+
+1. Daily and weekly Claude routines update `data.json` and push it to `main`.
+2. Visitors see the new data within about 5 minutes (GitHub's raw file cache). No Cloudflare deploy is needed for data.
+
 ## Disclaimer
 
 - This is an independent, non-commercial personal list for comparison purposes only. It is not a shop, sells nothing, and earns nothing (no ads, no affiliate links).

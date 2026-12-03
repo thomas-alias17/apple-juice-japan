@@ -12,8 +12,8 @@ Personal comparison site for farm-direct, 100% straight (ストレート), addit
 ## How it fits together
 
 - `data.json`: all listings. The only file that changes day to day. Format and field rules are in the SHARED RULES section of `routine-daily.txt`.
-- `site/index.html`: the page. Cloudflare Pages (free plan) deploys the `site/` folder on every push to `main` (build command `exit 0`, output directory `site`). Only files in `site/` are published. The page fetches `data.json` from `https://raw.githubusercontent.com/thomas-alias17/apple-juice-japan/main/data.json` on every visit, so a commit to `main` updates the listings within about 5 minutes (GitHub raw cache).
-- Domain: Cloudflare DNS. `www` is a Cloudflare Pages custom domain; the bare domain is a proxied A record to 192.0.2.1 with a Redirect Rule to `https://www.applejuicejapan.com/${1}` and Always Use HTTPS on.
+- `site/index.html`: the page. A Cloudflare Worker named `apple-juice-japan` (free plan, Git-connected to this repo) deploys the `site/` folder as static assets on every push to `main` (deploy command `npx wrangler deploy`, folder set in `wrangler.jsonc`). Only files in `site/` are published. The page fetches `data.json` from `https://raw.githubusercontent.com/thomas-alias17/apple-juice-japan/main/data.json` on every visit, so a commit to `main` updates the listings within about 5 minutes (GitHub raw cache).
+- Domain: Cloudflare DNS. `www` is a custom domain of the `apple-juice-japan` Worker; the bare domain is a proxied A record to 192.0.2.1 with a Redirect Rule to `https://www.applejuicejapan.com/${1}` and Always Use HTTPS on.
 
 ## Routines (claude.ai, thomas.alias17 account, Sonnet, environment with Full network access)
 
@@ -30,4 +30,4 @@ Personal comparison site for farm-direct, 100% straight (ストレート), addit
 
 ## Changing the page
 
-Edit `site/index.html`, test it locally against `data.json`, commit and push to `main`. Cloudflare Pages deploys it.
+Edit `site/index.html`, test it locally against `data.json`, commit and push to `main`. The Worker deploys it.

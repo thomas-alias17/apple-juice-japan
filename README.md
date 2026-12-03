@@ -9,6 +9,7 @@ When the page changes (on every push to `main`):
 1. Cloudflare Workers Builds, connected to this repo, runs `npx wrangler deploy`.
 2. `wrangler.jsonc` tells it to upload only the `site/` folder (`site/index.html`) to the `apple-juice-japan` Worker.
 3. Cloudflare keeps that copy and serves it at `www.applejuicejapan.com`. The bare domain redirects to `www`.
+4. `www.applejuicejapan.com/ja/` serves the same file (`site/_redirects`); the page shows Japanese when the address starts with `/ja/`.
 
 When someone opens the site:
 

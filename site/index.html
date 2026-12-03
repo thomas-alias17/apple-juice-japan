@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Japanese Apple Juice Direct from Farms, Price Compared | Apple Juice Japan</title>
 <meta name="description" content="Compare farm-direct, 100% straight (ストレート) Japanese apple juice with no added vitamin C, by price per litre delivered to Tokyo. 農家直送ストレートりんごジュースを送料込みで比較。">
-<link rel="canonical" href="https://www.applejuicejapan.com/">
+<link rel="alternate" hreflang="en" href="https://www.applejuicejapan.com/">
+<link rel="alternate" hreflang="ja" href="https://www.applejuicejapan.com/ja/">
+<link rel="alternate" hreflang="x-default" href="https://www.applejuicejapan.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.applejuicejapan.com/">
 <meta property="og:title" content="Japanese Apple Juice Direct from Farms, Price Compared">
@@ -286,7 +288,11 @@ fetch("https://raw.githubusercontent.com/thomas-alias17/apple-juice-japan/main/d
       vars: {"Fuji":"ふじ", "Sun Fuji":"サンふじ", "Jonagold":"ジョナゴールド", "Shinano Gold":"シナノゴールド", "Orin":"王林", "Shinano Sweet":"シナノスイート", "Kogyoku":"紅玉", "Tsugaru":"つがる", "Mutsu":"陸奥", "Toki":"トキ", "Akibae":"秋映", "Haruka":"はるか", "Kurenai no Yume":"紅の夢", "Meigetsu":"名月", "Gunma Meigetsu":"ぐんま名月", "Masayume":"まさゆめ", "Kaho":"華宝", "Hokuto":"北斗", "Jonared":"ジョナレッド", "Sansa":"さんさ", "Kio":"黄王", "Chiyuki":"千雪", "Hoshi no Kinka":"星の金貨", "Miki Life":"未希ライフ", "Ayaka":"彩香", "Morino Kagayaki":"もりのかがやき", "Koizora":"恋空", "Merci":"メルシー", "Early Fuji":"早生ふじ", "Hac Nine":"ハックナイン", "Himekami":"姫神", "Red Gold":"レッドゴールド", "Sekai Ichi":"世界一", "Sun Jonagold":"サンジョナゴールド"},
     },
   };
-  let lang = store.get("ajj-lang") || ((navigator.language || "").toLowerCase().startsWith("ja") ? "ja" : "en");
+  const lang = location.pathname.startsWith("/ja") ? "ja" : "en";
+  if (lang === "ja") {
+    document.title = "農家直送ストレートりんごジュース比較（東京まで送料込み） | Apple Juice Japan";
+    document.querySelector('meta[name="description"]').content = "農家が直接販売する、ストレート果汁100%・ビタミンC無添加のりんごジュースを、東京までの送料込み1リットルあたりの価格で比較。青森・長野・山形・岩手などの農園を掲載。";
+  }
   const L = () => T[lang];
   const tr = (map, v) => (L()[map] && L()[map][v]) || v;
 
@@ -430,7 +436,7 @@ fetch("https://raw.githubusercontent.com/thomas-alias17/apple-juice-japan/main/d
   $("dirM").onclick = () => { dir = -dir; render(); };
   $("q").oninput = $("stock").onchange = render;
   $("reset").onclick = () => { $("q").value = $("stock").value = ""; picked.clear(); tastes.clear(); render(); };
-  document.querySelectorAll(".seg.lang button").forEach(b => b.onclick = () => { lang = b.dataset.lang; store.set("ajj-lang", lang); renderStatic(); picks(); render(); });
+  document.querySelectorAll(".seg.lang button").forEach(b => b.onclick = () => { if (b.dataset.lang !== lang) location.href = b.dataset.lang === "ja" ? "/ja/" : "/"; });
 
   function setView(v) {
     root.dataset.view = v;

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Japanese Apple Juice Direct from Farms, Price Compared | Apple Juice Japan</title>
 <meta name="description" content="Compare farm-direct, 100% straight (ストレート) Japanese apple juice with no added vitamin C, by price per litre delivered to Tokyo. 農家直送ストレートりんごジュースを送料込みで比較。">
+<link rel="icon" href="/favicon.png">
 <link rel="alternate" hreflang="en" href="https://www.applejuicejapan.com/">
 <link rel="alternate" hreflang="ja" href="https://www.applejuicejapan.com/ja/">
 <link rel="alternate" hreflang="x-default" href="https://www.applejuicejapan.com/">
@@ -15,7 +16,7 @@
 <style>
 :root{
   --paper:#f7ecda;--paper-2:#f1e2c8;--card:#fffbf3;--line:#ead9bd;--line-2:#d9c3a0;
-  --ink:#2b211c;--muted:#7a6a5c;--faint:#a69582;
+  --ink:#2b211c;--muted:#716152;--faint:#807060;
   --red:#bf3326;--red-soft:#f6d6cb;
   --leaf:#4f6f35;
   --juice:#e39a26;--juice-soft:#f8deaa;--amber-ink:#8a5a12;
@@ -74,10 +75,10 @@ button,input,select{font:inherit;color:inherit}
 .tastes .lbl{flex:none;align-self:center;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-right:4px}
 .chip .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:0}
 .vars{display:block;font-size:12px;color:var(--leaf)}
-.chip i{font-style:normal;color:var(--faint);margin-left:5px;font-size:12px}
+.chip i{font-style:normal;color:var(--muted);margin-left:5px;font-size:12px}
 .chip:hover{border-color:var(--ink)}
 .chip[aria-pressed="true"]{background:var(--red);color:#fff;border-color:var(--red)}
-.chip[aria-pressed="true"] i{color:inherit;opacity:.7}
+.chip[aria-pressed="true"] i{color:inherit}
 
 .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
 .search{flex:1 1 260px;position:relative}
@@ -170,7 +171,7 @@ footer .sprig{width:16px;height:16px;color:var(--leaf)}
 </head>
 <body>
 <header class="sign">
-  <div class="top"><div class="seg lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="ja">JA</button></div><button class="theme" id="theme" type="button" aria-label="Switch color theme"></button></div>
+  <div class="top"><div class="seg lang" role="group" aria-label="Language"><button type="button" data-lang="en">EN</button><button type="button" data-lang="ja">JA</button></div><button class="theme" id="theme" type="button"></button></div>
   <svg class="apple-art" viewBox="0 0 160 160" aria-hidden="true">
       <path d="M80 44c-9-9-27-14-41-5-19 12-21 40-10 63 9 20 26 38 40 34 4-1 7-3 11-3s7 2 11 3c14 4 31-14 40-34 11-23 9-51-10-63-14-9-32-4-41 5Z" fill="var(--red)"/>
       <path d="M80 54c-7-6-20-9-30-3-14 8-15 29-7 46 7 15 19 28 29 25 3-1 5-2 8-2s5 1 8 2c10 3 22-10 29-25 8-17 7-38-7-46-10-6-23-3-30 3Z" fill="var(--card)"/>
@@ -188,7 +189,7 @@ footer .sprig{width:16px;height:16px;color:var(--leaf)}
   <p data-t="tagline">Buy from the growers themselves, so your money goes to them.</p>
   <a class="deal" id="deal" target="_blank" rel="noopener"></a>
 </header>
-<div class="wrap">
+<main class="wrap">
 
 
   <div class="sec"><h2 class="mincho" data-t="allTitle">All farms</h2><span data-t="allSub">pick one or more prefectures</span></div>
@@ -229,11 +230,11 @@ footer .sprig{width:16px;height:16px;color:var(--leaf)}
       <p lang="ja">Apple Juice Japan は、りんご農家が直接販売するりんごジュースの比較一覧です。青森・長野・山形・岩手などの農園の、ストレート果汁100%でビタミンC（酸化防止剤）無添加のジュースだけを掲載し、東京までの送料込みの1リットルあたりの価格で比べられます。毎日、確認日の古い掲載から順に販売者のページで再確認しています。</p>
     </details>
   </footer>
-</div>
+</main>
 
 <script>
 
-fetch("https://raw.githubusercontent.com/thomas-alias17/apple-juice-japan/main/data.json", {cache: "no-store"}).then(r => r.json()).then(({checked: CHECKED, listings: DATA}) => {
+fetch("https://raw.githubusercontent.com/thomas-alias17/apple-juice-japan/main/data.json").then(r => r.json()).then(({checked: CHECKED, listings: DATA}) => {
   const $ = id => document.getElementById(id);
   const root = document.documentElement;
   const store = {get: k => { try { return localStorage.getItem(k); } catch { return null; } },
@@ -369,6 +370,8 @@ fetch("https://raw.githubusercontent.com/thomas-alias17/apple-juice-japan/main/d
     const s = $("stock").value;
     $("stock").innerHTML = `<option value="">${L().anyStock}</option>` + ["in","pre","out","unknown"].map(k => `<option value="${k}">${L().status[k]}</option>`).join("");
     $("stock").value = s;
+    $("stock").setAttribute("aria-label", L().anyStock);
+    $("sortM").setAttribute("aria-label", L().sort);
     $("sortM").innerHTML = COLS.map(([k]) => `<option value="${k}">${L().sort}: ${L().cols[k]}</option>`).join("");
     $("foot2").innerHTML = L().foot2;
     $("checked").textContent = L().checked(verified, rows.length, CHECKED);

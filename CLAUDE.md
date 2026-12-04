@@ -19,7 +19,7 @@ Personal comparison site for farm-direct, 100% straight (ストレート), addit
 
 - Daily 08:33 JST, prompt in `routine-daily.txt`: fully re-checks the 12 listings with the oldest `verified` date (null first), fixes fields, deletes dead listings, pushes to `main`.
 - Weekly, prompt in `routine-weekly.txt`: searches for new growers by prefecture, verifies each against its own page, pushes to `main`.
-- The routine prompts are pasted into the routine settings; these files are the reference copy. Keep them in sync when changing either.
+- Each routine's settings hold only a one-line prompt telling it to follow its file at the repo root, so editing the file and pushing to `main` changes the routine. No pasting needed.
 
 ## Rules
 

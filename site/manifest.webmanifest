@@ -1,0 +1,21 @@
+{
+  "name": "Apple Juice Japan",
+  "short_name": "Apple Juice",
+  "description": "Farm-direct, 100% straight Japanese apple juice compared by price per litre delivered.",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7ecda",
+  "theme_color": "#f7ecda",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

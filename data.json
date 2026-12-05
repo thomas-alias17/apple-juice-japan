@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03",
+ "checked": "2026-12-06",
  "listings": [
   {
    "farm": "赤石農園",
@@ -22,7 +22,7 @@
    ],
    "product_ja": "ラベルなし・賞味期限短め・1L×12本",
    "note_ja": "ストレート、原材料はりんごのみ。農園のりんごをイカリ食品工業が委託搾汁。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-06"
   },
   {
    "farm": "赤石農園",
@@ -43,7 +43,7 @@
    ],
    "product_ja": "ラベルなし・1L×12本",
    "note_ja": "2026-12-01時点で売り切れ(12本・6本とも)。ストレート、原材料はりんごのみ。農園のりんごをイカリ食品工業が委託搾汁。8,500円以上で送料無料。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-06"
   },
   {
    "farm": "カネシゲ農園",
@@ -165,7 +165,7 @@
    "varieties": [],
    "product_ja": "1L×12本",
    "note_ja": "7,400円は無料会員登録が必要、未登録の場合は8,400円。ストレート、無添加。在庫表示なし。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-06"
   },
   {
    "farm": "油屋農園",
@@ -186,7 +186,7 @@
    "varieties": [],
    "product_ja": "1L×6本",
    "note_ja": "無添加との表示のみ。ストレートかどうか、原材料は記載なし。送料はヤマト運輸の料金表による。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-06"
   },
   {
    "farm": "田中林檎園",
@@ -206,7 +206,7 @@
    ],
    "product_ja": "サンふじ・王林 飲み比べセット・1L×6本",
    "note_ja": "ストレート、りんごのみ、ビタミンC無添加。ジュースのみの注文は全国一律900円＋税で発送。サンふじ3本・王林3本の固定セット。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-06"
   },
   {
    "farm": "北田りんご園",
@@ -1118,7 +1118,7 @@
    "varieties": [],
    "product_ja": "1L×2本（1本単価）",
    "note_ja": "福島市の果樹園。自園のりんご、「無添加、果汁100%」。1L 950円、2本から、注文は問い合わせフォーム・電話・FAXで。税込かどうかは記載なし。",
-   "verified": null
+   "verified": "2026-12-06"
   },
   {
    "farm": "上杉りんご園",
@@ -1623,7 +1623,7 @@
    "varieties": [],
    "product_ja": "1Lパック×12本",
    "note_ja": "長野市の農園。濃縮還元ではないストレート100%、酸化防止剤不使用。税・基本送料込み（沖縄は+1,000円）。6本6,150円。",
-   "verified": null
+   "verified": "2026-12-06"
   },
   {
    "farm": "林貴士 (りんご農家 芋井)",
@@ -1651,26 +1651,22 @@
   {
    "farm": "片品林檎亭",
    "pref": "Gunma",
-   "product": "Early varieties · 720 ml × 6",
+   "product": "2026 harvest blend · 720 ml × 6",
    "litres": 4.32,
-   "price": 4800,
+   "price": 4200,
    "ship": 1500,
-   "status": "out",
+   "status": "in",
    "tags": [],
    "url": "https://www.kannet.ne.jp/ringotei/bai-ju.html",
    "checks": [
     "straight",
     "ingredients"
    ],
-   "note": "Katashina farm; juices described as 100% additive-free; this 720 ml batch sold out, two other blends (6 bottles at 6,600 and 5,100 yen, volume not stated) still listed; order by email, Kanto shipping 1,500 yen for 6.",
-   "varieties": [
-    "Koizora",
-    "Merci",
-    "Sansa"
-   ],
-   "product_ja": "早生品種・720ml×6本",
-   "note_ja": "片品の農園。ジュースは無添加100%との説明。この720mlのロットは売り切れ、他の2種のブレンド（6本で6,600円と5,100円、容量記載なし）は掲載中。注文はメールで、関東への送料は6本で1,500円。",
-   "verified": null
+   "note": "Katashina farm; juices described as 100% additive-free. On 2026-12-06 the 720 ml 6-pack is the new 2026 batch of Kurosenju and Yoko apples (made 2026-11-24) at 4,200 yen, in stock. Two other 6-bottle blends listed at 6,600 and 5,100 yen, volume not stated. Order by email, Kanto shipping 1,500 yen for 6.",
+   "varieties": [],
+   "product_ja": "2026年産ブレンド・720ml×6本",
+   "note_ja": "片品の農園。ジュースは無添加100%との説明。2026-12-06時点で720mlの6本は2026年産の黒千寿と陽光のロット（2026-11-24製造）で4,200円、販売中。他に6本で6,600円と5,100円のブレンドも掲載（容量記載なし）。注文はメールで、関東への送料は6本で1,500円。",
+   "verified": "2026-12-06"
   },
   {
    "farm": "さかうえフルーツ農園",
@@ -1693,16 +1689,16 @@
    ],
    "product_ja": "サンふじ・1L×6本",
    "note_ja": "沼田の農園。ページでは自園のサンふじのストレート100%とあるが、添加物の記載なし。価格は税込。在庫数0でカートに入れるボタンが表示されない。",
-   "verified": null
+   "verified": "2026-12-06"
   },
   {
    "farm": "カネキューフルーツ園",
    "pref": "Nagano",
    "product": "Fuji & Shinano Gold · 1 L × 6",
    "litres": 6,
-   "price": 5370,
+   "price": 5390,
    "ship": 0,
-   "status": "out",
+   "status": "in",
    "tags": [],
    "url": "https://www.kaneq-fruits.jp/product-page/j-62",
    "checks": [],
@@ -1710,10 +1706,10 @@
     "Fuji",
     "Shinano Gold"
    ],
-   "note": "Yamanouchi farm; straight, apples only, no water, sugar, preservatives, coloring or flavoring; out of stock.",
+   "note": "Yamanouchi farm; straight, apples only, no water, sugar, preservatives, coloring or flavoring. On 2026-12-06 the page shows the item in stock at 5,390 yen.",
    "product_ja": "ふじ＆シナノゴールド・1L×6本",
-   "note_ja": "山ノ内の農園。ストレート、りんごのみ、加水・砂糖・保存料・着色料・香料なし。在庫切れ。",
-   "verified": null
+   "note_ja": "山ノ内の農園。ストレート、りんごのみ、加水・砂糖・保存料・着色料・香料なし。2026-12-06時点で在庫あり、5,390円。",
+   "verified": "2026-12-06"
   },
   {
    "farm": "沼の上りんご園",
@@ -1758,7 +1754,7 @@
    "note": "Daigo orchard; juice price list with orders by phone, fax or email; no straight or additive statement; price may exclude tax.",
    "product_ja": "1L×6本箱入り",
    "note_ja": "大子の果樹園。ジュースの価格表、注文は電話・FAX・メールで。ストレート・添加物の記載なし。価格は税抜の可能性あり。",
-   "verified": null
+   "verified": "2026-12-06"
   },
   {
    "farm": "おぎわら農園",
@@ -1779,7 +1775,7 @@
    ],
    "product_ja": "葉とらずサンふじジュース・1L×12本",
    "note_ja": "長野市豊野町の農園（株式会社 荻原農園）。自園の葉とらずサンふじのみを搾った100%ストレート、りんごのみ使用、防腐剤・酸化防止剤・香料不使用。全国送料込み。1L×3本（3,280円）、1L×6本（4,940円）、6か月定期便もあり。価格が税込かの記載なし。",
-   "verified": "2026-12-01"
+   "verified": "2026-12-06"
   }
  ]
 }

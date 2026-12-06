@@ -1181,10 +1181,8 @@
     "ingredients",
     "vitaminC"
    ],
-   "note": "Yoichi farm; 100% juice from Korin apples; no ingredients or additive statement; sold out; Yu-Pack 100-size Kanto 1,650 yen; 1 L x 5 also 3,500 yen.",
-   "varieties": [
-    "Korin"
-   ],
+   "note": "Yoichi farm; 100% juice from Korin apples (variety not on the site list); no ingredients or additive statement; sold out; Yu-Pack 100-size Kanto 1,650 yen; 1 L x 5 also 3,500 yen.",
+   "varieties": [],
    "product_ja": "1L×10本",
    "note_ja": "余市の農園。こうりんの果汁100%。原材料・添加物の記載なし。売り切れ。ゆうパック100サイズで関東1,650円。1L×5本（3,500円）もあり。",
    "verified": null
@@ -1775,6 +1773,51 @@
    ],
    "product_ja": "葉とらずサンふじジュース・1L×12本",
    "note_ja": "長野市豊野町の農園（株式会社 荻原農園）。自園の葉とらずサンふじのみを搾った100%ストレート、りんごのみ使用、防腐剤・酸化防止剤・香料不使用。全国送料込み。1L×3本（3,280円）、1L×6本（4,940円）、6か月定期便もあり。価格が税込かの記載なし。",
+   "verified": "2026-12-06"
+  },
+  {
+   "farm": "カントリーファームSOMA",
+   "pref": "Aomori",
+   "product": "1 L × 6",
+   "litres": 6,
+   "price": 5500,
+   "ship": null,
+   "status": "in",
+   "tags": [],
+   "url": "https://onlineshop.country-farm-soma.com/products/apple-juice",
+   "checks": [
+    "farm",
+    "shipping"
+   ],
+   "note": "Hirosaki (Osawa) apple grower's own shop. Page: made by the straight method from freshly harvested apples, no additives at all; ingredients Aomori apples only; a blend of several varieties using off-grade apples; pressed by a contract processor. Also 1 L × 3 (¥3,000). Shipping extra by Yamato rate table, not stated for Tokyo.",
+   "varieties": [
+    "Blend"
+   ],
+   "product_ja": "1L×6本",
+   "note_ja": "弘前市大沢のりんご生産者の自社ショップ。ページ記載: ストレート法、収穫後すぐの新鮮なりんごのみ使用、添加物は一切不使用。原材料は青森県産りんごのみ。規格外品を含む複数品種のブレンド。製造は委託先。1L×3本（3,000円）もあり。送料はヤマトの料金表による別料金で、東京への金額は記載なし。",
+   "verified": "2026-12-06"
+  },
+  {
+   "farm": "くらます果樹園",
+   "pref": "Nagano",
+   "product": "Sun Fuji · 1 L × 2",
+   "litres": 2,
+   "price": 1990,
+   "ship": null,
+   "status": "out",
+   "tags": [
+    "Marketplace"
+   ],
+   "url": "https://www.tabechoku.com/products/260859",
+   "checks": [
+    "shipping"
+   ],
+   "note": "Ueda orchard (founded 1963) on Tabechoku. Page: 100% straight juice from the orchard's own Sun Fuji only, no added vitamin C antioxidant, completely additive-free. Only a 2-bottle set; shown as sold out on 2026-12-06. Shipping extra, amount not shown.",
+   "varieties": [
+    "Sun Fuji"
+   ],
+   "product_ja": "サンふじ・1L×2本",
+   "note_ja": "食べチョク出品の上田市の果樹園（1963年創業）。ページ記載: 自園のサンふじのみを使ったストレート果汁100%、酸化防止剤（ビタミンC）不使用、完全無添加。2本セットのみ。2026-12-06時点で売り切れ表示。送料別、金額の表示なし。",
    "verified": "2026-12-06"
   }
  ]

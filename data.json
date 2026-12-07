@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06",
+ "checked": "2026-12-08",
  "listings": [
   {
    "farm": "赤石農園",
@@ -270,7 +270,7 @@
    "varieties": [],
    "product_ja": "1L×12本",
    "note_ja": "自社の2haの園地のりんごを搾汁（他者からの受託搾汁も行う）。砂糖・加水・酸化防止剤なし。税と佐川急便の送料は購入手続き時に表示。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-08"
   },
   {
    "farm": "せいの農園",
@@ -287,7 +287,7 @@
    "varieties": [],
    "product_ja": "1L×12本",
    "note_ja": "ストレート、原材料はりんごのみ。在庫表示なし。現在注文可能。品種は農園おまかせ。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-08"
   },
   {
    "farm": "クダモノラクエン",
@@ -306,7 +306,7 @@
    "varieties": [],
    "product_ja": "1L×6本",
    "note_ja": "ストレート、加水・添加物なし。送料はヤマト運輸の料金表による。りんごを自社栽培する会社。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-08"
   },
   {
    "farm": "ユートリーファーム",
@@ -327,7 +327,7 @@
    ],
    "product_ja": "3品種ブレンド・1L×6本",
    "note_ja": "原材料はりんごのみ、ビタミンC無添加。ショップは名古屋のEC事業者が農園に代わって運営。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-08"
   },
   {
    "farm": "まつじるし農園",
@@ -344,7 +344,7 @@
    "varieties": [],
    "product_ja": "1L×6本",
    "note_ja": "価格は送料込み。注文はメールまたは電話で。在庫表示なし。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-08"
   },
   {
    "farm": "工藤農園",
@@ -371,7 +371,7 @@
    ],
    "product_ja": "1L×3本",
    "note_ja": "香料・着色料・保存料不使用。ビタミンCとストレートかどうかは記載なし。東京への送料は箱サイズにより960～1,550円。1本ごとにふじ・シナノゴールド・まさゆめ・つがる・華宝から選択。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-08"
   },
   {
    "farm": "深瀬農園",
@@ -392,7 +392,7 @@
    ],
    "product_ja": "720ml×6本",
    "note_ja": "ビタミンC・香料無添加。送料はヤマト運輸の料金表による。販売は株式会社ベジフルA。商品名はサンジョナゴールドだが説明文にはサンふじと記載。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-08"
   },
   {
    "farm": "中島農園",
@@ -463,15 +463,15 @@
    "litres": 6,
    "price": 5480,
    "ship": 0,
-   "status": "in",
+   "status": "out",
    "tags": [],
    "url": "https://www.karo-farm.com/product-page/%E3%82%8A%E3%82%93%E3%81%94%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%B9-%E7%B4%99%E3%83%91%E3%83%83%E3%82%AF-1l-6%E6%9C%AC%E3%82%BB%E3%83%83%E3%83%88-%E9%80%81%E6%96%99%E8%BE%BC%E3%81%BF",
    "checks": [],
-   "note": "Fujisaki farm; ingredients Aomori apples only, 100% straight with no additives; product page says shipping included except Kyushu/Okinawa but the site footer lists 1,300 yen for Kanto.",
+   "note": "Fujisaki farm; ingredients Aomori apples only, 100% straight with no additives; product page says shipping included except Kyushu/Okinawa but the site footer lists 1,300 yen for Kanto. On 2026-12-08 the 2025 juice is sold out and the 2026 juice is due from January 2027.",
    "varieties": [],
    "product_ja": "紙パック・1L×6本",
-   "note_ja": "藤崎の農園。原材料は青森県産りんごのみ、無添加のストレート100%。商品ページでは九州・沖縄を除き送料込みとあるが、サイトのフッターには関東1,300円と記載。",
-   "verified": "2026-12-02"
+   "note_ja": "藤崎の農園。原材料は青森県産りんごのみ、無添加のストレート100%。商品ページでは九州・沖縄を除き送料込みとあるが、サイトのフッターには関東1,300円と記載。2026-12-08時点で2025年産は完売、2026年産は2027年1月発売予定。",
+   "verified": "2026-12-08"
   },
   {
    "farm": "フジタ林檎園",
@@ -492,7 +492,7 @@
    "varieties": [],
    "product_ja": "1L×12本",
    "note_ja": "弘前（鬼沢）の農園。無添加りんごジュース100%として送料・税込価格で販売。原材料表示やストレートの記載なし。fc2カート。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-08"
   },
   {
    "farm": "津軽ゆめりんごファーム",
@@ -524,7 +524,7 @@
    ],
    "product_ja": "品種選択可・1L×12本",
    "note_ja": "自園のりんごのみを使う弘前の農園。原材料はりんごのみ、完全無添加。沖縄・離島を除き送料無料。通常価格は10,800円、会員は10,500円。2026-12-02時点で1本ごとに12品種またはブレンドから選択可（金星も選択可）。北斗は売切れ。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-08"
   },
   {
    "farm": "杉山自然栽培研究農園",
@@ -1730,7 +1730,7 @@
    "note": "Okukuji-Daigo orchard; 100% straight from own Fuji, no additive statement; shipping extra; tax inclusion not stated and no order method on the juice page.",
    "product_ja": "ふじ・1L×6本",
    "note_ja": "奥久慈大子の果樹園。自園のふじのストレート100%、添加物の記載なし。送料別。税込かどうかは記載なし、ジュースのページに注文方法の記載なし。",
-   "verified": null
+   "verified": "2026-12-08"
   },
   {
    "farm": "黒田りんご園",

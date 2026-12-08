@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "listings": [
   {
    "farm": "赤石農園",
@@ -443,18 +443,21 @@
    ],
    "url": "https://item.rakuten.co.jp/sakuraba-apple/201002/",
    "checks": [],
-   "note": "Itayanagi farm's Rakuten shop; ingredients Aomori apples only, straight, no antioxidant used; free shipping. On 2026-12-02 the selectable sets were Orin, Tsugaru, Early Fuji or Jonagold alone, or two-variety sets of Sun Fuji, Orin, Jonagold, Tsugaru or Toki; Kio, Kogyoku, Blend and plain Sun Fuji were not offered.",
+   "note": "Itayanagi farm's Rakuten shop; ingredients Aomori apples only, straight, no antioxidant used; free shipping. On 2026-12-09 the selectable options were single-variety sets of Sun Fuji, Orin, Kio, Tsugaru, Early Fuji, Jonagold, Kogyoku or Blend, plus two- and three-variety sets, none sold out.",
    "varieties": [
     "Sun Fuji",
     "Orin",
+    "Kio",
     "Tsugaru",
     "Early Fuji",
     "Jonagold",
+    "Kogyoku",
+    "Blend",
     "Toki"
    ],
    "product_ja": "1L×12本（ラベルなし・家庭用）",
-   "note_ja": "板柳の農園の楽天ショップ。原材料は青森県産りんごのみ、ストレート、酸化防止剤不使用。送料無料。2026-12-02時点で選択できるのは、王林・つがる・早生ふじ・ジョナゴールドの各単品と、サンふじ・王林・ジョナゴールド・つがる・トキの2品種セット。きおう・紅玉・ミックス・サンふじ単品は取り扱いなし。",
-   "verified": "2026-12-02"
+   "note_ja": "板柳の農園の楽天ショップ。原材料は青森県産りんごのみ、ストレート、酸化防止剤不使用。送料無料。2026-12-09時点で、サンふじ・王林・きおう・つがる・早生ふじ・ジョナゴールド・紅玉・ミックスの各単品と、2品種・3品種セットが選択でき、売り切れなし。",
+   "verified": "2026-12-09"
   },
   {
    "farm": "唐牛苹果園",
@@ -532,20 +535,20 @@
    "product": "Natural-farmed Fuji · 1 L × 2",
    "litres": 2,
    "price": 2500,
-   "ship": 1320,
+   "ship": 970,
    "status": "out",
    "tags": [
     "Marketplace"
    ],
    "url": "https://taberutokurasuto.com/shop/sugiyamashizen/item/201201135728470",
    "checks": [],
-   "note": "Hirosaki pesticide- and fertilizer-free farm; 100% straight Fuji juice, no additives stated; only a 2-bottle set, listed as in preparation on taberutokurasuto.",
+   "note": "Hirosaki pesticide- and fertilizer-free farm; 100% straight Fuji juice, no additives stated; only a 2-bottle set, listed as in preparation on taberutokurasuto. On 2026-12-09 the page says sales of the new-season juice start on 2026-12-10, in limited quantity; Tokyo shipping 970 yen.",
    "varieties": [
     "Fuji"
    ],
    "product_ja": "自然栽培ふじ・1L×2本",
-   "note_ja": "弘前の無農薬・無肥料栽培の農園。ふじのストレート100%ジュース、無添加と記載。2本セットのみ、taberutokurasutoでは準備中と表示。",
-   "verified": "2026-12-02"
+   "note_ja": "弘前の無農薬・無肥料栽培の農園。ふじのストレート100%ジュース、無添加と記載。2本セットのみ、taberutokurasutoでは準備中と表示。2026-12-09時点で、今季の新ジュースは2026-12-10から数量限定で販売開始と記載。東京への送料970円。",
+   "verified": "2026-12-09"
   },
   {
    "farm": "風丸農場",
@@ -587,7 +590,7 @@
    ],
    "product_ja": "ブレンド・1L×12本",
    "note_ja": "黒石の農園。原材料はりんご100%、添加物・砂糖不使用、濃縮還元とは異なる天然果汁と説明。価格は送料・税込と記載。オリジナルブレンドのみで品種選択なし。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-09"
   },
   {
    "farm": "きたやま農園",
@@ -639,7 +642,7 @@
    ],
    "product_ja": "1L×12本",
    "note_ja": "ページには全価格税抜（8%）とあるが、7,776円は7,200円＋8%に等しい。購入手続き時に要確認。関東への送料1,100円。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-09"
   },
   {
    "farm": "藤原農園",
@@ -661,7 +664,7 @@
    "varieties": [],
    "product_ja": "720ml×6本",
    "note_ja": "ポケットマルシェ出品の三戸の農園。商品名はストレートりんごジュース。原材料表示なし。東京への送料778円。2026-11-30時点で50点あり。商品説明に2022年の賞味期限の記載があるため、ロットを要確認。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-09"
   },
   {
    "farm": "福士農園",

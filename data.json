@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "listings": [
   {
    "farm": "赤石農園",
@@ -411,7 +411,7 @@
    "varieties": [],
    "product_ja": "1L×6本",
    "note_ja": "注文はメールで。在庫表示なし。ストレートかどうかは記載なし。購入数欄があり在庫ありと表示。",
-   "verified": "2026-12-03"
+   "verified": "2026-12-10"
   },
   {
    "farm": "中島果樹園",
@@ -687,7 +687,7 @@
    "note": "Namioka (Aomori City) farm; label says straight, 100% juice, ingredients Aomori apples, additive-free; shipping included.",
    "product_ja": "5品種ブレンド・1L×6本",
    "note_ja": "浪岡（青森市）の農園。ラベルにストレート、果汁100%、原材料は青森県産りんご、無添加と表示。送料込み。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-10"
   },
   {
    "farm": "さとうりんご園",
@@ -731,7 +731,7 @@
    "note": "Hirosaki farm; labeled straight 100%, ingredients apples, mainly Fuji with other varieties in some batches; shipping included for mainland Japan; no stock status shown.",
    "product_ja": "ふじ・1L×12本",
    "note_ja": "弘前の農園。ストレート100%と表示、原材料はりんご、主にふじで一部ロットは他品種を含む。本土は送料込み。在庫状況の表示なし。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-10"
   },
   {
    "farm": "もりやま園",
@@ -747,13 +747,14 @@
    "url": "https://www.moriyamaen.com/SHOP/J-mutenka3shu_6set.html",
    "checks": [],
    "varieties": [
+    "Fuji",
     "Miki Life",
     "Ayaka"
    ],
-   "note": "Hirosaki farm; labeled straight, ingredients Hirosaki apples, no sugar or preservatives; title says free shipping, extra only for Kyushu and Okinawa.",
+   "note": "Hirosaki farm; labeled straight, ingredients Hirosaki apples, no sugar or preservatives; pick 3 of 4 varieties, 2 bottles each (Fuji, Miki Life, Ayaka, Koutoku); free shipping, extra only for Kyushu and Okinawa.",
    "product_ja": "3品種・1L×6本",
-   "note_ja": "弘前の農園。ストレートと表示、原材料は弘前産りんご、砂糖・保存料不使用。タイトルに送料無料とあり、九州・沖縄のみ追加料金。",
-   "verified": "2026-12-02"
+   "note_ja": "弘前の農園。ストレートと表示、原材料は弘前産りんご、砂糖・保存料不使用。タイトルに送料無料とあり、九州・沖縄のみ追加料金。 選べる品種は4種類（ふじ、未希ライフ、彩香、こうとく）。",
+   "verified": "2026-12-10"
   },
   {
    "farm": "西村りんご園",
@@ -922,7 +923,7 @@
    ],
    "product_ja": "サンふじ・200ml×40本",
    "note_ja": "飯坂の農園。原材料はサンふじのみ、「酸化防止剤不使用、完全無添加」。まとめ買いで15%割引。ページには東北・関東・信越への送料1,386円と記載。",
-   "verified": "2026-12-02"
+   "verified": "2026-12-10"
   },
   {
    "farm": "ドリームファーム",

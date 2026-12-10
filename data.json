@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10",
+ "checked": "2026-12-11",
  "listings": [
   {
    "farm": "赤石農園",
@@ -571,7 +571,7 @@
    ],
    "product_ja": "4品種から選択・720ml×6本",
    "note_ja": "岩木山麓の農園。ストレート100%と表示、原材料はりんごのみ、添加物不使用。送料無料と記載。2026-12-03時点で在庫ありと表示（以前は販売期間前）。紅玉・千雪・星の金貨・赤いりんごの4種から選択。",
-   "verified": "2026-12-03"
+   "verified": "2026-12-11"
   },
   {
    "farm": "サンタりんご園",
@@ -766,10 +766,7 @@
    "status": "in",
    "tags": [],
    "url": "http://www.nishimura-ringo.com/item/MT-12/",
-   "checks": [
-    "ingredients",
-    "vitaminC"
-   ],
+   "checks": [],
    "varieties": [
     "Jonagold",
     "Shinano Gold",
@@ -782,10 +779,10 @@
     "Hokuto",
     "Orin"
    ],
-   "note": "Hirosaki farm; 100% straight apple juice from ripe apples only, switched to an additive-free type in 2026; shipping extra (site table shows 950 yen to Kanto for 1 L bottled juice, box size unclear).",
+   "note": "Hirosaki farm; page says 100% straight apple juice from ripe apples only, additive-free type since 2026; shipping extra (site table shows 950 yen to Kanto for 1 L bottled juice, box size unclear). Tsugaru shown as sold out on 2026-12-11.",
    "product_ja": "品種選択可・1L×12本",
-   "note_ja": "弘前の農園。完熟りんごのみを使ったストレート100%りんごジュース、2026年に無添加タイプへ切り替え。送料別（サイトの表では1L瓶ジュースの関東宛て950円、箱サイズは不明）。",
-   "verified": "2026-12-03"
+   "note_ja": "弘前の農園。完熟りんごのみのストレート100%、2026年より無添加タイプ。送料別（サイトの表では1L瓶ジュースの関東宛て950円、箱サイズは不明）。2026-12-11時点でつがるは完売表示。",
+   "verified": "2026-12-11"
   },
   {
    "farm": "紅玉の森（小田喜園）",
@@ -809,7 +806,7 @@
    "note": "Gonohe (Kuraishi) Kogyoku grower; shop says 100% apple juice sold year-round, accepting orders; product page has no ingredient line; shipping charged separately with no rate table.",
    "product_ja": "紅玉・1L×12本",
    "note_ja": "五戸（倉石）の紅玉生産者。ショップではりんごジュース100%を通年販売、注文受付中とある。商品ページに原材料表示なし。送料は別途、料金表なし。",
-   "verified": "2026-12-03"
+   "verified": "2026-12-11"
   },
   {
    "farm": "原田農園",
@@ -833,7 +830,7 @@
    "note": "Tsuruta farm; page sells 100% apple juice from unthinned-leaf Fuji in 1 L x 3 or x 6; no ingredient line, shipping or stock shown on the product page.",
    "product_ja": "葉とらずふじ・1L×6本",
    "note_ja": "鶴田の農園。葉とらずふじのりんごジュース100%を1L×3本または×6本で販売。商品ページに原材料・送料・在庫の表示なし。",
-   "verified": "2026-12-03"
+   "verified": "2026-12-11"
   },
   {
    "farm": "山内ファーム",
@@ -902,7 +899,7 @@
    ],
    "product_ja": "1L×6本",
    "note_ja": "江刺の農園の自家製ジュース。ストレート100%、加水・砂糖なし、無添加、保存料不使用。品種により欠品の時期あり。送料は重量と地域により750～1,950円。品種は備考欄で指定、またはおまかせ6品種。",
-   "verified": "2026-12-03"
+   "verified": "2026-12-11"
   },
   {
    "farm": "鈴木農園",
@@ -944,7 +941,7 @@
    ],
    "product_ja": "サンふじクラッシュジュース・1L×2本",
    "note_ja": "盛岡の農園。ストレート100%、添加物・砂糖不使用、原材料は岩手県産りんごのみ。2本・3本・6本の選択肢があるが価格は1つ（3,240）のみ表示のため、2本の価格と仮定。「個別配送」1,760円。2本・3本・6本の選択肢に対し価格は1つ（3,240円）のみ表示。2本と仮定。",
-   "verified": "2026-12-03"
+   "verified": "2026-12-11"
   },
   {
    "farm": "みやご果樹園",
@@ -974,7 +971,7 @@
    ],
    "product_ja": "1L×6本（1本単価）",
    "note_ja": "七飯の農園。りんごのみ、無添加、「ビタミンC無添加」。1L瓶1本1,100円、注文は電話・FAX・問い合わせフォームで、送料は問い合わせにより見積もり。ページは2020年付。品種一覧は2020年のページのもので、今季と異なる可能性あり。",
-   "verified": "2026-12-03"
+   "verified": "2026-12-11"
   },
   {
    "farm": "王将果樹園 (やまがたさくらんぼファーム)",
@@ -994,7 +991,7 @@
    "varieties": [],
    "product_ja": "1L×5本",
    "note_ja": "天童の農業法人。ページには濃縮還元ではないストレート100%とあるが、原材料・添加物の記載なし。関東への送料は1点につき1,606円。",
-   "verified": "2026-12-03"
+   "verified": "2026-12-11"
   },
   {
    "farm": "滝口観光果樹園",
@@ -1014,7 +1011,7 @@
    "varieties": [],
    "product_ja": "500ml×1本",
    "note_ja": "加水・砂糖なしのストレートジュースと記載。原材料表示なし。在庫切れ、1注文につき1点まで。関東80サイズ813円。",
-   "verified": "2026-12-03"
+   "verified": "2026-12-11"
   },
   {
    "farm": "相良果樹園",
@@ -1101,7 +1098,7 @@
    ],
    "product_ja": "ふじ・1L×2本",
    "note_ja": "福島市の果樹園。ストレート100%、原材料はふじのみ。添加物の記載なし。在庫は画像でのみ表示。送料は案内の5kg関東区分による（重量により900/1,100/1,300円）。ショップのデータ上は在庫あり。",
-   "verified": "2026-12-03"
+   "verified": "2026-12-11"
   },
   {
    "farm": "大内果樹園",
@@ -1146,7 +1143,7 @@
    ],
    "product_ja": "1L×6本",
    "note_ja": "おおさと町の果樹園。りんごを皮ごと搾汁、品種ブレンド。添加物の記載なし。注文はオンラインフォームまたは電話で。1箱で10kgの送料区分が適用。複数品種のブレンドのみで品種選択なし。",
-   "verified": "2026-12-03"
+   "verified": "2026-12-11"
   },
   {
    "farm": "清久果樹園",
@@ -1237,7 +1234,7 @@
    "varieties": [],
    "product_ja": "1L×3本",
    "note_ja": "一関市藤沢の果樹園。自園の完熟りんごのジュース、添加物の記載なし。注文はFAX用紙または電話で、税込、ゆうパックの送料は別途で記載なし。",
-   "verified": "2026-12-03"
+   "verified": "2026-12-11"
   },
   {
    "farm": "いわてひろファーム ススム農園",

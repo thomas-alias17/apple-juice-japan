@@ -1820,6 +1820,61 @@
    "product_ja": "サンふじ・1L×2本",
    "note_ja": "食べチョク出品の上田市の果樹園（1963年創業）。ページ記載: 自園のサンふじのみを使ったストレート果汁100%、酸化防止剤（ビタミンC）不使用、完全無添加。2本セットのみ。2026-12-06時点で売り切れ表示。送料別、金額の表示なし。",
    "verified": "2026-12-06"
+  },
+  {
+   "farm": "弐七農園",
+   "pref": "Nagano",
+   "product": "Family bottle, farm's choice of variety · 1 L × 3",
+   "litres": 3,
+   "price": 3500,
+   "ship": null,
+   "status": "out",
+   "tags": [
+    "Marketplace"
+   ],
+   "url": "https://www.tabechoku.com/products/227413",
+   "checks": [
+    "shipping"
+   ],
+   "note": "Azumino orchard on Tabechoku. Page: 100% straight apple juice, no antioxidant added, just pressed apples from the orchard's reduced-pesticide trees. Eight single-variety or blend juices (Tsugaru, Shinano Sweet, Gunma Meigetsu, Shinano Gold, Sun Fuji, Sun Fuji and Shinano Gold blend); variety requests in the order notes. Shown as sold out on 2026-12-13. Shipping extra, amount not shown. Also sells 180 ml bottle sets.",
+   "varieties": [
+    "Tsugaru",
+    "Shinano Sweet",
+    "Gunma Meigetsu",
+    "Shinano Gold",
+    "Sun Fuji",
+    "Blend"
+   ],
+   "product_ja": "ファミリーボトル品種よりどり・1L×3本",
+   "note_ja": "食べチョク出品の安曇野市の農園。ページ記載: 酸化防止剤無添加のりんご100%ストレートジュース、農薬節減栽培の自園のりんごを搾っただけ。8種類（つがる、シナノスイート、ぐんま名月、シナノゴールド、サンふじ、サンふじとシナノゴールドのブレンド）からよりどり、指定は備考欄で。2026-12-13時点で売り切れ表示。送料別、金額の表示なし。180ml小瓶セットもあり。",
+   "verified": "2026-12-13"
+  },
+  {
+   "farm": "乙部角屋",
+   "pref": "Iwate",
+   "product": "Shiboritate Ringo · 720 ml × 3",
+   "litres": 2.16,
+   "price": 3300,
+   "ship": null,
+   "status": "in",
+   "tags": [
+    "Marketplace",
+    "Subscription"
+   ],
+   "url": "https://www.tabechoku.com/products/16352",
+   "checks": [
+    "shipping",
+    "ingredients"
+   ],
+   "note": "Morioka orchard on Tabechoku. Page: whole apples from the orchard, grown with organic fertiliser, pressed; no vitamin C used, straight type. Only raw material listed is apple; no full ingredient list. Varieties selected from Jonagold, Shinsekai (not in our list), Shinano Gold and leaf-on Sun Fuji. Subscription price ¥3,000. Shipping extra, amount not shown.",
+   "varieties": [
+    "Jonagold",
+    "Shinano Gold",
+    "Sun Fuji"
+   ],
+   "product_ja": "搾りたて林檎・720ml×3本",
+   "note_ja": "食べチョク出品の盛岡市の果樹園。ページ記載: 有機肥料で育てた自園のりんごを丸搾り、ビタミンCは使わずストレートタイプ。特定原材料はりんごのみ、原材料欄の全表示はなし。品種はジョナゴールド、新世界、シナノゴールド、葉取らずサンフジからセレクト。定期購入は3,000円。送料別、金額の表示なし。",
+   "verified": "2026-12-13"
   }
  ]
 }

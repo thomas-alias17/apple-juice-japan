@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-15",
+ "checked": "2026-12-20",
  "listings": [
   {
    "farm": "赤石農園",
@@ -327,7 +327,7 @@
    ],
    "product_ja": "3品種ブレンド・1L×6本",
    "note_ja": "原材料はりんごのみ、ビタミンC無添加。ショップは名古屋のEC事業者が農園に代わって運営。",
-   "verified": "2026-12-08"
+   "verified": "2026-12-20"
   },
   {
    "farm": "まつじるし農園",
@@ -344,7 +344,7 @@
    "varieties": [],
    "product_ja": "1L×6本",
    "note_ja": "価格は送料込み。注文はメールまたは電話で。在庫表示なし。",
-   "verified": "2026-12-08"
+   "verified": "2026-12-20"
   },
   {
    "farm": "工藤農園",
@@ -371,7 +371,7 @@
    ],
    "product_ja": "1L×3本",
    "note_ja": "香料・着色料・保存料不使用。ビタミンCとストレートかどうかは記載なし。東京への送料は箱サイズにより960～1,550円。1本ごとにふじ・シナノゴールド・まさゆめ・つがる・華宝から選択。",
-   "verified": "2026-12-08"
+   "verified": "2026-12-20"
   },
   {
    "farm": "深瀬農園",
@@ -392,7 +392,7 @@
    ],
    "product_ja": "720ml×6本",
    "note_ja": "ビタミンC・香料無添加。送料はヤマト運輸の料金表による。販売は株式会社ベジフルA。商品名はサンジョナゴールドだが説明文にはサンふじと記載。",
-   "verified": "2026-12-08"
+   "verified": "2026-12-20"
   },
   {
    "farm": "中島農園",
@@ -474,7 +474,7 @@
    "varieties": [],
    "product_ja": "紙パック・1L×6本",
    "note_ja": "藤崎の農園。原材料は青森県産りんごのみ、無添加のストレート100%。商品ページでは九州・沖縄を除き送料込みとあるが、サイトのフッターには関東1,300円と記載。2026-12-08時点で2025年産は完売、2026年産は2027年1月発売予定。",
-   "verified": "2026-12-08"
+   "verified": "2026-12-20"
   },
   {
    "farm": "フジタ林檎園",
@@ -495,7 +495,7 @@
    "varieties": [],
    "product_ja": "1L×12本",
    "note_ja": "弘前（鬼沢）の農園。無添加りんごジュース100%として送料・税込価格で販売。原材料表示やストレートの記載なし。fc2カート。",
-   "verified": "2026-12-08"
+   "verified": "2026-12-20"
   },
   {
    "farm": "津軽ゆめりんごファーム",
@@ -510,13 +510,14 @@
    "checks": [
     "straight"
    ],
-   "note": "Hirosaki farm using only its own apples; ingredients apples only, fully additive-free; free shipping except Okinawa/islands. ¥10,800 is the regular price; members pay ¥10,500. On 2026-12-02 you could choose per bottle from 12 listed varieties or a blend (Kinsei, not in our list, also offered); Hokuto was sold out.",
+   "note": "Hirosaki farm using only its own apples; ingredients apples only, fully additive-free; free shipping except Okinawa/islands. ¥10,800 is the regular price; members pay ¥10,500. On 2026-12-20 you could choose per bottle from 13 listed varieties or a blend (Kinsei, not in our list, also offered); Hokuto is limited to 3 bottles per box.",
    "varieties": [
     "Miki Life",
     "Tsugaru",
     "Kogyoku",
     "Jonagold",
     "Shinano Sweet",
+    "Hokuto",
     "Toki",
     "Sekai Ichi",
     "Fuji",
@@ -526,8 +527,8 @@
     "Blend"
    ],
    "product_ja": "品種選択可・1L×12本",
-   "note_ja": "自園のりんごのみを使う弘前の農園。原材料はりんごのみ、完全無添加。沖縄・離島を除き送料無料。通常価格は10,800円、会員は10,500円。2026-12-02時点で1本ごとに12品種またはブレンドから選択可（金星も選択可）。北斗は売切れ。",
-   "verified": "2026-12-08"
+   "note_ja": "自園のりんごのみを使う弘前の農園。原材料はりんごのみ、完全無添加。沖縄・離島を除き送料無料。通常価格は10,800円、会員は10,500円。2026-12-20時点で1本ごとに13品種またはブレンドから選択可（金星も選択可）。北斗は1箱3本まで。",
+   "verified": "2026-12-20"
   },
   {
    "farm": "杉山自然栽培研究農園",
@@ -1665,7 +1666,7 @@
    "varieties": [],
    "product_ja": "2026年産ブレンド・720ml×6本",
    "note_ja": "片品の農園。ジュースは無添加100%との説明。2026-12-06時点で720mlの6本は2026年産の黒千寿と陽光のロット（2026-11-24製造）で4,200円、販売中。他に6本で6,600円と5,100円のブレンドも掲載（容量記載なし）。注文はメールで、関東への送料は6本で1,500円。",
-   "verified": "2026-12-15"
+   "verified": "2026-12-20"
   },
   {
    "farm": "さかうえフルーツ農園",
@@ -1688,7 +1689,7 @@
    ],
    "product_ja": "サンふじ・1L×6本",
    "note_ja": "沼田の農園。ページでは自園のサンふじのストレート100%とあるが、添加物の記載なし。価格は税込。在庫数0でカートに入れるボタンが表示されない。",
-   "verified": "2026-12-15"
+   "verified": "2026-12-20"
   },
   {
    "farm": "カネキューフルーツ園",
@@ -1731,7 +1732,7 @@
    "note": "Okukuji-Daigo orchard; 100% straight from own Fuji, no additive statement; shipping extra; tax inclusion not stated and no order method on the juice page.",
    "product_ja": "ふじ・1L×6本",
    "note_ja": "奥久慈大子の果樹園。自園のふじのストレート100%、添加物の記載なし。送料別。税込かどうかは記載なし、ジュースのページに注文方法の記載なし。",
-   "verified": "2026-12-08"
+   "verified": "2026-12-20"
   },
   {
    "farm": "黒田りんご園",
@@ -1847,7 +1848,7 @@
    ],
    "product_ja": "ファミリーボトル品種よりどり・1L×3本",
    "note_ja": "食べチョク出品の安曇野市の農園。ページ記載: 酸化防止剤無添加のりんご100%ストレートジュース、農薬節減栽培の自園のりんごを搾っただけ。8種類（つがる、シナノスイート、ぐんま名月、シナノゴールド、サンふじ、サンふじとシナノゴールドのブレンド）からよりどり、指定は備考欄で。2026-12-13時点で売り切れ表示。送料別、金額の表示なし。180ml小瓶セットもあり。",
-   "verified": "2026-12-13"
+   "verified": "2026-12-20"
   },
   {
    "farm": "乙部角屋",
@@ -1874,7 +1875,7 @@
    ],
    "product_ja": "搾りたて林檎・720ml×3本",
    "note_ja": "食べチョク出品の盛岡市の果樹園。ページ記載: 有機肥料で育てた自園のりんごを丸搾り、ビタミンCは使わずストレートタイプ。特定原材料はりんごのみ、原材料欄の全表示はなし。品種はジョナゴールド、新世界、シナノゴールド、葉取らずサンフジからセレクト。定期購入は3,000円。送料別、金額の表示なし。",
-   "verified": "2026-12-13"
+   "verified": "2026-12-20"
   }
  ]
 }

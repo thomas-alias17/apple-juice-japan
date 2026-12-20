@@ -1876,6 +1876,25 @@
    "product_ja": "搾りたて林檎・720ml×3本",
    "note_ja": "食べチョク出品の盛岡市の果樹園。ページ記載: 有機肥料で育てた自園のりんごを丸搾り、ビタミンCは使わずストレートタイプ。特定原材料はりんごのみ、原材料欄の全表示はなし。品種はジョナゴールド、新世界、シナノゴールド、葉取らずサンフジからセレクト。定期購入は3,000円。送料別、金額の表示なし。",
    "verified": "2026-12-20"
+  },
+  {
+   "farm": "山とりんご",
+   "pref": "Nagano",
+   "product": "Sun Fuji · 720 ml × 2",
+   "litres": 1.44,
+   "price": 2600,
+   "ship": 800,
+   "status": "in",
+   "tags": [],
+   "url": "https://yamato-ringo.com/products/juce-set",
+   "checks": [],
+   "note": "Matsukawa (Azumino) orchard's own shop, grown with no herbicide or chemical fertiliser. Page: 100% straight juice from fully ripe Azumino apples, no sugar, sweetener, flavouring, colouring or preservative, and no antioxidant used to prevent browning. Ingredients: apple only. Only a 2-bottle set. Shipping ¥800 per set (Hokkaido and Kyushu +¥200). Prices tax included.",
+   "varieties": [
+    "Sun Fuji"
+   ],
+   "product_ja": "サンふじ・720ml×2本",
+   "note_ja": "安曇野・松川村の果樹園の自社ショップ。除草剤・化学肥料不使用。ページ記載: 完熟りんごを搾ったストレート果汁100%、砂糖・甘味料・香料・着色料・保存料不使用、変色防止の酸化防止剤も不使用。原材料はりんご（安曇野産）のみ。2本セットのみ。送料1セット800円（北海道・九州+200円）。表示価格は税込。",
+   "verified": "2026-12-21"
   }
  ]
 }

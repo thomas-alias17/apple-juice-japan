@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-20",
+ "checked": "2026-12-23",
  "listings": [
   {
    "farm": "赤石農園",
@@ -411,7 +411,7 @@
    "varieties": [],
    "product_ja": "1L×6本",
    "note_ja": "注文はメールで。在庫表示なし。ストレートかどうかは記載なし。購入数欄があり在庫ありと表示。",
-   "verified": "2026-12-10"
+   "verified": "2026-12-23"
   },
   {
    "farm": "中島果樹園",
@@ -457,7 +457,7 @@
    ],
    "product_ja": "1L×12本（ラベルなし・家庭用）",
    "note_ja": "板柳の農園の楽天ショップ。原材料は青森県産りんごのみ、ストレート、酸化防止剤不使用。送料無料。2026-12-09時点で、サンふじ・王林・きおう・つがる・早生ふじ・ジョナゴールド・紅玉・ミックスの各単品と、2品種・3品種セットが選択でき、売り切れなし。",
-   "verified": "2026-12-09"
+   "verified": "2026-12-23"
   },
   {
    "farm": "唐牛苹果園",
@@ -537,19 +537,19 @@
    "litres": 2,
    "price": 2500,
    "ship": 970,
-   "status": "out",
+   "status": "in",
    "tags": [
     "Marketplace"
    ],
    "url": "https://taberutokurasuto.com/shop/sugiyamashizen/item/201201135728470",
    "checks": [],
-   "note": "Hirosaki pesticide- and fertilizer-free farm; 100% straight Fuji juice, no additives stated; only a 2-bottle set, listed as in preparation on taberutokurasuto. On 2026-12-09 the page says sales of the new-season juice start on 2026-12-10, in limited quantity; Tokyo shipping 970 yen.",
+   "note": "Hirosaki pesticide- and fertilizer-free farm; 100% straight Fuji juice, no additives stated; only a 2-bottle set on taberutokurasuto. On 2026-12-23 the new-season juice (on sale since 2026-12-10, limited quantity, one box per customer) was orderable; Tokyo shipping 970 yen.",
    "varieties": [
     "Fuji"
    ],
    "product_ja": "自然栽培ふじ・1L×2本",
-   "note_ja": "弘前の無農薬・無肥料栽培の農園。ふじのストレート100%ジュース、無添加と記載。2本セットのみ、taberutokurasutoでは準備中と表示。2026-12-09時点で、今季の新ジュースは2026-12-10から数量限定で販売開始と記載。東京への送料970円。",
-   "verified": "2026-12-09"
+   "note_ja": "弘前の無農薬・無肥料栽培の農園。ふじのストレート100%ジュース、無添加と記載。たべるとくらすとでは2本セットのみ。2026-12-23時点で、今季の新ジュース（2026-12-10から数量限定で販売、お一人様1箱）は注文可能。東京への送料970円。",
+   "verified": "2026-12-23"
   },
   {
    "farm": "風丸農場",
@@ -572,7 +572,7 @@
    ],
    "product_ja": "4品種から選択・720ml×6本",
    "note_ja": "岩木山麓の農園。ストレート100%と表示、原材料はりんごのみ、添加物不使用。送料無料と記載。2026-12-03時点で在庫ありと表示（以前は販売期間前）。紅玉・千雪・星の金貨・赤いりんごの4種から選択。",
-   "verified": "2026-12-11"
+   "verified": "2026-12-23"
   },
   {
    "farm": "サンタりんご園",
@@ -591,7 +591,7 @@
    ],
    "product_ja": "ブレンド・1L×12本",
    "note_ja": "黒石の農園。原材料はりんご100%、添加物・砂糖不使用、濃縮還元とは異なる天然果汁と説明。価格は送料・税込と記載。オリジナルブレンドのみで品種選択なし。",
-   "verified": "2026-12-09"
+   "verified": "2026-12-23"
   },
   {
    "farm": "きたやま農園",
@@ -643,7 +643,7 @@
    ],
    "product_ja": "1L×12本",
    "note_ja": "ページには全価格税抜（8%）とあるが、7,776円は7,200円＋8%に等しい。購入手続き時に要確認。関東への送料1,100円。",
-   "verified": "2026-12-09"
+   "verified": "2026-12-23"
   },
   {
    "farm": "藤原農園",
@@ -688,7 +688,7 @@
    "note": "Namioka (Aomori City) farm; label says straight, 100% juice, ingredients Aomori apples, additive-free; shipping included.",
    "product_ja": "5品種ブレンド・1L×6本",
    "note_ja": "浪岡（青森市）の農園。ラベルにストレート、果汁100%、原材料は青森県産りんご、無添加と表示。送料込み。",
-   "verified": "2026-12-10"
+   "verified": "2026-12-23"
   },
   {
    "farm": "さとうりんご園",
@@ -732,7 +732,7 @@
    "note": "Hirosaki farm; labeled straight 100%, ingredients apples, mainly Fuji with other varieties in some batches; shipping included for mainland Japan; no stock status shown.",
    "product_ja": "ふじ・1L×12本",
    "note_ja": "弘前の農園。ストレート100%と表示、原材料はりんご、主にふじで一部ロットは他品種を含む。本土は送料込み。在庫状況の表示なし。",
-   "verified": "2026-12-10"
+   "verified": "2026-12-23"
   },
   {
    "farm": "もりやま園",
@@ -755,7 +755,7 @@
    "note": "Hirosaki farm; labeled straight, ingredients Hirosaki apples, no sugar or preservatives; pick 3 of 4 varieties, 2 bottles each (Fuji, Miki Life, Ayaka, Koutoku); free shipping, extra only for Kyushu and Okinawa.",
    "product_ja": "3品種・1L×6本",
    "note_ja": "弘前の農園。ストレートと表示、原材料は弘前産りんご、砂糖・保存料不使用。タイトルに送料無料とあり、九州・沖縄のみ追加料金。 選べる品種は4種類（ふじ、未希ライフ、彩香、こうとく）。",
-   "verified": "2026-12-10"
+   "verified": "2026-12-23"
   },
   {
    "farm": "西村りんご園",
@@ -783,7 +783,7 @@
    "note": "Hirosaki farm; page says 100% straight apple juice from ripe apples only, additive-free type since 2026; shipping extra (site table shows 950 yen to Kanto for 1 L bottled juice, box size unclear). Tsugaru shown as sold out on 2026-12-11.",
    "product_ja": "品種選択可・1L×12本",
    "note_ja": "弘前の農園。完熟りんごのみのストレート100%、2026年より無添加タイプ。送料別（サイトの表では1L瓶ジュースの関東宛て950円、箱サイズは不明）。2026-12-11時点でつがるは完売表示。",
-   "verified": "2026-12-11"
+   "verified": "2026-12-23"
   },
   {
    "farm": "紅玉の森（小田喜園）",
@@ -921,7 +921,7 @@
    ],
    "product_ja": "サンふじ・200ml×40本",
    "note_ja": "飯坂の農園。原材料はサンふじのみ、「酸化防止剤不使用、完全無添加」。まとめ買いで15%割引。ページには東北・関東・信越への送料1,386円と記載。",
-   "verified": "2026-12-10"
+   "verified": "2026-12-23"
   },
   {
    "farm": "ドリームファーム",

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "listings": [
   {
    "farm": "赤石農園",
@@ -1423,9 +1423,7 @@
    "status": "in",
    "tags": [],
    "url": "https://www.sekiyakajuen.com/product/6",
-   "checks": [
-    "ingredients"
-   ],
+   "checks": [],
    "note": "Obuse farm; 100% straight, additive-free and no coloring, mostly Akibae; shipping included on Honshu; Sun Fuji 12-pack (7,400 yen) shown as under adjustment. Product is a mix centered on Akibae; in stock.",
    "varieties": [
     "Blend",
@@ -1433,7 +1431,7 @@
    ],
    "product_ja": "ミックス・1L×12本",
    "note_ja": "小布施の農園。ストレート100%、無添加・着色料不使用、主に秋映。本州は送料込み。サンふじ12本セット（7,400円）は調整中と表示。秋映中心のミックスジュース。在庫あり。",
-   "verified": "2026-12-12"
+   "verified": "2026-12-27"
   },
   {
    "farm": "市川果樹園",

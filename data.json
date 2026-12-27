@@ -1893,6 +1893,186 @@
    "product_ja": "サンふじ・720ml×2本",
    "note_ja": "安曇野・松川村の果樹園の自社ショップ。除草剤・化学肥料不使用。ページ記載: 完熟りんごを搾ったストレート果汁100%、砂糖・甘味料・香料・着色料・保存料不使用、変色防止の酸化防止剤も不使用。原材料はりんご（安曇野産）のみ。2本セットのみ。送料1セット800円（北海道・九州+200円）。表示価格は税込。",
    "verified": "2026-12-21"
+  },
+  {
+   "farm": "よっちゃんりんご",
+   "pref": "Aomori",
+   "product": "Choice of variety · 1 L × 3",
+   "litres": 3,
+   "price": 2525,
+   "ship": 735,
+   "status": "out",
+   "tags": [
+    "Marketplace"
+   ],
+   "url": "https://www.tabechoku.com/products/98323",
+   "checks": [],
+   "note": "Hirosaki (Soma) farm on Tabechoku. Page: 100% straight, apples only, no sugar, sweetener, water or antioxidant. Leaf-on Sun Fuji by default; Tsugaru or Shinano Gold on request, mixing allowed. Shown as sold out on 2026-12-28.",
+   "varieties": [
+    "Sun Fuji",
+    "Tsugaru",
+    "Shinano Gold"
+   ],
+   "product_ja": "品種選択可・1L×3本",
+   "note_ja": "食べチョク出品の弘前市相馬の農園。ページ記載: 100%ストレート、原材料はりんごだけ、砂糖・甘味料・水・酸化防止剤不使用。基本は葉とらずサンふじ、希望によりサンつがる・シナノゴールドも可（組み合わせ可）。2026-12-28時点で売り切れ表示。",
+   "verified": "2026-12-28"
+  },
+  {
+   "farm": "田中農園 -TANAKA FARM since 1893-",
+   "pref": "Aomori",
+   "product": "Mitsuboshi blend · 1 L × 12",
+   "litres": 12,
+   "price": 12960,
+   "ship": 876,
+   "status": "in",
+   "tags": [
+    "Marketplace"
+   ],
+   "url": "https://www.tabechoku.com/products/221341",
+   "checks": [],
+   "note": "Hirakawa farm on Tabechoku, growing apples for over 100 years. Page: additive-free 100% straight, made only from apples, no preservatives, antioxidant or sugar. No windfall apples used. Also sold as 1 L × 3 (¥3,240), 1 L × 6 (¥6,480) and 180 ml × 12 (¥3,600).",
+   "varieties": [
+    "Blend"
+   ],
+   "product_ja": "蜜星りんごジュース・ブレンド・1L×12本",
+   "note_ja": "食べチョク出品の平川市の農園、りんご栽培100年以上。ページ記載: 無添加100%ストレート、りんごだけで製造、保存料・酸化防腐剤・砂糖不使用。落ちたりんごは不使用。1L×3本（3,240円）、1L×6本（6,480円）、180ml×12本（3,600円）もあり。",
+   "verified": "2026-12-28"
+  },
+  {
+   "farm": "つがる林檎園",
+   "pref": "Aomori",
+   "product": "Assorted varieties · 1 L × 3",
+   "litres": 3,
+   "price": 2850,
+   "ship": 931,
+   "status": "in",
+   "tags": [
+    "Marketplace"
+   ],
+   "url": "https://poke-m.com/products/210384",
+   "checks": [],
+   "note": "Third-generation Hirosaki farm on Pocket Marche. Page: 100% Aomori apples, straight, not from concentrate, no antioxidant or other additives. Assortment of single-variety juices such as Fuji, Orin and Shinano Gold. 5 sets available on 2026-12-28.",
+   "varieties": [
+    "Fuji",
+    "Orin",
+    "Shinano Gold"
+   ],
+   "product_ja": "品種詰合せ・1L×3本",
+   "note_ja": "ポケットマルシェ出品の弘前市の農園（3代続く）。ページ記載: 青森県産りんご100%、ストレート（濃縮還元ではない）、酸化防止剤などの添加物なし。ふじ、王林、シナノゴールドなど品種別ジュースの詰合せ。2026-12-28時点で残り5点。",
+   "verified": "2026-12-28"
+  },
+  {
+   "farm": "かぐや農園",
+   "pref": "Aomori",
+   "product": "Golden blend, Fuji base · 1 L × 6",
+   "litres": 6,
+   "price": 4500,
+   "ship": 850,
+   "status": "out",
+   "tags": [
+    "Marketplace"
+   ],
+   "url": "https://poke-m.com/products/363561",
+   "checks": [],
+   "note": "Hirosaki farm on Pocket Marche. Page: straight, ingredients: apples (Aomori) only, no additives. Blend of five tree-ripened varieties based on leaf-on Fuji. Orders paused on 2026-12-28. Also listed as 1 L × 2 (¥1,500, shipping ¥700).",
+   "varieties": [
+    "Blend"
+   ],
+   "product_ja": "黄金ブレンド（ふじベース）・1L×6本",
+   "note_ja": "ポケットマルシェ出品の弘前市の農園。ページ記載: ストレート、原材料はりんご（青森県産）のみ、添加物不使用。葉とらずふじをベースに樹上完熟りんご5種をブレンド。2026-12-28時点で注文受付停止中。1L×2本（1,500円、送料700円）の設定もあり。",
+   "verified": "2026-12-28"
+  },
+  {
+   "farm": "タムラファーム",
+   "pref": "Aomori",
+   "product": "Premium blend · 500 ml × 12",
+   "litres": 6,
+   "price": 13039,
+   "ship": 0,
+   "status": "in",
+   "tags": [
+    "Marketplace"
+   ],
+   "url": "https://item.rakuten.co.jp/tamurafarm/4011/",
+   "checks": [],
+   "note": "Rakuten store of the Hirosaki farm. Page: 100% straight, ingredients: apples (Aomori) only, no water, sweetener or flavouring; additives listed as none used. Free shipping. Also sold as 500 ml × 6 (¥7,207).",
+   "varieties": [
+    "Blend"
+   ],
+   "product_ja": "プレミアム・ブレンド・500ml×12本",
+   "note_ja": "弘前市の農園の楽天ショップ。ページ記載: ストレート果汁100%、原材料はりんご（青森県産）のみ、水・甘味料・香料不使用、添加物は「すべて不使用」。送料無料。500ml×6本（7,207円）もあり。",
+   "verified": "2026-12-28"
+  },
+  {
+   "farm": "はなわアップル",
+   "pref": "Aomori",
+   "product": "Sun Fuji · 1 L × 12",
+   "litres": 12,
+   "price": 5000,
+   "ship": 1100,
+   "status": "out",
+   "tags": [],
+   "url": "https://hanawaapple.com/archives/640",
+   "checks": [
+    "vitaminC"
+   ],
+   "note": "Hirosaki farm's own shop. Page: 100% straight juice from the farm's ripe Sun Fuji, ingredients: apples only. Pressed under contract. Both the 12-bottle and 6-bottle (¥2,600) boxes shown as sold out on 2026-12-28.",
+   "varieties": [
+    "Sun Fuji"
+   ],
+   "product_ja": "サンふじ・1L×12本",
+   "note_ja": "弘前市の農園の直販サイト。ページ記載: 農園の完熟サンふじを使った100%ストレート果汁、原材料はりんごのみ。加工は委託。2026-12-28時点で12本入・6本入（2,600円）とも売り切れ表示。",
+   "verified": "2026-12-28"
+  },
+  {
+   "farm": "沼山農園",
+   "pref": "Iwate",
+   "product": "Any mix of varieties · 200 g × 24",
+   "litres": 4.59,
+   "price": 8000,
+   "ship": 778,
+   "status": "out",
+   "tags": [
+    "Marketplace"
+   ],
+   "url": "https://poke-m.com/products/406521",
+   "checks": [
+    "volume"
+   ],
+   "note": "Ninohe farm on Pocket Marche. Page: additive-free 100% juice, labelled straight, ingredients: apples only. Beni Iwate is also offered (not in our variety list). Orders paused on 2026-12-28. Sold by weight (200 g × 24); litres estimated at 1.045 g/ml. The same page also sells apple jelly, which contains additives.",
+   "varieties": [
+    "Sun Fuji",
+    "Shinano Gold",
+    "Jonagold",
+    "Kogyoku"
+   ],
+   "product_ja": "品種組み合わせ自由・200g×24個",
+   "note_ja": "ポケットマルシェ出品の二戸市の農園。ページ記載: 無添加・果汁100%、名称はりんごジュース（ストレート）、原材料はりんごのみ。紅いわても選択可（当サイトの品種リスト外）。2026-12-28時点で注文受付停止中。重量（200g×24）で販売、リットル数は1.045g/mlで換算した推定値。同じページで添加物入りのりんごゼリーも販売。",
+   "verified": "2026-12-28"
+  },
+  {
+   "farm": "こまつ果樹園",
+   "pref": "Fukushima",
+   "product": "Sun Fuji · 200 ml × 12",
+   "litres": 2.4,
+   "price": 3600,
+   "ship": 756,
+   "status": "out",
+   "tags": [
+    "Marketplace"
+   ],
+   "url": "https://www.tabechoku.com/products/142743",
+   "checks": [
+    "ingredients",
+    "vitaminC"
+   ],
+   "note": "Sukagawa orchard on Tabechoku. Page: labelled additive-free, 100% straight juice from the orchard's own Sun Fuji, grown without chemical fertiliser or herbicide. No ingredient line shown. Shown as sold out on 2026-12-28; the page still gives a June 2025 best-before date.",
+   "varieties": [
+    "Sun Fuji"
+   ],
+   "product_ja": "サンふじ・200ml×12本",
+   "note_ja": "食べチョク出品の須賀川市の果樹園。ページ記載: 無添加、自園のサンふじを使った100%ストレート、化学肥料・除草剤不使用の畑で栽培。原材料欄の表示なし。2026-12-28時点で売り切れ表示、賞味期限は2025年6月の記載のまま。",
+   "verified": "2026-12-28"
   }
  ]
 }

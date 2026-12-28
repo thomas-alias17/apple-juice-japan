@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-29",
  "listings": [
   {
    "farm": "赤石農園",
@@ -1386,11 +1386,11 @@
    ],
    "url": "https://item.rakuten.co.jp/yokomi-farm/sonomanma-juice/",
    "checks": [],
-   "note": "Kamiina farm's own Rakuten shop; straight, ingredients apples (Nagano) only, no antioxidant used, free shipping; 6 bottles ¥7,400, orderable on 2026-11-30.",
+   "note": "Kamiina farm's own Rakuten shop; straight, ingredients apples (Nagano) only, no antioxidant used, free shipping; 6 bottles ¥7,400, orderable on 2026-12-29.",
    "varieties": [],
    "product_ja": "1L×6本",
-   "note_ja": "上伊那の農園自身の楽天ショップ。ストレート、原材料はりんご（長野県産）のみ、酸化防止剤不使用、送料無料。6本7,400円、2026-11-30時点で注文可。",
-   "verified": "2026-12-12"
+   "note_ja": "上伊那の農園自身の楽天ショップ。ストレート、原材料はりんご（長野県産）のみ、酸化防止剤不使用、送料無料。6本7,400円、2026-12-29時点で注文可。",
+   "verified": "2026-12-29"
   },
   {
    "farm": "カエルフルーツカンパニー",
@@ -1459,20 +1459,19 @@
    "litres": 5.6,
    "price": 4560,
    "ship": 0,
-   "status": "in",
+   "status": "out",
    "tags": [],
    "url": "https://kobayashikajuen.co.jp/products/detail/5",
    "checks": [
-    "ingredients",
     "volume"
    ],
-   "note": "Nakano farm; canned 100% straight Fuji juice, no L-ascorbic acid used; price includes shipping except Okinawa; volume given in grams. Sold by weight (195 g × 30); litres estimated at 1.045 g/ml. All can sizes show stock and can be added to the cart.",
+   "note": "Nakano farm; canned 100% straight Fuji juice, no L-ascorbic acid used; price includes shipping except Okinawa; volume given in grams. Sold by weight (195 g × 30); litres estimated at 1.045 g/ml. On 2026-12-29 online orders were paused from 12/26 to 1/5.",
    "varieties": [
     "Fuji"
    ],
    "product_ja": "ふじストレート・195g缶×30本",
-   "note_ja": "中野の農園。ふじのストレート100%缶ジュース、L-アスコルビン酸不使用。沖縄を除き送料込み。容量はグラム表記。重量（195g×30）で販売。リットル数は1.045g/mlで換算した推定値。全ての缶サイズが在庫ありでカートに入れられる。",
-   "verified": "2026-12-12"
+   "note_ja": "中野の農園。ふじのストレート100%缶ジュース、L-アスコルビン酸不使用。沖縄を除き送料込み。容量はグラム表記。重量（195g×30）で販売。リットル数は1.045g/mlで換算した推定値。2026-12-29時点でネット注文は12/26〜1/5まで休止中。",
+   "verified": "2026-12-29"
   },
   {
    "farm": "戸田農園",
@@ -1495,7 +1494,7 @@
    ],
    "product_ja": "秋映＆ふじ・720ml×2本",
    "note_ja": "高山村の農園。ストレート100%、無添加（ビタミンC・香料なし）。数量限定の予約販売、売り切れで予約受付停止中。",
-   "verified": "2026-12-12"
+   "verified": "2026-12-29"
   },
   {
    "farm": "木下農園",
@@ -1558,7 +1557,7 @@
    "varieties": [],
    "product_ja": "1L×6本",
    "note_ja": "安曇野の直売農園の価格表。税・箱代込み、関東への送料1,000円。注文はFC2カートまたはメールで、郵便振替。ストレート・添加物の記載なし。",
-   "verified": "2026-12-12"
+   "verified": "2026-12-29"
   },
   {
    "farm": "原りんご園",

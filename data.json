@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "listings": [
   {
    "farm": "赤石農園",
@@ -327,7 +327,7 @@
    ],
    "product_ja": "3品種ブレンド・1L×6本",
    "note_ja": "原材料はりんごのみ、ビタミンC無添加。ショップは名古屋のEC事業者が農園に代わって運営。",
-   "verified": "2026-12-20"
+   "verified": "2026-12-31"
   },
   {
    "farm": "まつじるし農園",
@@ -1120,7 +1120,7 @@
    "varieties": [],
    "product_ja": "1L×2本（1本単価）",
    "note_ja": "福島市の果樹園。自園のりんご、「無添加、果汁100%」。1L 950円、2本から、注文は問い合わせフォーム・電話・FAXで。税込かどうかは記載なし。",
-   "verified": "2026-12-15"
+   "verified": "2026-12-31"
   },
   {
    "farm": "上杉りんご園",
@@ -1705,7 +1705,7 @@
    "note": "Yamanouchi farm; straight, apples only, no water, sugar, preservatives, coloring or flavoring. On 2026-12-06 the page shows the item in stock at 5,390 yen.",
    "product_ja": "ふじ＆シナノゴールド・1L×6本",
    "note_ja": "山ノ内の農園。ストレート、りんごのみ、加水・砂糖・保存料・着色料・香料なし。2026-12-06時点で在庫あり、5,390円。",
-   "verified": "2026-12-15"
+   "verified": "2026-12-31"
   },
   {
    "farm": "沼の上りんご園",
@@ -1750,7 +1750,7 @@
    "note": "Daigo orchard; juice price list with orders by phone, fax or email; no straight or additive statement; price may exclude tax.",
    "product_ja": "1L×6本箱入り",
    "note_ja": "大子の果樹園。ジュースの価格表、注文は電話・FAX・メールで。ストレート・添加物の記載なし。価格は税抜の可能性あり。",
-   "verified": "2026-12-15"
+   "verified": "2026-12-31"
   },
   {
    "farm": "おぎわら農園",
